@@ -1,0 +1,6 @@
+# Queries updated on 2026-02-20
+# Count: 1
+
+ 21172  first tradeDEC ,product-wise retention  for jan 2026
+        queries/2026-02-20__21172__first-tradedec-product-wise-retention-for-jan-2026.sql
+

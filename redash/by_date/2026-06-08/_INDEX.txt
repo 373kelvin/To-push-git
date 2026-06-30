@@ -1,0 +1,24 @@
+# Queries updated on 2026-06-08
+# Count: 7
+
+ 22935  MTF winback all final structure ( dt. 8 jun )
+        queries/2026-06-08__22935__mtf-winback-all-final-structure-dt-8-jun.sql
+
+ 22937  mtf avg holding days
+        queries/2026-06-08__22937__mtf-avg-holding-days.sql
+
+ 22929  MTF winback all col ( dt. 8 jun )
+        queries/2026-06-08__22929__mtf-winback-all-col-dt-8-jun.sql
+
+ 22925  New Query
+        queries/2026-06-08__22925__new-query.sql
+
+ 22923  New Query
+        queries/2026-06-08__22923__new-query.sql
+
+ 22922  New Query
+        queries/2026-06-08__22922__new-query.sql
+
+ 22920  New Query
+        queries/2026-06-08__22920__new-query.sql
+

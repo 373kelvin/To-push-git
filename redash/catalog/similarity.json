@@ -1,0 +1,31 @@
+{
+  "synced_at": "2026-06-30 01:27:44",
+  "default_min_pct": 50,
+  "edge_count": 3,
+  "edges": [
+    {
+      "redash_id": 22331,
+      "redash_name": "New Query",
+      "aws_id": "qs-analytic-9fbfb457-analytics-gold.mtf-positions-funded-amount",
+      "aws_name": "QS-analytic-9fbfb457-analytics_gold.mtf_positions_funded_amount",
+      "similarity_pct": 100.0,
+      "aws_status": "enabled"
+    },
+    {
+      "redash_id": 22331,
+      "redash_name": "New Query",
+      "aws_id": "qs-analytic-9fbfb457-analytics-gold.trade-orders-brokerage-daily",
+      "aws_name": "QS-analytic-9fbfb457-analytics_gold.trade_orders_brokerage_daily",
+      "similarity_pct": 100.0,
+      "aws_status": "disabled"
+    },
+    {
+      "redash_id": 22331,
+      "redash_name": "New Query",
+      "aws_id": "qs-analytic-9fbfb457-demographic-trading-ir-mom-ft-overview-v2",
+      "aws_name": "QS-analytic-9fbfb457-demographic_trading_ir_mom_ft_overview_v2",
+      "similarity_pct": 100.0,
+      "aws_status": "enabled"
+    }
+  ]
+}

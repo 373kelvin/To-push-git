@@ -1,0 +1,10 @@
+# monitoring (8 queries)
+
+ 23420  2026-06-27  LK1 Job Monitor — Status & Row Check
+ 23421  2026-06-27  Auto-Refresh Test — Hourly Active Users Today
+ 23413  2026-06-26  AWS PRT critical job monitor chekc
+ 22976  2026-06-14  mf_sip_bifurcation_daily
+ 22960  2026-06-14  MF_sip_bifurcation_monthly
+ 22784  2026-06-06  pml_product_orders_brokerage_table_v2 (INCREMENTAL AWS) dt. 28 may
+ 21710  2026-04-30  aop backup table refresh evd with ftd
+ 21734  2026-04-01  2.0 aop backup table refresh evd with ftd

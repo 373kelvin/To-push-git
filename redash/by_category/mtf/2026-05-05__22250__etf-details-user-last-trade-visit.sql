@@ -1,0 +1,1 @@
+../../queries/2026-05-05__22250__etf-details-user-last-trade-visit.sql

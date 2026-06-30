@@ -1,0 +1,5670 @@
+[
+  {
+    "id": 23429,
+    "name": "Bank details for only reactivate user, first bank is eq default",
+    "file": "queries/2026-06-29__23429__bank-details-for-only-reactivate-user-first-bank-is-eq-default.sql",
+    "updated_at": "2026-06-29T08:00:42.856Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23422,
+    "name": "last stage of user (prt )",
+    "file": "queries/2026-06-28__23422__last-stage-of-user-prt.sql",
+    "updated_at": "2026-06-28T11:01:35.659Z",
+    "categories": [
+      "funnel",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23420,
+    "name": "LK1 Job Monitor — Status & Row Check",
+    "file": "queries/2026-06-27__23420__lk1-job-monitor-status-row-check.sql",
+    "updated_at": "2026-06-27T23:34:43.816Z",
+    "categories": [
+      "lk1_ob_data_prep",
+      "monitoring"
+    ],
+    "tags": [
+      "monitoring",
+      "lk1",
+      "pratham"
+    ]
+  },
+  {
+    "id": 23421,
+    "name": "Auto-Refresh Test — Hourly Active Users Today",
+    "file": "queries/2026-06-27__23421__auto-refresh-test-hourly-active-users-today.sql",
+    "updated_at": "2026-06-27T23:19:12.968Z",
+    "categories": [
+      "monitoring"
+    ],
+    "tags": [
+      "monitoring",
+      "pratham",
+      "auto-refresh-test"
+    ]
+  },
+  {
+    "id": 21463,
+    "name": "PNL data for closed pos",
+    "file": "queries/2026-06-27__21463__pnl-data-for-closed-pos.sql",
+    "updated_at": "2026-06-27T21:11:08.194Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23414,
+    "name": "LIVE DAU",
+    "file": "queries/2026-06-27__23414__live-dau.sql",
+    "updated_at": "2026-06-27T14:49:59.694Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23415,
+    "name": "New Query",
+    "file": "queries/2026-06-27__23415__new-query.sql",
+    "updated_at": "2026-06-27T14:47:40.095Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23413,
+    "name": "AWS PRT critical job monitor chekc",
+    "file": "queries/2026-06-26__23413__aws-prt-critical-job-monitor-chekc.sql",
+    "updated_at": "2026-06-26T22:25:30.708Z",
+    "categories": [
+      "lk1_ob_data_prep",
+      "monitoring"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23412,
+    "name": "AWS LK1 back up 27 Jun",
+    "file": "queries/2026-06-26__23412__aws-lk1-back-up-27-jun.sql",
+    "updated_at": "2026-06-26T21:34:42.052Z",
+    "categories": [
+      "lk1_ob_data_prep"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23410,
+    "name": "LK1 view work flow ( dt.27 jun ) created by PRT",
+    "file": "queries/2026-06-26__23410__lk1-view-work-flow-dt27-jun-created-by-prt.sql",
+    "updated_at": "2026-06-26T19:45:10.929Z",
+    "categories": [
+      "funnel",
+      "lk1_ob_data_prep"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23411,
+    "name": "vw_ob_funnel_data_workflow_pratham_2509_testing",
+    "file": "queries/2026-06-26__23411__vw-ob-funnel-data-workflow-pratham-2509-testing.sql",
+    "updated_at": "2026-06-26T13:19:18.150Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23409,
+    "name": "PRT User level orders and brokerage ( EQ , FNO , MTF )",
+    "file": "queries/2026-06-26__23409__prt-user-level-orders-and-brokerage-eq-fno-mtf.sql",
+    "updated_at": "2026-06-26T11:18:08.615Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23402,
+    "name": "VSH cohort ebu query",
+    "file": "queries/2026-06-26__23402__vsh-cohort-ebu-query.sql",
+    "updated_at": "2026-06-26T07:12:43.429Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23399,
+    "name": "CANCEL REJECTED QUERY",
+    "file": "queries/2026-06-25__23399__cancel-rejected-query.sql",
+    "updated_at": "2026-06-25T12:38:27.226Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23392,
+    "name": "New Query",
+    "file": "queries/2026-06-25__23392__new-query.sql",
+    "updated_at": "2026-06-25T08:24:54.669Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23380,
+    "name": "failure ir never traded query",
+    "file": "queries/2026-06-25__23380__failure-ir-never-traded-query.sql",
+    "updated_at": "2026-06-25T07:19:39.694Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23382,
+    "name": "vw_retention_first_trurn_over_flag",
+    "file": "queries/2026-06-25__23382__vw-retention-first-trurn-over-flag.sql",
+    "updated_at": "2026-06-25T07:19:06.649Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22828,
+    "name": "MTF DATA DOD",
+    "file": "queries/2026-06-25__22828__mtf-data-dod.sql",
+    "updated_at": "2026-06-25T05:57:12.344Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23377,
+    "name": "user_wise_brokerage_daily_v2 AWS incremental ( 25 jun )",
+    "file": "queries/2026-06-25__23377__user-wise-brokerage-daily-v2-aws-incremental-25-jun.sql",
+    "updated_at": "2026-06-25T04:25:25.589Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23373,
+    "name": "First Traded Users Retention with Turnover & channel ATPU",
+    "file": "queries/2026-06-24__23373__first-traded-users-retention-with-turnover-channel-atpu.sql",
+    "updated_at": "2026-06-24T21:41:15.084Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23376,
+    "name": "just a back up of LK1 aws ( swap of lk 2 )",
+    "file": "queries/2026-06-24__23376__just-a-back-up-of-lk1-aws-swap-of-lk-2.sql",
+    "updated_at": "2026-06-24T21:27:49.035Z",
+    "categories": [
+      "lk1_ob_data_prep"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23375,
+    "name": "ob_data_prep_temp_with_workflow_lk1 ( with new add_per_details samar& LK ) dt 25 Jun",
+    "file": "queries/2026-06-24__23375__ob-data-prep-temp-with-workflow-lk1-with-new-add-per-details-samar-lk.sql",
+    "updated_at": "2026-06-24T21:26:19.054Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23374,
+    "name": "Copy of (#23210) First Traded Users Retention with Turnover",
+    "file": "queries/2026-06-24__23374__copy-of-23210-first-traded-users-retention-with-turnover.sql",
+    "updated_at": "2026-06-24T18:53:43.477Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23370,
+    "name": "New Query",
+    "file": "queries/2026-06-24__23370__new-query.sql",
+    "updated_at": "2026-06-24T15:54:13.927Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23366,
+    "name": "ever_traded_users_behavoiour4 app ver added Dt 24 Jun",
+    "file": "queries/2026-06-24__23366__ever-traded-users-behavoiour4-app-ver-added-dt-24-jun.sql",
+    "updated_at": "2026-06-24T11:01:27.473Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22798,
+    "name": "PDP alt base complete journey",
+    "file": "queries/2026-06-23__22798__pdp-alt-base-complete-journey.sql",
+    "updated_at": "2026-06-23T21:54:10.839Z",
+    "categories": [
+      "pdp_alt_base",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23359,
+    "name": "PDB BASE vs LK base",
+    "file": "queries/2026-06-23__23359__pdb-base-vs-lk-base.sql",
+    "updated_at": "2026-06-23T21:51:28.554Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23358,
+    "name": "New Query",
+    "file": "queries/2026-06-23__23358__new-query.sql",
+    "updated_at": "2026-06-23T20:44:47.884Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23356,
+    "name": "monday to monday comparison",
+    "file": "queries/2026-06-23__23356__monday-to-monday-comparison.sql",
+    "updated_at": "2026-06-23T18:30:16.011Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23350,
+    "name": "Upcoming Stock SIPs - with >1 SIP (mandate) prt",
+    "file": "queries/2026-06-23__23350__upcoming-stock-sips---with-1-sip-mandate-prt.sql",
+    "updated_at": "2026-06-23T11:26:55.060Z",
+    "categories": [
+      "mf",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23349,
+    "name": "Upcoming Stock SIPs - with 1 SIP prt",
+    "file": "queries/2026-06-23__23349__upcoming-stock-sips---with-1-sip-prt.sql",
+    "updated_at": "2026-06-23T11:22:44.227Z",
+    "categories": [
+      "mf",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23346,
+    "name": "tnc_logs_oct2025.csv",
+    "file": "queries/2026-06-23__23346__tnc-logs-oct2025csv.sql",
+    "updated_at": "2026-06-23T08:18:04.545Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23341,
+    "name": "New Query",
+    "file": "queries/2026-06-23__23341__new-query.sql",
+    "updated_at": "2026-06-23T07:42:21.250Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23335,
+    "name": "v2 monthly sum brok old",
+    "file": "queries/2026-06-22__23335__v2-monthly-sum-brok-old.sql",
+    "updated_at": "2026-06-22T23:27:38.971Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23334,
+    "name": "new_brok_daily_v2_logic_prt",
+    "file": "queries/2026-06-22__23334__new-brok-daily-v2-logic-prt.sql",
+    "updated_at": "2026-06-22T23:18:45.939Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23333,
+    "name": "pml_product_orders_brokerage_table_daily. Dt . 23 Jun  ( OG )",
+    "file": "queries/2026-06-22__23333__pml-product-orders-brokerage-table-daily-dt-23-jun-og.sql",
+    "updated_at": "2026-06-22T22:24:37.073Z",
+    "categories": [
+      "mtf",
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23321,
+    "name": "VISHAL TRIVEDI ASK PMLA 1655",
+    "file": "queries/2026-06-22__23321__vishal-trivedi-ask-pmla-1655.sql",
+    "updated_at": "2026-06-22T08:40:21.129Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23320,
+    "name": "SWAP LK 1 -- with LK2 logic",
+    "file": "queries/2026-06-22__23320__swap-lk-1----with-lk2-logic.sql",
+    "updated_at": "2026-06-22T07:22:59.687Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23319,
+    "name": "SWAP LK2 -- Lk1 logic",
+    "file": "queries/2026-06-22__23319__swap-lk2----lk1-logic.sql",
+    "updated_at": "2026-06-22T07:22:27.148Z",
+    "categories": [
+      "lk1_ob_data_prep"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23316,
+    "name": "IPO Data by User level",
+    "file": "queries/2026-06-22__23316__ipo-data-by-user-level.sql",
+    "updated_at": "2026-06-22T05:25:51.020Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23314,
+    "name": "analytics_team.pml_product_orders_brokerage_table_daily Dt.22 jun ( MAIN LOGIC )",
+    "file": "queries/2026-06-21__23314__analytics-teampml-product-orders-brokerage-table-daily-dt22-jun-main-l.sql",
+    "updated_at": "2026-06-21T21:07:32.671Z",
+    "categories": [
+      "mtf",
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23236,
+    "name": "MTF sagar in profress dt 18 jun",
+    "file": "queries/2026-06-19__23236__mtf-sagar-in-profress-dt-18-jun.sql",
+    "updated_at": "2026-06-19T11:17:13.742Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23261,
+    "name": "New Query",
+    "file": "queries/2026-06-19__23261__new-query.sql",
+    "updated_at": "2026-06-19T11:04:58.831Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23253,
+    "name": "New Query",
+    "file": "queries/2026-06-19__23253__new-query.sql",
+    "updated_at": "2026-06-19T10:18:45.904Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23240,
+    "name": "NEW BROKERAGE V2 Dt. 19 jun",
+    "file": "queries/2026-06-18__23240__new-brokerage-v2-dt-19-jun.sql",
+    "updated_at": "2026-06-18T20:16:24.540Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23242,
+    "name": "Brokerage daily OLD v2",
+    "file": "queries/2026-06-18__23242__brokerage-daily-old-v2.sql",
+    "updated_at": "2026-06-18T20:15:13.685Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23241,
+    "name": "Brokerage Daily NEW V2",
+    "file": "queries/2026-06-18__23241__brokerage-daily-new-v2.sql",
+    "updated_at": "2026-06-18T20:14:36.746Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23214,
+    "name": "MTF ANALYSIS order turnover wise B/S",
+    "file": "queries/2026-06-18__23214__mtf-analysis-order-turnover-wise-bs.sql",
+    "updated_at": "2026-06-18T05:33:35.921Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23213,
+    "name": "New Query",
+    "file": "queries/2026-06-18__23213__new-query.sql",
+    "updated_at": "2026-06-18T04:55:40.244Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23182,
+    "name": "mtf sagar in progress",
+    "file": "queries/2026-06-18__23182__mtf-sagar-in-progress.sql",
+    "updated_at": "2026-06-18T03:02:07.836Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23208,
+    "name": "New Query",
+    "file": "queries/2026-06-17__23208__new-query.sql",
+    "updated_at": "2026-06-17T17:13:59.082Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23207,
+    "name": "New Query",
+    "file": "queries/2026-06-17__23207__new-query.sql",
+    "updated_at": "2026-06-17T17:06:42.049Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23111,
+    "name": "analytics_team.table_order_summary_d0_d1_d7 (dt. 15 jun)",
+    "file": "queries/2026-06-17__23111__analytics-teamtable-order-summary-d0-d1-d7-dt-15-jun.sql",
+    "updated_at": "2026-06-17T15:58:06.468Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23204,
+    "name": "New Query",
+    "file": "queries/2026-06-17__23204__new-query.sql",
+    "updated_at": "2026-06-17T15:16:04.558Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23203,
+    "name": "New Query",
+    "file": "queries/2026-06-17__23203__new-query.sql",
+    "updated_at": "2026-06-17T15:15:12.541Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23056,
+    "name": "NEW",
+    "file": "queries/2026-06-17__23056__new.sql",
+    "updated_at": "2026-06-17T12:47:27.841Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23195,
+    "name": "New Query",
+    "file": "queries/2026-06-17__23195__new-query.sql",
+    "updated_at": "2026-06-17T11:27:59.477Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23125,
+    "name": "ebu_base_mom_v5",
+    "file": "queries/2026-06-17__23125__ebu-base-mom-v5.sql",
+    "updated_at": "2026-06-17T10:10:41.483Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23178,
+    "name": "New Query",
+    "file": "queries/2026-06-17__23178__new-query.sql",
+    "updated_at": "2026-06-17T08:17:23.175Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23164,
+    "name": "PRT. finance_retention_cohorts_info_stg_p1 AUM",
+    "file": "queries/2026-06-16__23164__prt-finance-retention-cohorts-info-stg-p1-aum.sql",
+    "updated_at": "2026-06-16T17:55:26.980Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23163,
+    "name": "MTF User cohort , First time & repeat",
+    "file": "queries/2026-06-16__23163__mtf-user-cohort-first-time-repeat.sql",
+    "updated_at": "2026-06-16T17:54:19.166Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23159,
+    "name": "ebu monthly performance v5",
+    "file": "queries/2026-06-16__23159__ebu-monthly-performance-v5.sql",
+    "updated_at": "2026-06-16T13:04:11.225Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23136,
+    "name": "EBU performance v5",
+    "file": "queries/2026-06-16__23136__ebu-performance-v5.sql",
+    "updated_at": "2026-06-16T11:22:38.204Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23134,
+    "name": "New Query",
+    "file": "queries/2026-06-16__23134__new-query.sql",
+    "updated_at": "2026-06-16T05:16:39.806Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23121,
+    "name": "IR read to ft pre post closed funnel",
+    "file": "queries/2026-06-15__23121__ir-read-to-ft-pre-post-closed-funnel.sql",
+    "updated_at": "2026-06-15T12:35:45.364Z",
+    "categories": [
+      "funnel",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23112,
+    "name": "lk2 aws old back up ( dt 15 jun )",
+    "file": "queries/2026-06-15__23112__lk2-aws-old-back-up-dt-15-jun.sql",
+    "updated_at": "2026-06-15T04:18:31.378Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23110,
+    "name": "New Query",
+    "file": "queries/2026-06-14__23110__new-query.sql",
+    "updated_at": "2026-06-14T22:09:51.654Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23109,
+    "name": "New Query",
+    "file": "queries/2026-06-14__23109__new-query.sql",
+    "updated_at": "2026-06-14T21:21:55.836Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22976,
+    "name": "mf_sip_bifurcation_daily",
+    "file": "queries/2026-06-14__22976__mf-sip-bifurcation-daily.sql",
+    "updated_at": "2026-06-14T16:48:07.031Z",
+    "categories": [
+      "mf",
+      "monitoring"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22960,
+    "name": "MF_sip_bifurcation_monthly",
+    "file": "queries/2026-06-14__22960__mf-sip-bifurcation-monthly.sql",
+    "updated_at": "2026-06-14T15:36:14.122Z",
+    "categories": [
+      "mf",
+      "monitoring"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23078,
+    "name": "SMS airtel insertion",
+    "file": "queries/2026-06-14__23078__sms-airtel-insertion.sql",
+    "updated_at": "2026-06-14T01:49:19.976Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23077,
+    "name": "SMS airtel check s",
+    "file": "queries/2026-06-14__23077__sms-airtel-check-s.sql",
+    "updated_at": "2026-06-14T01:49:04.303Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23076,
+    "name": "SMS AIRTEL COPY FROM AWS",
+    "file": "queries/2026-06-14__23076__sms-airtel-copy-from-aws.sql",
+    "updated_at": "2026-06-14T01:48:36.109Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23075,
+    "name": "sms route mobile adjusted copy and insert after check",
+    "file": "queries/2026-06-14__23075__sms-route-mobile-adjusted-copy-and-insert-after-check.sql",
+    "updated_at": "2026-06-14T01:29:10.197Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23074,
+    "name": "sms route mobile and bct checks",
+    "file": "queries/2026-06-14__23074__sms-route-mobile-and-bct-checks.sql",
+    "updated_at": "2026-06-14T01:28:49.883Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23072,
+    "name": "Esign To traded  close funnel",
+    "file": "queries/2026-06-13__23072__esign-to-traded-close-funnel.sql",
+    "updated_at": "2026-06-13T11:53:07.157Z",
+    "categories": [
+      "onboarding",
+      "funnel",
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23071,
+    "name": "user count pre ir , post ir , post_esign_pre_ir",
+    "file": "queries/2026-06-12__23071__user-count-pre-ir-post-ir-post-esign-pre-ir.sql",
+    "updated_at": "2026-06-12T23:10:20.553Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23070,
+    "name": "pre post FT users IR ( dt .11 june )",
+    "file": "queries/2026-06-12__23070__pre-post-ft-users-ir-dt-11-june.sql",
+    "updated_at": "2026-06-12T18:33:53.132Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23069,
+    "name": "PRE POST FT user count",
+    "file": "queries/2026-06-12__23069__pre-post-ft-user-count.sql",
+    "updated_at": "2026-06-12T17:29:46.125Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23068,
+    "name": "New Query",
+    "file": "queries/2026-06-12__23068__new-query.sql",
+    "updated_at": "2026-06-12T17:14:29.206Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23067,
+    "name": "New Query",
+    "file": "queries/2026-06-12__23067__new-query.sql",
+    "updated_at": "2026-06-12T16:37:22.500Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22839,
+    "name": "deva internal",
+    "file": "queries/2026-06-12__22839__deva-internal.sql",
+    "updated_at": "2026-06-12T10:56:19.281Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22448,
+    "name": "routme mobile internal",
+    "file": "queries/2026-06-12__22448__routme-mobile-internal.sql",
+    "updated_at": "2026-06-12T10:19:27.552Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23064,
+    "name": "EBU BASE v4 + new base",
+    "file": "queries/2026-06-12__23064__ebu-base-v4-new-base.sql",
+    "updated_at": "2026-06-12T10:09:13.172Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23055,
+    "name": "AWS LK2 query",
+    "file": "queries/2026-06-12__23055__aws-lk2-query.sql",
+    "updated_at": "2026-06-12T07:06:39.528Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23050,
+    "name": "ebu base new , repeat , react",
+    "file": "queries/2026-06-12__23050__ebu-base-new-repeat-react.sql",
+    "updated_at": "2026-06-12T05:47:18.171Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23021,
+    "name": "ob_data_prep_test_with_workflow_lk2",
+    "file": "queries/2026-06-12__23021__ob-data-prep-test-with-workflow-lk2.sql",
+    "updated_at": "2026-06-12T05:35:47.277Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23048,
+    "name": "New Query",
+    "file": "queries/2026-06-12__23048__new-query.sql",
+    "updated_at": "2026-06-12T05:08:33.524Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23035,
+    "name": "New Query",
+    "file": "queries/2026-06-11__23035__new-query.sql",
+    "updated_at": "2026-06-11T20:21:20.190Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23032,
+    "name": "ever_traded_users_behavoiour4 backup (dt. 12 jun)",
+    "file": "queries/2026-06-11__23032__ever-traded-users-behavoiour4-backup-dt-12-jun.sql",
+    "updated_at": "2026-06-11T19:47:06.639Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23024,
+    "name": "VSH PREM query T-1 campaign data",
+    "file": "queries/2026-06-11__23024__vsh-prem-query-t-1-campaign-data.sql",
+    "updated_at": "2026-06-11T15:30:20.685Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22966,
+    "name": "New Query",
+    "file": "queries/2026-06-11__22966__new-query.sql",
+    "updated_at": "2026-06-11T14:03:35.187Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23020,
+    "name": "New Query",
+    "file": "queries/2026-06-11__23020__new-query.sql",
+    "updated_at": "2026-06-11T13:51:22.540Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23014,
+    "name": "4490286 user not in ir_revoke_users",
+    "file": "queries/2026-06-11__23014__4490286-user-not-in-ir-revoke-users.sql",
+    "updated_at": "2026-06-11T11:21:30.232Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23015,
+    "name": "4490286 in bo_request_queue",
+    "file": "queries/2026-06-11__23015__4490286-in-bo-request-queue.sql",
+    "updated_at": "2026-06-11T11:19:23.104Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 23013,
+    "name": "4490286 active in FO ir_users",
+    "file": "queries/2026-06-11__23013__4490286-active-in-fo-ir-users.sql",
+    "updated_at": "2026-06-11T10:54:59.923Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22978,
+    "name": "CST TEAM , Producr Txn Count",
+    "file": "queries/2026-06-10__22978__cst-team-producr-txn-count.sql",
+    "updated_at": "2026-06-10T16:23:01.514Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22975,
+    "name": "Index funds holders AUM",
+    "file": "queries/2026-06-10__22975__index-funds-holders-aum.sql",
+    "updated_at": "2026-06-10T13:31:04.465Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22964,
+    "name": "New Query",
+    "file": "queries/2026-06-10__22964__new-query.sql",
+    "updated_at": "2026-06-10T07:52:53.556Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22952,
+    "name": "MTF win back FINAL ( dt.10 jun 2026 ) 6mon PNL",
+    "file": "queries/2026-06-10__22952__mtf-win-back-final-dt10-jun-2026-6mon-pnl.sql",
+    "updated_at": "2026-06-10T06:46:40.353Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22951,
+    "name": "Auto2 :Trader Metrics- MD Template",
+    "file": "queries/2026-06-10__22951__auto2-trader-metrics--md-template.sql",
+    "updated_at": "2026-06-10T05:05:31.528Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22959,
+    "name": "New Query",
+    "file": "queries/2026-06-10__22959__new-query.sql",
+    "updated_at": "2026-06-10T05:00:01.358Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22954,
+    "name": "swap ob_data_prep ( avoid empty table )",
+    "file": "queries/2026-06-09__22954__swap-ob-data-prep-avoid-empty-table.sql",
+    "updated_at": "2026-06-09T20:44:46.978Z",
+    "categories": [
+      "lk1_ob_data_prep"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22953,
+    "name": "ob_data_prep_temp_with_workflow_lk1 (dt. 10 jun )",
+    "file": "queries/2026-06-09__22953__ob-data-prep-temp-with-workflow-lk1-dt-10-jun.sql",
+    "updated_at": "2026-06-09T20:44:20.539Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22936,
+    "name": "MTF HOLDING status buy/sell",
+    "file": "queries/2026-06-09__22936__mtf-holding-status-buysell.sql",
+    "updated_at": "2026-06-09T20:19:06.429Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22949,
+    "name": "mtf winback : activation count added",
+    "file": "queries/2026-06-09__22949__mtf-winback-activation-count-added.sql",
+    "updated_at": "2026-06-09T19:35:15.088Z",
+    "categories": [
+      "retention",
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22950,
+    "name": "Auto :Trader Metrics- MD Template Nov'24 data",
+    "file": "queries/2026-06-09__22950__auto-trader-metrics--md-template-nov24-data.sql",
+    "updated_at": "2026-06-09T18:47:53.468Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22935,
+    "name": "MTF winback all final structure ( dt. 8 jun )",
+    "file": "queries/2026-06-08__22935__mtf-winback-all-final-structure-dt-8-jun.sql",
+    "updated_at": "2026-06-08T16:17:44.701Z",
+    "categories": [
+      "retention",
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22937,
+    "name": "mtf avg holding days",
+    "file": "queries/2026-06-08__22937__mtf-avg-holding-days.sql",
+    "updated_at": "2026-06-08T14:19:41.215Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22929,
+    "name": "MTF winback all col ( dt. 8 jun )",
+    "file": "queries/2026-06-08__22929__mtf-winback-all-col-dt-8-jun.sql",
+    "updated_at": "2026-06-08T09:08:14.362Z",
+    "categories": [
+      "retention",
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22925,
+    "name": "New Query",
+    "file": "queries/2026-06-08__22925__new-query.sql",
+    "updated_at": "2026-06-08T06:51:00.046Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22923,
+    "name": "New Query",
+    "file": "queries/2026-06-08__22923__new-query.sql",
+    "updated_at": "2026-06-08T06:22:18.742Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22922,
+    "name": "New Query",
+    "file": "queries/2026-06-08__22922__new-query.sql",
+    "updated_at": "2026-06-08T06:02:30.881Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22920,
+    "name": "New Query",
+    "file": "queries/2026-06-08__22920__new-query.sql",
+    "updated_at": "2026-06-08T05:05:40.944Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21833,
+    "name": "analytics_team.vw_finance_aop_achieved",
+    "file": "queries/2026-06-06__21833__analytics-teamvw-finance-aop-achieved.sql",
+    "updated_at": "2026-06-06T06:05:06.458Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22784,
+    "name": "pml_product_orders_brokerage_table_v2 (INCREMENTAL AWS) dt. 28 may",
+    "file": "queries/2026-06-06__22784__pml-product-orders-brokerage-table-v2-incremental-aws-dt-28-may.sql",
+    "updated_at": "2026-06-06T03:52:42.663Z",
+    "categories": [
+      "mtf",
+      "mf",
+      "eq_trading",
+      "monitoring"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22906,
+    "name": "New Query",
+    "file": "queries/2026-06-05__22906__new-query.sql",
+    "updated_at": "2026-06-05T20:33:56.995Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22905,
+    "name": "New Query",
+    "file": "queries/2026-06-05__22905__new-query.sql",
+    "updated_at": "2026-06-05T20:33:16.233Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22903,
+    "name": "New Query",
+    "file": "queries/2026-06-05__22903__new-query.sql",
+    "updated_at": "2026-06-05T20:33:06.459Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22889,
+    "name": "Month on Month EQ AUM Users with channel tot_aum>100",
+    "file": "queries/2026-06-04__22889__month-on-month-eq-aum-users-with-channel-tot-aum100.sql",
+    "updated_at": "2026-06-04T17:51:22.220Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22884,
+    "name": "New Query",
+    "file": "queries/2026-06-04__22884__new-query.sql",
+    "updated_at": "2026-06-04T11:14:14.014Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22272,
+    "name": "EBU HOLDING DATA ( Vishal )",
+    "file": "queries/2026-06-04__22272__ebu-holding-data-vishal.sql",
+    "updated_at": "2026-06-04T09:07:44.099Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22875,
+    "name": "sms internal valid checks",
+    "file": "queries/2026-06-04__22875__sms-internal-valid-checks.sql",
+    "updated_at": "2026-06-04T04:52:06.178Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22874,
+    "name": "SMS internal insert",
+    "file": "queries/2026-06-04__22874__sms-internal-insert.sql",
+    "updated_at": "2026-06-04T04:51:37.562Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22871,
+    "name": "LIST of accepted tnc ( NOV 25 to MAR 26 )",
+    "file": "queries/2026-06-03__22871__list-of-accepted-tnc-nov-25-to-mar-26.sql",
+    "updated_at": "2026-06-03T14:10:34.752Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22862,
+    "name": "MTF winback (in processs)",
+    "file": "queries/2026-06-03__22862__mtf-winback-in-processs.sql",
+    "updated_at": "2026-06-03T08:19:40.680Z",
+    "categories": [
+      "retention",
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22834,
+    "name": "analytics_team.vw_user_d0_d1_d7 ( 2 jun )",
+    "file": "queries/2026-06-01__22834__analytics-teamvw-user-d0-d1-d7-2-jun.sql",
+    "updated_at": "2026-06-01T21:28:16.742Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22835,
+    "name": "VIEW analytics_team.vw_order_d0_d1_d7 (2 jun)",
+    "file": "queries/2026-06-01__22835__view-analytics-teamvw-order-d0-d1-d7-2-jun.sql",
+    "updated_at": "2026-06-01T21:27:56.445Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22741,
+    "name": "LIVE DAU ( Dt.25 may 26 ) Corr (LK Created View)",
+    "file": "queries/2026-06-01__22741__live-dau-dt25-may-26-corr-lk-created-view.sql",
+    "updated_at": "2026-06-01T18:36:00.361Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22829,
+    "name": "New Query",
+    "file": "queries/2026-06-01__22829__new-query.sql",
+    "updated_at": "2026-06-01T13:20:38.610Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22833,
+    "name": "user list aum>= Rs 1L NT 30 D in MARGIN",
+    "file": "queries/2026-06-01__22833__user-list-aum-rs-1l-nt-30-d-in-margin.sql",
+    "updated_at": "2026-06-01T10:52:57.600Z",
+    "categories": [
+      "mtf",
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22827,
+    "name": "ALL Product MTU's",
+    "file": "queries/2026-06-01__22827__all-product-mtus.sql",
+    "updated_at": "2026-06-01T05:15:19.849Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22815,
+    "name": "List of Users Opted for Monthly Settlement",
+    "file": "queries/2026-05-29__22815__list-of-users-opted-for-monthly-settlement.sql",
+    "updated_at": "2026-05-29T15:11:30.338Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22802,
+    "name": "REQ1  Not Traded in Last 20 Days with Ledger Balance > 0",
+    "file": "queries/2026-05-29__22802__req1-not-traded-in-last-20-days-with-ledger-balance-0.sql",
+    "updated_at": "2026-05-29T12:55:42.144Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22113,
+    "name": "IR active , pml app user , visit , product focused",
+    "file": "queries/2026-05-29__22113__ir-active-pml-app-user-visit-product-focused.sql",
+    "updated_at": "2026-05-29T07:29:23.092Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22736,
+    "name": "PRO MAX",
+    "file": "queries/2026-05-28__22736__pro-max.sql",
+    "updated_at": "2026-05-28T20:19:18.997Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22792,
+    "name": "dt_txn_info_2026_05_27",
+    "file": "queries/2026-05-28__22792__dt-txn-info-2026-05-27.sql",
+    "updated_at": "2026-05-28T20:06:02.112Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22787,
+    "name": "Orders - D0 D1 D7",
+    "file": "queries/2026-05-28__22787__orders---d0-d1-d7.sql",
+    "updated_at": "2026-05-28T11:17:35.803Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22788,
+    "name": "users D0 D1 D7",
+    "file": "queries/2026-05-28__22788__users-d0-d1-d7.sql",
+    "updated_at": "2026-05-28T10:37:08.842Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22774,
+    "name": "analytics_team.pml_product_brokerage_daily",
+    "file": "queries/2026-05-27__22774__analytics-teampml-product-brokerage-daily.sql",
+    "updated_at": "2026-05-27T10:08:10.855Z",
+    "categories": [
+      "mtf",
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22773,
+    "name": "analytics_team.pml_product_orders_daily ( PRT check )",
+    "file": "queries/2026-05-27__22773__analytics-teampml-product-orders-daily-prt-check.sql",
+    "updated_at": "2026-05-27T10:01:32.148Z",
+    "categories": [
+      "mtf",
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22771,
+    "name": "ob_data_prep_temp_with_workflow_lk1 (dt 27 may 26) AWS)",
+    "file": "queries/2026-05-27__22771__ob-data-prep-temp-with-workflow-lk1-dt-27-may-26-aws.sql",
+    "updated_at": "2026-05-27T06:08:54.674Z",
+    "categories": [
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22770,
+    "name": "analytics_team.user_wise_brokerage_daily_v2",
+    "file": "queries/2026-05-27__22770__analytics-teamuser-wise-brokerage-daily-v2.sql",
+    "updated_at": "2026-05-27T04:21:02.542Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22769,
+    "name": "SMS recon Internal ingestion ( normal CSV )",
+    "file": "queries/2026-05-26__22769__sms-recon-internal-ingestion-normal-csv.sql",
+    "updated_at": "2026-05-26T22:43:05.545Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22768,
+    "name": "SMS recon Internal ingestion ( PIPE CSV )",
+    "file": "queries/2026-05-26__22768__sms-recon-internal-ingestion-pipe-csv.sql",
+    "updated_at": "2026-05-26T22:42:57.012Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22753,
+    "name": "TE # 2 -analytics_team.te_migration_mtf_fno [1k]",
+    "file": "queries/2026-05-26__22753__te-2--analytics-teamte-migration-mtf-fno-1k.sql",
+    "updated_at": "2026-05-26T11:50:41.733Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22752,
+    "name": "TE # 1 - analytics_team.te_migration_only_cash_no_mtf_no_fno",
+    "file": "queries/2026-05-26__22752__te-1---analytics-teamte-migration-only-cash-no-mtf-no-fno.sql",
+    "updated_at": "2026-05-26T11:50:14.887Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22760,
+    "name": "analytics_team.NCRP_Rejection_Report ( with fms left join )",
+    "file": "queries/2026-05-26__22760__analytics-teamncrp-rejection-report-with-fms-left-join.sql",
+    "updated_at": "2026-05-26T11:16:57.059Z",
+    "categories": [
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22754,
+    "name": "TE 3# req",
+    "file": "queries/2026-05-26__22754__te-3-req.sql",
+    "updated_at": "2026-05-26T10:05:52.478Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22742,
+    "name": "PRT LIVE DAU METRIC ( funnel count )",
+    "file": "queries/2026-05-25__22742__prt-live-dau-metric-funnel-count.sql",
+    "updated_at": "2026-05-25T17:39:59.445Z",
+    "categories": [
+      "funnel"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22740,
+    "name": "New Query",
+    "file": "queries/2026-05-25__22740__new-query.sql",
+    "updated_at": "2026-05-25T16:50:43.383Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22581,
+    "name": "LIVE DAU (PRT )",
+    "file": "queries/2026-05-25__22581__live-dau-prt.sql",
+    "updated_at": "2026-05-25T12:59:07.797Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22735,
+    "name": "Ucc is generated in Oct'25 to Mar'26 but IR not active",
+    "file": "queries/2026-05-25__22735__ucc-is-generated-in-oct25-to-mar26-but-ir-not-active.sql",
+    "updated_at": "2026-05-25T10:52:37.266Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22709,
+    "name": "PRO MAX ETF bifuracte",
+    "file": "queries/2026-05-25__22709__pro-max-etf-bifuracte.sql",
+    "updated_at": "2026-05-25T10:06:27.114Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22540,
+    "name": "DAU METRICS 2",
+    "file": "queries/2026-05-25__22540__dau-metrics-2.sql",
+    "updated_at": "2026-05-25T06:56:46.452Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22708,
+    "name": "New Query",
+    "file": "queries/2026-05-23__22708__new-query.sql",
+    "updated_at": "2026-05-23T09:38:08.711Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22699,
+    "name": "New Query",
+    "file": "queries/2026-05-22__22699__new-query.sql",
+    "updated_at": "2026-05-22T15:18:07.001Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22672,
+    "name": "AG : ETF Today Turnover Counter",
+    "file": "queries/2026-05-22__22672__ag-etf-today-turnover-counter.sql",
+    "updated_at": "2026-05-22T11:42:28.094Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22674,
+    "name": "AG : ETF WoW Last 4 Weeks",
+    "file": "queries/2026-05-22__22674__ag-etf-wow-last-4-weeks.sql",
+    "updated_at": "2026-05-22T05:09:22.544Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22679,
+    "name": "AG : ETF MTD Business Snapshot",
+    "file": "queries/2026-05-21__22679__ag-etf-mtd-business-snapshot.sql",
+    "updated_at": "2026-05-21T21:19:06.280Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22685,
+    "name": "AG : ETF Current Month Retention M0-M24+",
+    "file": "queries/2026-05-21__22685__ag-etf-current-month-retention-m0-m24.sql",
+    "updated_at": "2026-05-21T18:09:22.258Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22684,
+    "name": "AG : ETF DTU FTD Month Split",
+    "file": "queries/2026-05-21__22684__ag-etf-dtu-ftd-month-split.sql",
+    "updated_at": "2026-05-21T17:59:51.204Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22683,
+    "name": "AG : ETF User Retention Cohort",
+    "file": "queries/2026-05-21__22683__ag-etf-user-retention-cohort.sql",
+    "updated_at": "2026-05-21T17:59:46.135Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22675,
+    "name": "AG : ETF Daily Orders DOD Table",
+    "file": "queries/2026-05-21__22675__ag-etf-daily-orders-dod-table.sql",
+    "updated_at": "2026-05-21T17:37:00.039Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22681,
+    "name": "AG : ETF New SIPs Today Counter",
+    "file": "queries/2026-05-21__22681__ag-etf-new-sips-today-counter.sql",
+    "updated_at": "2026-05-21T17:35:55.891Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22680,
+    "name": "AG : ETF New User Monthly",
+    "file": "queries/2026-05-21__22680__ag-etf-new-user-monthly.sql",
+    "updated_at": "2026-05-21T17:35:46.839Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22678,
+    "name": "AG : ETF New User Today",
+    "file": "queries/2026-05-21__22678__ag-etf-new-user-today.sql",
+    "updated_at": "2026-05-21T17:35:45.843Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22676,
+    "name": "AG : ETF MOM User Movement",
+    "file": "queries/2026-05-21__22676__ag-etf-mom-user-movement.sql",
+    "updated_at": "2026-05-21T17:35:44.861Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22677,
+    "name": "AG : ETF DOD User Movement",
+    "file": "queries/2026-05-21__22677__ag-etf-dod-user-movement.sql",
+    "updated_at": "2026-05-21T17:35:42.391Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22673,
+    "name": "AG : ETF AUM Overall Counter",
+    "file": "queries/2026-05-21__22673__ag-etf-aum-overall-counter.sql",
+    "updated_at": "2026-05-21T17:35:30.933Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22671,
+    "name": "AG : ETF DTU MTU Counter",
+    "file": "queries/2026-05-21__22671__ag-etf-dtu-mtu-counter.sql",
+    "updated_at": "2026-05-21T17:34:24.953Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22640,
+    "name": "\"ETF AUM Holders — App Visitors (Last 1M) with No Trades in 2M\"",
+    "file": "queries/2026-05-21__22640__etf-aum-holders-app-visitors-last-1m-with-no-trades-in-2m.sql",
+    "updated_at": "2026-05-21T06:04:17.642Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22637,
+    "name": "VW analytics_silver.mf_txn_clean",
+    "file": "queries/2026-05-21__22637__vw-analytics-silvermf-txn-clean.sql",
+    "updated_at": "2026-05-21T04:26:50.359Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22638,
+    "name": "VW analytics_silver.mf_user_wise_daily",
+    "file": "queries/2026-05-21__22638__vw-analytics-silvermf-user-wise-daily.sql",
+    "updated_at": "2026-05-21T04:05:31.646Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22633,
+    "name": "VW analytics_silver.mf_user_active_sip",
+    "file": "queries/2026-05-21__22633__vw-analytics-silvermf-user-active-sip.sql",
+    "updated_at": "2026-05-21T04:04:35.025Z",
+    "categories": [
+      "mf",
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22576,
+    "name": "sip MF/eq hourly datta",
+    "file": "queries/2026-05-21__22576__sip-mfeq-hourly-datta.sql",
+    "updated_at": "2026-05-21T03:23:29.695Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22636,
+    "name": "New Query",
+    "file": "queries/2026-05-20__22636__new-query.sql",
+    "updated_at": "2026-05-20T21:16:03.965Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22630,
+    "name": "New Query",
+    "file": "queries/2026-05-20__22630__new-query.sql",
+    "updated_at": "2026-05-20T15:42:03.293Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22629,
+    "name": "INTRADAY user order brok",
+    "file": "queries/2026-05-20__22629__intraday-user-order-brok.sql",
+    "updated_at": "2026-05-20T15:40:17.743Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22618,
+    "name": "TNC Accept date range",
+    "file": "queries/2026-05-20__22618__tnc-accept-date-range.sql",
+    "updated_at": "2026-05-20T10:12:04.979Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22617,
+    "name": "user  - full tnc history",
+    "file": "queries/2026-05-20__22617__user---full-tnc-history.sql",
+    "updated_at": "2026-05-20T09:55:14.058Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": [
+      "agentic",
+      "user_tnc_accept",
+      "user-profile"
+    ]
+  },
+  {
+    "id": 22616,
+    "name": "AGENT QUERY : tnc_id 33 user duplicate check",
+    "file": "queries/2026-05-20__22616__agent-query-tnc-id-33-user-duplicate-check.sql",
+    "updated_at": "2026-05-20T09:44:20.772Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": [
+      "agent",
+      "tnc",
+      "data-quality"
+    ]
+  },
+  {
+    "id": 22614,
+    "name": "agentic query",
+    "file": "queries/2026-05-20__22614__agentic-query.sql",
+    "updated_at": "2026-05-20T09:37:40.613Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": [
+      "agentic",
+      "user_tnc_accept",
+      "performance",
+      "id-range-map"
+    ]
+  },
+  {
+    "id": 22599,
+    "name": "AGENT QUERY: scheme month aggregation pattern",
+    "file": "queries/2026-05-20__22599__agent-query-scheme-month-aggregation-pattern.sql",
+    "updated_at": "2026-05-20T05:59:01.873Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": [
+      "agent-query",
+      "silver-redesign"
+    ]
+  },
+  {
+    "id": 22598,
+    "name": "AGENT QUERY: ucc vs pm_user_id relationship",
+    "file": "queries/2026-05-20__22598__agent-query-ucc-vs-pm-user-id-relationship.sql",
+    "updated_at": "2026-05-20T05:58:56.004Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": [
+      "agent-query",
+      "silver-redesign"
+    ]
+  },
+  {
+    "id": 22597,
+    "name": "AGENT QUERY: MAU MTU monthly pattern validation",
+    "file": "queries/2026-05-20__22597__agent-query-mau-mtu-monthly-pattern-validation.sql",
+    "updated_at": "2026-05-20T05:58:50.600Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": [
+      "agent-query",
+      "silver-redesign"
+    ]
+  },
+  {
+    "id": 22595,
+    "name": "MF SILVER 2 trial",
+    "file": "queries/2026-05-20__22595__mf-silver-2-trial.sql",
+    "updated_at": "2026-05-20T05:38:21.600Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22593,
+    "name": "AGENT QUERY: mf_transaction object type check",
+    "file": "queries/2026-05-20__22593__agent-query-mf-transaction-object-type-check.sql",
+    "updated_at": "2026-05-20T05:28:14.572Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": [
+      "agent-query",
+      "schema-validation"
+    ]
+  },
+  {
+    "id": 22591,
+    "name": "AGENT QUERY: initiated_by_sip distinct values",
+    "file": "queries/2026-05-20__22591__agent-query-initiated-by-sip-distinct-values.sql",
+    "updated_at": "2026-05-20T05:11:59.881Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": [
+      "agent-query",
+      "silver-validation"
+    ]
+  },
+  {
+    "id": 22590,
+    "name": "AGENT QUERY: payment method values distribution",
+    "file": "queries/2026-05-20__22590__agent-query-payment-method-values-distribution.sql",
+    "updated_at": "2026-05-20T05:11:57.254Z",
+    "categories": [
+      "payments"
+    ],
+    "tags": [
+      "agent-query",
+      "silver-validation"
+    ]
+  },
+  {
+    "id": 22589,
+    "name": "AGENT QUERY: SIP installment null coverage",
+    "file": "queries/2026-05-20__22589__agent-query-sip-installment-null-coverage.sql",
+    "updated_at": "2026-05-20T05:11:46.444Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": [
+      "agent-query",
+      "silver-validation"
+    ]
+  },
+  {
+    "id": 22588,
+    "name": "New Query",
+    "file": "queries/2026-05-20__22588__new-query.sql",
+    "updated_at": "2026-05-20T05:06:49.723Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22586,
+    "name": "New Query",
+    "file": "queries/2026-05-20__22586__new-query.sql",
+    "updated_at": "2026-05-20T04:44:24.037Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22585,
+    "name": "New Query",
+    "file": "queries/2026-05-20__22585__new-query.sql",
+    "updated_at": "2026-05-20T04:17:55.225Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22580,
+    "name": "New Query",
+    "file": "queries/2026-05-19__22580__new-query.sql",
+    "updated_at": "2026-05-19T17:53:57.221Z",
+    "categories": [
+      "onboarding",
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22579,
+    "name": "DAU user Level Data",
+    "file": "queries/2026-05-19__22579__dau-user-level-data.sql",
+    "updated_at": "2026-05-19T17:31:45.401Z",
+    "categories": [
+      "onboarding",
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22573,
+    "name": "New Query",
+    "file": "queries/2026-05-19__22573__new-query.sql",
+    "updated_at": "2026-05-19T12:25:37.256Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22567,
+    "name": "New Query",
+    "file": "queries/2026-05-19__22567__new-query.sql",
+    "updated_at": "2026-05-19T11:29:10.524Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22566,
+    "name": "New Query",
+    "file": "queries/2026-05-19__22566__new-query.sql",
+    "updated_at": "2026-05-19T11:28:11.857Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22565,
+    "name": "SIP DOD",
+    "file": "queries/2026-05-19__22565__sip-dod.sql",
+    "updated_at": "2026-05-19T10:57:32.487Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22558,
+    "name": "SIP MOM total , new , retain , activate",
+    "file": "queries/2026-05-19__22558__sip-mom-total-new-retain-activate.sql",
+    "updated_at": "2026-05-19T10:08:35.721Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22563,
+    "name": "New Query",
+    "file": "queries/2026-05-19__22563__new-query.sql",
+    "updated_at": "2026-05-19T09:30:19.167Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22557,
+    "name": "DAU User base",
+    "file": "queries/2026-05-19__22557__dau-user-base.sql",
+    "updated_at": "2026-05-19T08:12:04.199Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22543,
+    "name": "TNC Accpeted user count (VSH )",
+    "file": "queries/2026-05-18__22543__tnc-accpeted-user-count-vsh.sql",
+    "updated_at": "2026-05-18T15:14:32.509Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22538,
+    "name": "DAU metrics",
+    "file": "queries/2026-05-18__22538__dau-metrics.sql",
+    "updated_at": "2026-05-18T08:39:22.335Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22537,
+    "name": "MTU_user_ids(VNL)",
+    "file": "queries/2026-05-18__22537__mtu-user-idsvnl.sql",
+    "updated_at": "2026-05-18T05:12:00.040Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22535,
+    "name": "VW_order_summary_user_Lvl_LK(DO,D1,D7))[PRT]",
+    "file": "queries/2026-05-18__22535__vw-order-summary-user-lvl-lkdod1d7prt.sql",
+    "updated_at": "2026-05-18T04:52:44.333Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22424,
+    "name": "new1 analytics_team.ob_data_prep_temp_with_workflow_lk1",
+    "file": "queries/2026-05-18__22424__new1-analytics-teamob-data-prep-temp-with-workflow-lk1.sql",
+    "updated_at": "2026-05-18T04:27:34.029Z",
+    "categories": [
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22517,
+    "name": "SIP Pulse Matrix (AUTO ) new , retain , activate",
+    "file": "queries/2026-05-17__22517__sip-pulse-matrix-auto-new-retain-activate.sql",
+    "updated_at": "2026-05-17T17:40:24.072Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22534,
+    "name": "LIVE APP VISIT D0 D1 D7",
+    "file": "queries/2026-05-17__22534__live-app-visit-d0-d1-d7.sql",
+    "updated_at": "2026-05-17T17:38:10.166Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22522,
+    "name": "AOP acheived Dt. 16 May 26 ( IR as per trading day )",
+    "file": "queries/2026-05-16__22522__aop-acheived-dt-16-may-26-ir-as-per-trading-day.sql",
+    "updated_at": "2026-05-16T07:47:57.420Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22521,
+    "name": "New Query",
+    "file": "queries/2026-05-16__22521__new-query.sql",
+    "updated_at": "2026-05-16T07:32:13.387Z",
+    "categories": [
+      "funnel"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22506,
+    "name": "LK Workflow View Dt. 15 may 26(recent one)",
+    "file": "queries/2026-05-15__22506__lk-workflow-view-dt-15-may-26recent-one.sql",
+    "updated_at": "2026-05-15T19:39:20.159Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22516,
+    "name": "SIP Pulse Matrix  (manual dt ) new , retain , activate",
+    "file": "queries/2026-05-15__22516__sip-pulse-matrix-manual-dt-new-retain-activate.sql",
+    "updated_at": "2026-05-15T16:46:08.933Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22513,
+    "name": "EBU (ETF_aum , fund , MTU ) flag , Stock invest bucket (PRT )",
+    "file": "queries/2026-05-15__22513__ebu-etf-aum-fund-mtu-flag-stock-invest-bucket-prt.sql",
+    "updated_at": "2026-05-15T11:37:42.633Z",
+    "categories": [
+      "mtf",
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22426,
+    "name": "DTU, DAU, MTU, MAU - Activation month split - PREV 2 month",
+    "file": "queries/2026-05-15__22426__dtu-dau-mtu-mau---activation-month-split---prev-2-month.sql",
+    "updated_at": "2026-05-15T11:02:40.049Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22511,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22511__new-query.sql",
+    "updated_at": "2026-05-15T09:59:06.647Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22247,
+    "name": "view LK workflow with fno proof & ETF sip new user added  (PRT)",
+    "file": "queries/2026-05-15__22247__view-lk-workflow-with-fno-proof-etf-sip-new-user-added-prt.sql",
+    "updated_at": "2026-05-15T08:53:08.634Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22504,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22504__new-query.sql",
+    "updated_at": "2026-05-15T06:24:17.050Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22503,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22503__new-query.sql",
+    "updated_at": "2026-05-15T06:20:52.565Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22502,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22502__new-query.sql",
+    "updated_at": "2026-05-15T06:20:38.075Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22501,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22501__new-query.sql",
+    "updated_at": "2026-05-15T06:20:19.419Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22500,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22500__new-query.sql",
+    "updated_at": "2026-05-15T06:19:43.131Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22499,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22499__new-query.sql",
+    "updated_at": "2026-05-15T06:19:34.920Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22498,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22498__new-query.sql",
+    "updated_at": "2026-05-15T06:18:34.605Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22497,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22497__new-query.sql",
+    "updated_at": "2026-05-15T06:18:24.161Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22496,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22496__new-query.sql",
+    "updated_at": "2026-05-15T06:18:13.052Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22495,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22495__new-query.sql",
+    "updated_at": "2026-05-15T06:18:08.728Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22494,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22494__new-query.sql",
+    "updated_at": "2026-05-15T06:17:29.311Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22493,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22493__new-query.sql",
+    "updated_at": "2026-05-15T06:17:24.925Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22492,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22492__new-query.sql",
+    "updated_at": "2026-05-15T06:17:22.028Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22491,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22491__new-query.sql",
+    "updated_at": "2026-05-15T06:17:17.963Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22490,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22490__new-query.sql",
+    "updated_at": "2026-05-15T06:17:09.282Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22489,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22489__new-query.sql",
+    "updated_at": "2026-05-15T06:17:03.501Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22488,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22488__new-query.sql",
+    "updated_at": "2026-05-15T06:16:35.311Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22487,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22487__new-query.sql",
+    "updated_at": "2026-05-15T06:16:32.170Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22486,
+    "name": "New Query",
+    "file": "queries/2026-05-15__22486__new-query.sql",
+    "updated_at": "2026-05-15T06:16:28.676Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22483,
+    "name": "Silver 2  order_summmary",
+    "file": "queries/2026-05-14__22483__silver-2-order-summmary.sql",
+    "updated_at": "2026-05-14T20:04:54.515Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22477,
+    "name": "brokerage daily v2 aws",
+    "file": "queries/2026-05-14__22477__brokerage-daily-v2-aws.sql",
+    "updated_at": "2026-05-14T10:00:16.567Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22476,
+    "name": "VIEW analytics_team.mtf_order_data",
+    "file": "queries/2026-05-14__22476__view-analytics-teammtf-order-data.sql",
+    "updated_at": "2026-05-14T07:36:36.335Z",
+    "categories": [
+      "onboarding"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22377,
+    "name": "EBU M0-M24 , (EQ_aum , fund , MTU ) flag , Stock invest bucket (PRT )",
+    "file": "queries/2026-05-14__22377__ebu-m0-m24-eq-aum-fund-mtu-flag-stock-invest-bucket-prt.sql",
+    "updated_at": "2026-05-14T07:31:03.109Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22455,
+    "name": "New Query",
+    "file": "queries/2026-05-13__22455__new-query.sql",
+    "updated_at": "2026-05-13T22:09:52.478Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22457,
+    "name": "New Query",
+    "file": "queries/2026-05-13__22457__new-query.sql",
+    "updated_at": "2026-05-13T20:45:00.556Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22456,
+    "name": "New Query",
+    "file": "queries/2026-05-13__22456__new-query.sql",
+    "updated_at": "2026-05-13T20:43:00.989Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22435,
+    "name": "OLD view data",
+    "file": "queries/2026-05-13__22435__old-view-data.sql",
+    "updated_at": "2026-05-13T07:47:36.769Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22422,
+    "name": "prt personal LMTD logic workflow",
+    "file": "queries/2026-05-13__22422__prt-personal-lmtd-logic-workflow.sql",
+    "updated_at": "2026-05-13T05:52:46.488Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22425,
+    "name": "view LK workflow with Any product trade (PRT) 13 may 2026 onwards",
+    "file": "queries/2026-05-12__22425__view-lk-workflow-with-any-product-trade-prt-13-may-2026-onwards.sql",
+    "updated_at": "2026-05-12T22:06:54.997Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22423,
+    "name": "old ob_data_prep_temp_with_workflow_lk1 (as on 13 may 26 )",
+    "file": "queries/2026-05-12__22423__old-ob-data-prep-temp-with-workflow-lk1-as-on-13-may-26.sql",
+    "updated_at": "2026-05-12T19:01:15.024Z",
+    "categories": [
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22417,
+    "name": "New Query",
+    "file": "queries/2026-05-12__22417__new-query.sql",
+    "updated_at": "2026-05-12T18:10:54.142Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22412,
+    "name": "New Query",
+    "file": "queries/2026-05-12__22412__new-query.sql",
+    "updated_at": "2026-05-12T17:46:10.307Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22403,
+    "name": "New Query",
+    "file": "queries/2026-05-12__22403__new-query.sql",
+    "updated_at": "2026-05-12T17:32:21.332Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22404,
+    "name": "New Query",
+    "file": "queries/2026-05-12__22404__new-query.sql",
+    "updated_at": "2026-05-12T17:16:59.205Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22401,
+    "name": "LK workflow view lmtd logic update",
+    "file": "queries/2026-05-12__22401__lk-workflow-view-lmtd-logic-update.sql",
+    "updated_at": "2026-05-12T16:28:56.019Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22400,
+    "name": "New Query",
+    "file": "queries/2026-05-12__22400__new-query.sql",
+    "updated_at": "2026-05-12T16:25:39.058Z",
+    "categories": [
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22390,
+    "name": "First Sip",
+    "file": "queries/2026-05-12__22390__first-sip.sql",
+    "updated_at": "2026-05-12T11:05:49.379Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22317,
+    "name": "MTF DTU - FTD Month Split (EBU)",
+    "file": "queries/2026-05-12__22317__mtf-dtu---ftd-month-split-ebu.sql",
+    "updated_at": "2026-05-12T08:23:02.835Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22383,
+    "name": "MTF",
+    "file": "queries/2026-05-12__22383__mtf.sql",
+    "updated_at": "2026-05-12T06:40:02.807Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22376,
+    "name": "Party Code wise MTF ALL Info(Revised: all months from 2024-09) + MTF Ltd",
+    "file": "queries/2026-05-12__22376__party-code-wise-mtf-all-inforevised-all-months-from-2024-09-mtf-ltd.sql",
+    "updated_at": "2026-05-12T04:19:12.300Z",
+    "categories": [
+      "onboarding",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22382,
+    "name": "Live dashboard  user journey and trade",
+    "file": "queries/2026-05-11__22382__live-dashboard-user-journey-and-trade.sql",
+    "updated_at": "2026-05-11T18:12:15.561Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22381,
+    "name": "New Query",
+    "file": "queries/2026-05-11__22381__new-query.sql",
+    "updated_at": "2026-05-11T15:46:52.276Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22342,
+    "name": "DOD MTF Activity",
+    "file": "queries/2026-05-11__22342__dod-mtf-activity.sql",
+    "updated_at": "2026-05-11T11:16:55.912Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22358,
+    "name": "User wise AUM & Frequency bucket",
+    "file": "queries/2026-05-11__22358__user-wise-aum-frequency-bucket.sql",
+    "updated_at": "2026-05-11T08:04:19.927Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22356,
+    "name": "New Query",
+    "file": "queries/2026-05-11__22356__new-query.sql",
+    "updated_at": "2026-05-11T07:38:54.416Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22355,
+    "name": "New Query",
+    "file": "queries/2026-05-11__22355__new-query.sql",
+    "updated_at": "2026-05-11T07:24:21.805Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22354,
+    "name": "MOM MTF new , reactivated , stopped users",
+    "file": "queries/2026-05-11__22354__mom-mtf-new-reactivated-stopped-users.sql",
+    "updated_at": "2026-05-11T07:17:28.832Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22348,
+    "name": "DOD MTF new , reactivated , stopped users",
+    "file": "queries/2026-05-11__22348__dod-mtf-new-reactivated-stopped-users.sql",
+    "updated_at": "2026-05-11T07:13:19.556Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22352,
+    "name": "Copy of (#22317) MTF DTU - FTD Month Split (EBU)",
+    "file": "queries/2026-05-11__22352__copy-of-22317-mtf-dtu---ftd-month-split-ebu.sql",
+    "updated_at": "2026-05-11T05:51:08.717Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22347,
+    "name": "MTF Monthly Business Snapshot",
+    "file": "queries/2026-05-11__22347__mtf-monthly-business-snapshot.sql",
+    "updated_at": "2026-05-11T05:35:34.027Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22345,
+    "name": "MTF current month retention M0-",
+    "file": "queries/2026-05-11__22345__mtf-current-month-retention-m0.sql",
+    "updated_at": "2026-05-11T05:17:04.533Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22350,
+    "name": "Copy of (#22345) MTF current month retention M0-",
+    "file": "queries/2026-05-11__22350__copy-of-22345-mtf-current-month-retention-m0.sql",
+    "updated_at": "2026-05-11T04:48:35.718Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22332,
+    "name": "MTF MTU DTU",
+    "file": "queries/2026-05-11__22332__mtf-mtu-dtu.sql",
+    "updated_at": "2026-05-11T04:44:17.570Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22349,
+    "name": "New Query",
+    "file": "queries/2026-05-10__22349__new-query.sql",
+    "updated_at": "2026-05-10T22:30:16.770Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22346,
+    "name": "MTF Brokerage , Interest DOD",
+    "file": "queries/2026-05-10__22346__mtf-brokerage-interest-dod.sql",
+    "updated_at": "2026-05-10T20:38:11.166Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22340,
+    "name": "MTF USER RETENTION",
+    "file": "queries/2026-05-10__22340__mtf-user-retention.sql",
+    "updated_at": "2026-05-10T20:12:53.015Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22344,
+    "name": "mtf montly user all details ( interest , brok , orders , TO , FA , booksize )",
+    "file": "queries/2026-05-10__22344__mtf-montly-user-all-details-interest-brok-orders-to-fa-booksize.sql",
+    "updated_at": "2026-05-10T19:16:11.110Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22343,
+    "name": "New Query",
+    "file": "queries/2026-05-10__22343__new-query.sql",
+    "updated_at": "2026-05-10T16:18:25.068Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22341,
+    "name": "New Query",
+    "file": "queries/2026-05-10__22341__new-query.sql",
+    "updated_at": "2026-05-10T01:16:36.962Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22339,
+    "name": "New Query",
+    "file": "queries/2026-05-09__22339__new-query.sql",
+    "updated_at": "2026-05-09T23:20:03.050Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22338,
+    "name": "New User Monthly MTF",
+    "file": "queries/2026-05-09__22338__new-user-monthly-mtf.sql",
+    "updated_at": "2026-05-09T21:40:36.772Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22335,
+    "name": "mtf new user details",
+    "file": "queries/2026-05-09__22335__mtf-new-user-details.sql",
+    "updated_at": "2026-05-09T21:21:07.316Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22337,
+    "name": "New Query",
+    "file": "queries/2026-05-09__22337__new-query.sql",
+    "updated_at": "2026-05-09T21:06:15.796Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22336,
+    "name": "New Query",
+    "file": "queries/2026-05-09__22336__new-query.sql",
+    "updated_at": "2026-05-09T21:02:02.958Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22330,
+    "name": "MTF Turnover",
+    "file": "queries/2026-05-08__22330__mtf-turnover.sql",
+    "updated_at": "2026-05-08T22:05:10.059Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22328,
+    "name": "today DTU in MTF",
+    "file": "queries/2026-05-08__22328__today-dtu-in-mtf.sql",
+    "updated_at": "2026-05-08T20:01:30.813Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22331,
+    "name": "New Query",
+    "file": "queries/2026-05-08__22331__new-query.sql",
+    "updated_at": "2026-05-08T19:45:13.184Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22315,
+    "name": "MTF Portfolio improvement - CM vs PM",
+    "file": "queries/2026-05-08__22315__mtf-portfolio-improvement---cm-vs-pm.sql",
+    "updated_at": "2026-05-08T17:20:04.262Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22329,
+    "name": "New Query",
+    "file": "queries/2026-05-08__22329__new-query.sql",
+    "updated_at": "2026-05-08T17:19:41.775Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22325,
+    "name": "vishal bucket change check",
+    "file": "queries/2026-05-08__22325__vishal-bucket-change-check.sql",
+    "updated_at": "2026-05-08T15:16:08.507Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22312,
+    "name": "ir but not traded with ebu_base , state , intent",
+    "file": "queries/2026-05-08__22312__ir-but-not-traded-with-ebu-base-state-intent.sql",
+    "updated_at": "2026-05-08T05:40:51.702Z",
+    "categories": [
+      "onboarding"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22306,
+    "name": "funded amt & interest details for mentioned month",
+    "file": "queries/2026-05-07__22306__funded-amt-interest-details-for-mentioned-month.sql",
+    "updated_at": "2026-05-07T16:16:21.406Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22305,
+    "name": "New Query",
+    "file": "queries/2026-05-07__22305__new-query.sql",
+    "updated_at": "2026-05-07T16:03:41.507Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22267,
+    "name": "possible brok daily v2  increment query (underVK )",
+    "file": "queries/2026-05-07__22267__possible-brok-daily-v2-increment-query-undervk.sql",
+    "updated_at": "2026-05-07T15:01:47.364Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22299,
+    "name": "Silver query order summary",
+    "file": "queries/2026-05-07__22299__silver-query-order-summary.sql",
+    "updated_at": "2026-05-07T14:58:52.866Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22303,
+    "name": "MTF funds added and Interest for mentioned dates",
+    "file": "queries/2026-05-07__22303__mtf-funds-added-and-interest-for-mentioned-dates.sql",
+    "updated_at": "2026-05-07T14:58:07.783Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22301,
+    "name": "New Query",
+    "file": "queries/2026-05-07__22301__new-query.sql",
+    "updated_at": "2026-05-07T13:19:33.746Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22289,
+    "name": "New Query",
+    "file": "queries/2026-05-07__22289__new-query.sql",
+    "updated_at": "2026-05-07T10:44:40.142Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22286,
+    "name": "EBU last vist in 3mon non MTU , eq AUM",
+    "file": "queries/2026-05-07__22286__ebu-last-vist-in-3mon-non-mtu-eq-aum.sql",
+    "updated_at": "2026-05-07T10:11:08.769Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22282,
+    "name": "New Query",
+    "file": "queries/2026-05-07__22282__new-query.sql",
+    "updated_at": "2026-05-07T08:03:17.092Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22277,
+    "name": "EBU mtu bucketisation convert",
+    "file": "queries/2026-05-07__22277__ebu-mtu-bucketisation-convert.sql",
+    "updated_at": "2026-05-07T08:00:23.407Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22276,
+    "name": "New Query",
+    "file": "queries/2026-05-07__22276__new-query.sql",
+    "updated_at": "2026-05-07T07:24:08.462Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22274,
+    "name": "EBU product wise bucketisation",
+    "file": "queries/2026-05-07__22274__ebu-product-wise-bucketisation.sql",
+    "updated_at": "2026-05-07T06:30:54.581Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22271,
+    "name": "New Query",
+    "file": "queries/2026-05-07__22271__new-query.sql",
+    "updated_at": "2026-05-07T05:42:48.006Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22269,
+    "name": "LTD bucket wise user count from base",
+    "file": "queries/2026-05-07__22269__ltd-bucket-wise-user-count-from-base.sql",
+    "updated_at": "2026-05-07T04:28:28.309Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22268,
+    "name": "New Query",
+    "file": "queries/2026-05-07__22268__new-query.sql",
+    "updated_at": "2026-05-07T04:26:10.852Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22265,
+    "name": "New Query",
+    "file": "queries/2026-05-06__22265__new-query.sql",
+    "updated_at": "2026-05-06T16:03:04.799Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22258,
+    "name": "MOM user if MTU or Book size open",
+    "file": "queries/2026-05-05__22258__mom-user-if-mtu-or-book-size-open.sql",
+    "updated_at": "2026-05-05T15:11:38.665Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22257,
+    "name": "MOM mtf ir",
+    "file": "queries/2026-05-05__22257__mom-mtf-ir.sql",
+    "updated_at": "2026-05-05T15:10:50.075Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22254,
+    "name": "New Query",
+    "file": "queries/2026-05-05__22254__new-query.sql",
+    "updated_at": "2026-05-05T11:58:44.622Z",
+    "categories": [
+      "onboarding",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22253,
+    "name": "New Query",
+    "file": "queries/2026-05-05__22253__new-query.sql",
+    "updated_at": "2026-05-05T11:47:08.482Z",
+    "categories": [
+      "onboarding",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22252,
+    "name": "last active dt and trade status with new plan end dt calculated",
+    "file": "queries/2026-05-05__22252__last-active-dt-and-trade-status-with-new-plan-end-dt-calculated.sql",
+    "updated_at": "2026-05-05T09:49:01.707Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22251,
+    "name": "New Query",
+    "file": "queries/2026-05-05__22251__new-query.sql",
+    "updated_at": "2026-05-05T09:41:51.855Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22246,
+    "name": "analytics_team.new_test_ob_data_prep_temp_with_workflow_lk1 ( fno proof & etf sip ft dt )",
+    "file": "queries/2026-05-05__22246__analytics-teamnew-test-ob-data-prep-temp-with-workflow-lk1-fno-proof-e.sql",
+    "updated_at": "2026-05-05T07:37:24.305Z",
+    "categories": [
+      "mf",
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22249,
+    "name": "last active dt and trade status",
+    "file": "queries/2026-05-05__22249__last-active-dt-and-trade-status.sql",
+    "updated_at": "2026-05-05T06:52:07.896Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22250,
+    "name": "ETF details user last trade , visit",
+    "file": "queries/2026-05-05__22250__etf-details-user-last-trade-visit.sql",
+    "updated_at": "2026-05-05T06:43:28.694Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22248,
+    "name": "rekyc completed",
+    "file": "queries/2026-05-05__22248__rekyc-completed.sql",
+    "updated_at": "2026-05-05T03:30:36.762Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22243,
+    "name": "IR but NOT traded funnel",
+    "file": "queries/2026-05-04__22243__ir-but-not-traded-funnel.sql",
+    "updated_at": "2026-05-04T11:55:22.740Z",
+    "categories": [
+      "funnel",
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22241,
+    "name": "IR not Traded FT",
+    "file": "queries/2026-05-04__22241__ir-not-traded-ft.sql",
+    "updated_at": "2026-05-04T10:55:10.929Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22235,
+    "name": "user Porfolio",
+    "file": "queries/2026-05-04__22235__user-porfolio.sql",
+    "updated_at": "2026-05-04T07:23:00.743Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22234,
+    "name": "watchlist related",
+    "file": "queries/2026-05-04__22234__watchlist-related.sql",
+    "updated_at": "2026-05-04T06:04:32.934Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22233,
+    "name": "user holding data from base",
+    "file": "queries/2026-05-04__22233__user-holding-data-from-base.sql",
+    "updated_at": "2026-05-04T05:49:31.887Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22215,
+    "name": "Funds Avail Non MTU, Last trade date added",
+    "file": "queries/2026-04-30__22215__funds-avail-non-mtu-last-trade-date-added.sql",
+    "updated_at": "2026-04-30T06:56:54.768Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21710,
+    "name": "aop backup table refresh evd with ftd",
+    "file": "queries/2026-04-30__21710__aop-backup-table-refresh-evd-with-ftd.sql",
+    "updated_at": "2026-04-30T00:33:47.731Z",
+    "categories": [
+      "monitoring"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22209,
+    "name": "New Query",
+    "file": "queries/2026-04-29__22209__new-query.sql",
+    "updated_at": "2026-04-29T17:40:43.118Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22208,
+    "name": "IR ready never traded , visited main app in last 15 D ; M7 to M24",
+    "file": "queries/2026-04-29__22208__ir-ready-never-traded-visited-main-app-in-last-15-d-m7-to-m24.sql",
+    "updated_at": "2026-04-29T17:19:43.483Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22206,
+    "name": "all time funnel onbaording steps",
+    "file": "queries/2026-04-29__22206__all-time-funnel-onbaording-steps.sql",
+    "updated_at": "2026-04-29T10:37:14.773Z",
+    "categories": [
+      "onboarding",
+      "funnel"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22117,
+    "name": "METRICS",
+    "file": "queries/2026-04-29__22117__metrics.sql",
+    "updated_at": "2026-04-29T08:00:39.644Z",
+    "categories": [
+      "onboarding",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22200,
+    "name": "Funds Avail Non MTU",
+    "file": "queries/2026-04-29__22200__funds-avail-non-mtu.sql",
+    "updated_at": "2026-04-29T07:12:42.783Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22195,
+    "name": "DoD -Dormant and Rekyc Done , traded after rekyc(Open Funnel)",
+    "file": "queries/2026-04-28__22195__dod--dormant-and-rekyc-done-traded-after-rekycopen-funnel.sql",
+    "updated_at": "2026-04-28T13:06:12.940Z",
+    "categories": [
+      "funnel",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22194,
+    "name": "New Query",
+    "file": "queries/2026-04-28__22194__new-query.sql",
+    "updated_at": "2026-04-28T12:35:58.496Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22107,
+    "name": "DOD app uninstall",
+    "file": "queries/2026-04-28__22107__dod-app-uninstall.sql",
+    "updated_at": "2026-04-28T10:59:45.286Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22151,
+    "name": "ebuv4 query , with pnl logic correct & gender dob added",
+    "file": "queries/2026-04-24__22151__ebuv4-query-with-pnl-logic-correct-gender-dob-added.sql",
+    "updated_at": "2026-04-24T12:40:37.965Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22149,
+    "name": "New Query",
+    "file": "queries/2026-04-24__22149__new-query.sql",
+    "updated_at": "2026-04-24T11:17:02.567Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22146,
+    "name": "mismatches bw ebu4 newv3 & evertraded behaviour 4",
+    "file": "queries/2026-04-24__22146__mismatches-bw-ebu4-newv3-evertraded-behaviour-4.sql",
+    "updated_at": "2026-04-24T08:21:30.803Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22145,
+    "name": "mismatche count  bw ebu4 newv3 & evertraded behaviour 4",
+    "file": "queries/2026-04-24__22145__mismatche-count-bw-ebu4-newv3-evertraded-behaviour-4.sql",
+    "updated_at": "2026-04-24T08:14:22.543Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22143,
+    "name": "User wise onboarding Part 1 - Inprogerss prat",
+    "file": "queries/2026-04-24__22143__user-wise-onboarding-part-1---inprogerss-prat.sql",
+    "updated_at": "2026-04-24T07:27:12.676Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22134,
+    "name": "D0- line 5 NEW USER today , D0,M0,m1,m2,m3+",
+    "file": "queries/2026-04-23__22134__d0--line-5-new-user-today-d0m0m1m2m3.sql",
+    "updated_at": "2026-04-23T18:00:02.695Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22133,
+    "name": "D0- line4 MAU DAU",
+    "file": "queries/2026-04-23__22133__d0--line4-mau-dau.sql",
+    "updated_at": "2026-04-23T17:57:54.332Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22131,
+    "name": "D0 line 1",
+    "file": "queries/2026-04-23__22131__d0-line-1.sql",
+    "updated_at": "2026-04-23T17:49:34.433Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22135,
+    "name": "D0 - line2 Orders",
+    "file": "queries/2026-04-23__22135__d0---line2-orders.sql",
+    "updated_at": "2026-04-23T17:48:14.985Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22132,
+    "name": "New Query",
+    "file": "queries/2026-04-23__22132__new-query.sql",
+    "updated_at": "2026-04-23T16:44:13.571Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21725,
+    "name": "USER orders , activity as per last trade vishal",
+    "file": "queries/2026-04-23__21725__user-orders-activity-as-per-last-trade-vishal.sql",
+    "updated_at": "2026-04-23T09:20:12.968Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22116,
+    "name": "New Query",
+    "file": "queries/2026-04-22__22116__new-query.sql",
+    "updated_at": "2026-04-22T15:04:53.255Z",
+    "categories": [
+      "onboarding",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22115,
+    "name": "New Query",
+    "file": "queries/2026-04-22__22115__new-query.sql",
+    "updated_at": "2026-04-22T14:29:10.084Z",
+    "categories": [
+      "onboarding",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22108,
+    "name": "MOM app uninstall",
+    "file": "queries/2026-04-22__22108__mom-app-uninstall.sql",
+    "updated_at": "2026-04-22T12:05:54.440Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22106,
+    "name": "users on app , aum>500",
+    "file": "queries/2026-04-22__22106__users-on-app-aum500.sql",
+    "updated_at": "2026-04-22T09:05:07.651Z",
+    "categories": [
+      "onboarding",
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22105,
+    "name": "user coming on app",
+    "file": "queries/2026-04-22__22105__user-coming-on-app.sql",
+    "updated_at": "2026-04-22T09:03:05.980Z",
+    "categories": [
+      "onboarding"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22104,
+    "name": "User on APP active base",
+    "file": "queries/2026-04-22__22104__user-on-app-active-base.sql",
+    "updated_at": "2026-04-22T09:02:02.750Z",
+    "categories": [
+      "onboarding"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22098,
+    "name": "LK based query added rekyc , dormant added",
+    "file": "queries/2026-04-21__22098__lk-based-query-added-rekyc-dormant-added.sql",
+    "updated_at": "2026-04-21T19:01:49.493Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22097,
+    "name": "Return user",
+    "file": "queries/2026-04-21__22097__return-user.sql",
+    "updated_at": "2026-04-21T17:13:50.990Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22064,
+    "name": "fo flag , dormancy , rekyc added",
+    "file": "queries/2026-04-21__22064__fo-flag-dormancy-rekyc-added.sql",
+    "updated_at": "2026-04-21T14:19:12.634Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22081,
+    "name": "Post-Pledge Trades MTF, EQ, FO  Order, Brok",
+    "file": "queries/2026-04-21__22081__post-pledge-trades-mtf-eq-fo-order-brok.sql",
+    "updated_at": "2026-04-21T07:19:24.555Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22080,
+    "name": "EQ AUM Pledged/Unpledged Traded in Last 30 Days",
+    "file": "queries/2026-04-20__22080__eq-aum-pledgedunpledged-traded-in-last-30-days.sql",
+    "updated_at": "2026-04-20T16:39:28.168Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21831,
+    "name": "analytics_team.ebu_base_mom_v4",
+    "file": "queries/2026-04-20__21831__analytics-teamebu-base-mom-v4.sql",
+    "updated_at": "2026-04-20T15:25:49.456Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21989,
+    "name": "analytics_team.test_ob_data_prep_temp_with_workflow_lk1",
+    "file": "queries/2026-04-17__21989__analytics-teamtest-ob-data-prep-temp-with-workflow-lk1.sql",
+    "updated_at": "2026-04-17T20:36:23.674Z",
+    "categories": [
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22006,
+    "name": "fo prepost flag added",
+    "file": "queries/2026-04-17__22006__fo-prepost-flag-added.sql",
+    "updated_at": "2026-04-17T16:10:44.221Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22002,
+    "name": "fo and mtf prepost flag",
+    "file": "queries/2026-04-17__22002__fo-and-mtf-prepost-flag.sql",
+    "updated_at": "2026-04-17T15:49:13.920Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 22001,
+    "name": "fo and mtf detail added",
+    "file": "queries/2026-04-17__22001__fo-and-mtf-detail-added.sql",
+    "updated_at": "2026-04-17T14:12:44.898Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21994,
+    "name": "open funnel fo , mtf",
+    "file": "queries/2026-04-17__21994__open-funnel-fo-mtf.sql",
+    "updated_at": "2026-04-17T10:18:02.707Z",
+    "categories": [
+      "funnel",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21993,
+    "name": "view analytics_team.test_vw_ob_data_prep_temp_with_workflow_lk1",
+    "file": "queries/2026-04-17__21993__view-analytics-teamtest-vw-ob-data-prep-temp-with-workflow-lk1.sql",
+    "updated_at": "2026-04-17T09:58:35.097Z",
+    "categories": [
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21980,
+    "name": "New Query",
+    "file": "queries/2026-04-16__21980__new-query.sql",
+    "updated_at": "2026-04-16T17:27:40.284Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21979,
+    "name": "New Query",
+    "file": "queries/2026-04-16__21979__new-query.sql",
+    "updated_at": "2026-04-16T17:27:33.847Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21978,
+    "name": "onetime & repeat pledge margin user",
+    "file": "queries/2026-04-16__21978__onetime-repeat-pledge-margin-user.sql",
+    "updated_at": "2026-04-16T16:10:41.205Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21977,
+    "name": "New Query",
+    "file": "queries/2026-04-16__21977__new-query.sql",
+    "updated_at": "2026-04-16T16:08:30.095Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21976,
+    "name": "Margin Pledge - First Pledge retention",
+    "file": "queries/2026-04-16__21976__margin-pledge---first-pledge-retention.sql",
+    "updated_at": "2026-04-16T14:57:45.331Z",
+    "categories": [
+      "retention",
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21305,
+    "name": "2.0 ebu_base v4 final cld , gg result with last trade of ( MW)till 2020",
+    "file": "queries/2026-04-08__21305__20-ebu-base-v4-final-cld-gg-result-with-last-trade-of-mwtill-2020.sql",
+    "updated_at": "2026-04-08T10:24:50.055Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21781,
+    "name": "stock sip autopay ( 4 table join )",
+    "file": "queries/2026-04-07__21781__stock-sip-autopay-4-table-join.sql",
+    "updated_at": "2026-04-07T17:25:36.325Z",
+    "categories": [
+      "mf",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21800,
+    "name": "24 march",
+    "file": "queries/2026-04-06__21800__24-march.sql",
+    "updated_at": "2026-04-06T14:58:34.571Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21799,
+    "name": "2nd April",
+    "file": "queries/2026-04-06__21799__2nd-april.sql",
+    "updated_at": "2026-04-06T14:57:34.947Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21798,
+    "name": "redshift 24 mar dbo.TRADE1_C",
+    "file": "queries/2026-04-06__21798__redshift-24-mar-dbotrade1-c.sql",
+    "updated_at": "2026-04-06T14:39:38.787Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21797,
+    "name": "redshift 24 mar dbo.TRADE1_C_vIEW",
+    "file": "queries/2026-04-06__21797__redshift-24-mar-dbotrade1-c-view.sql",
+    "updated_at": "2026-04-06T14:38:37.746Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21796,
+    "name": "redshift 2nd April dbo.TRADE1_C",
+    "file": "queries/2026-04-06__21796__redshift-2nd-april-dbotrade1-c.sql",
+    "updated_at": "2026-04-06T14:33:47.258Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21795,
+    "name": "redshift 2nd April dbo.TRADE1_C_vIEW",
+    "file": "queries/2026-04-06__21795__redshift-2nd-april-dbotrade1-c-view.sql",
+    "updated_at": "2026-04-06T14:31:10.658Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21794,
+    "name": "24 mar dbo.TRADE1_C",
+    "file": "queries/2026-04-06__21794__24-mar-dbotrade1-c.sql",
+    "updated_at": "2026-04-06T14:28:16.947Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21793,
+    "name": "2nd April dbo.TRADE1_C",
+    "file": "queries/2026-04-06__21793__2nd-april-dbotrade1-c.sql",
+    "updated_at": "2026-04-06T14:25:08.263Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21792,
+    "name": "24 mar dbo.TRADE1_C_vIEW",
+    "file": "queries/2026-04-06__21792__24-mar-dbotrade1-c-view.sql",
+    "updated_at": "2026-04-06T14:22:33.256Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21791,
+    "name": "2nd April dbo.TRADE1_C_vIEW",
+    "file": "queries/2026-04-06__21791__2nd-april-dbotrade1-c-view.sql",
+    "updated_at": "2026-04-06T14:19:04.079Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21790,
+    "name": "24 mar 2026capso dbo.TRADE1_C_vIEW",
+    "file": "queries/2026-04-06__21790__24-mar-2026capso-dbotrade1-c-view.sql",
+    "updated_at": "2026-04-06T14:03:49.475Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21789,
+    "name": "capso dbo.TRADE1_C_vIEW",
+    "file": "queries/2026-04-06__21789__capso-dbotrade1-c-view.sql",
+    "updated_at": "2026-04-06T13:50:11.341Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21783,
+    "name": "instruction product flag",
+    "file": "queries/2026-04-06__21783__instruction-product-flag.sql",
+    "updated_at": "2026-04-06T10:22:22.346Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21780,
+    "name": "New Query",
+    "file": "queries/2026-04-06__21780__new-query.sql",
+    "updated_at": "2026-04-06T08:53:22.366Z",
+    "categories": [
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21778,
+    "name": "New Query",
+    "file": "queries/2026-04-06__21778__new-query.sql",
+    "updated_at": "2026-04-06T05:38:57.991Z",
+    "categories": [
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21745,
+    "name": "sip order , fms , instruction",
+    "file": "queries/2026-04-02__21745__sip-order-fms-instruction.sql",
+    "updated_at": "2026-04-02T05:20:00.508Z",
+    "categories": [
+      "mf",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21744,
+    "name": "New Query",
+    "file": "queries/2026-04-01__21744__new-query.sql",
+    "updated_at": "2026-04-01T12:43:47.900Z",
+    "categories": [
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21738,
+    "name": "loss stats live data Avg.",
+    "file": "queries/2026-04-01__21738__loss-stats-live-data-avg.sql",
+    "updated_at": "2026-04-01T10:24:37.328Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21737,
+    "name": "user wise loss INT from live table",
+    "file": "queries/2026-04-01__21737__user-wise-loss-int-from-live-table.sql",
+    "updated_at": "2026-04-01T10:24:13.485Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21734,
+    "name": "2.0 aop backup table refresh evd with ftd",
+    "file": "queries/2026-04-01__21734__20-aop-backup-table-refresh-evd-with-ftd.sql",
+    "updated_at": "2026-04-01T08:54:27.317Z",
+    "categories": [
+      "monitoring"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21728,
+    "name": "New Query",
+    "file": "queries/2026-03-31__21728__new-query.sql",
+    "updated_at": "2026-03-31T18:36:49.159Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21729,
+    "name": "New Query",
+    "file": "queries/2026-03-31__21729__new-query.sql",
+    "updated_at": "2026-03-31T18:15:23.462Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21727,
+    "name": "New Query",
+    "file": "queries/2026-03-31__21727__new-query.sql",
+    "updated_at": "2026-03-31T17:24:20.798Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21726,
+    "name": "New Query",
+    "file": "queries/2026-03-31__21726__new-query.sql",
+    "updated_at": "2026-03-31T16:52:28.431Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21700,
+    "name": "AOP final data with ftd added",
+    "file": "queries/2026-03-31__21700__aop-final-data-with-ftd-added.sql",
+    "updated_at": "2026-03-31T16:32:01.204Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21707,
+    "name": "USER activity as per last trade",
+    "file": "queries/2026-03-31__21707__user-activity-as-per-last-trade.sql",
+    "updated_at": "2026-03-31T14:12:14.934Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21720,
+    "name": "New Query",
+    "file": "queries/2026-03-31__21720__new-query.sql",
+    "updated_at": "2026-03-31T11:52:33.442Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21712,
+    "name": "User level orders and brokerage",
+    "file": "queries/2026-03-31__21712__user-level-orders-and-brokerage.sql",
+    "updated_at": "2026-03-31T09:10:53.160Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21706,
+    "name": "New Query",
+    "file": "queries/2026-03-30__21706__new-query.sql",
+    "updated_at": "2026-03-30T20:17:32.562Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21696,
+    "name": "New Query",
+    "file": "queries/2026-03-30__21696__new-query.sql",
+    "updated_at": "2026-03-30T07:42:04.538Z",
+    "categories": [
+      "funnel",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21689,
+    "name": "AOP view 2025-27 ( fast )",
+    "file": "queries/2026-03-30__21689__aop-view-2025-27-fast.sql",
+    "updated_at": "2026-03-30T04:02:22.551Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21686,
+    "name": "fast aop with table encoding",
+    "file": "queries/2026-03-29__21686__fast-aop-with-table-encoding.sql",
+    "updated_at": "2026-03-29T19:44:54.528Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21684,
+    "name": "table encoding",
+    "file": "queries/2026-03-29__21684__table-encoding.sql",
+    "updated_at": "2026-03-29T12:00:08.913Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21675,
+    "name": "analytics_team.vw_finance_aop_achieved_25_27",
+    "file": "queries/2026-03-28__21675__analytics-teamvw-finance-aop-achieved-25-27.sql",
+    "updated_at": "2026-03-28T21:39:51.683Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21673,
+    "name": "AOP 25-27 data",
+    "file": "queries/2026-03-28__21673__aop-25-27-data.sql",
+    "updated_at": "2026-03-28T17:51:21.013Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21655,
+    "name": "2.1v aop with abpo , aopu , arpu ( future abpo etc coming ))",
+    "file": "queries/2026-03-27__21655__21v-aop-with-abpo-aopu-arpu-future-abpo-etc-coming.sql",
+    "updated_at": "2026-03-27T21:18:17.631Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21670,
+    "name": "complete final AOP",
+    "file": "queries/2026-03-27__21670__complete-final-aop.sql",
+    "updated_at": "2026-03-27T20:46:16.779Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21666,
+    "name": "new aop data 2026 check",
+    "file": "queries/2026-03-27__21666__new-aop-data-2026-check.sql",
+    "updated_at": "2026-03-27T20:35:26.369Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21647,
+    "name": "2.0 aop with abpo , aopu , arpu ( nvot )",
+    "file": "queries/2026-03-27__21647__20-aop-with-abpo-aopu-arpu-nvot.sql",
+    "updated_at": "2026-03-27T05:44:53.719Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21645,
+    "name": "2.1V aop with abpo , aopu , arpu with other metric",
+    "file": "queries/2026-03-27__21645__21v-aop-with-abpo-aopu-arpu-with-other-metric.sql",
+    "updated_at": "2026-03-27T03:59:42.515Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21644,
+    "name": "New Query",
+    "file": "queries/2026-03-26__21644__new-query.sql",
+    "updated_at": "2026-03-26T15:16:39.043Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21639,
+    "name": "aop with abpo , aopu , arpu",
+    "file": "queries/2026-03-26__21639__aop-with-abpo-aopu-arpu.sql",
+    "updated_at": "2026-03-26T11:55:53.335Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21642,
+    "name": "New Query",
+    "file": "queries/2026-03-26__21642__new-query.sql",
+    "updated_at": "2026-03-26T11:55:46.894Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21641,
+    "name": "New Query",
+    "file": "queries/2026-03-26__21641__new-query.sql",
+    "updated_at": "2026-03-26T11:55:39.641Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21640,
+    "name": "New Query",
+    "file": "queries/2026-03-26__21640__new-query.sql",
+    "updated_at": "2026-03-26T11:55:32.591Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21636,
+    "name": "New Query",
+    "file": "queries/2026-03-26__21636__new-query.sql",
+    "updated_at": "2026-03-26T11:34:56.743Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21628,
+    "name": "Email Log - user ids (correction)",
+    "file": "queries/2026-03-25__21628__email-log---user-ids-correction.sql",
+    "updated_at": "2026-03-25T11:49:06.943Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21614,
+    "name": "prt_future_trading_days_rnk : VW for past future trading day",
+    "file": "queries/2026-03-25__21614__prt-future-trading-days-rnk-vw-for-past-future-trading-day.sql",
+    "updated_at": "2026-03-25T10:44:36.375Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21613,
+    "name": "complete trading calender prt_calendar",
+    "file": "queries/2026-03-25__21613__complete-trading-calender-prt-calendar.sql",
+    "updated_at": "2026-03-25T10:44:03.724Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21608,
+    "name": "analytics_team.prt_calendar start point ( but logic err)",
+    "file": "queries/2026-03-25__21608__analytics-teamprt-calendar-start-point-but-logic-err.sql",
+    "updated_at": "2026-03-25T10:22:44.024Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21620,
+    "name": "New Query",
+    "file": "queries/2026-03-25__21620__new-query.sql",
+    "updated_at": "2026-03-25T10:21:23.500Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21611,
+    "name": "New Query",
+    "file": "queries/2026-03-25__21611__new-query.sql",
+    "updated_at": "2026-03-25T07:39:03.088Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21609,
+    "name": "New Query",
+    "file": "queries/2026-03-25__21609__new-query.sql",
+    "updated_at": "2026-03-25T06:53:04.479Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21575,
+    "name": "user id, order level brokerage data for ir_ready>= 1 sep 2025",
+    "file": "queries/2026-03-25__21575__user-id-order-level-brokerage-data-for-ir-ready-1-sep-2025.sql",
+    "updated_at": "2026-03-25T03:57:34.883Z",
+    "categories": [
+      "onboarding",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21585,
+    "name": "free brokerage details part 4",
+    "file": "queries/2026-03-24__21585__free-brokerage-details-part-4.sql",
+    "updated_at": "2026-03-24T07:46:54.490Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21584,
+    "name": "free brokerage details part 3",
+    "file": "queries/2026-03-24__21584__free-brokerage-details-part-3.sql",
+    "updated_at": "2026-03-24T07:45:14.306Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21583,
+    "name": "free brokerage details part 2",
+    "file": "queries/2026-03-24__21583__free-brokerage-details-part-2.sql",
+    "updated_at": "2026-03-24T07:40:34.237Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21582,
+    "name": "free brokerage details part 1",
+    "file": "queries/2026-03-24__21582__free-brokerage-details-part-1.sql",
+    "updated_at": "2026-03-24T07:39:09.738Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21581,
+    "name": "New Query",
+    "file": "queries/2026-03-24__21581__new-query.sql",
+    "updated_at": "2026-03-24T07:36:23.117Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21579,
+    "name": "Free brokerage users IR Initiation and Optin",
+    "file": "queries/2026-03-24__21579__free-brokerage-users-ir-initiation-and-optin.sql",
+    "updated_at": "2026-03-24T07:23:57.750Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21576,
+    "name": "pyhton_check brok orderdata",
+    "file": "queries/2026-03-24__21576__pyhton-check-brok-orderdata.sql",
+    "updated_at": "2026-03-24T06:20:20.603Z",
+    "categories": [
+      "onboarding",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21574,
+    "name": "New Query",
+    "file": "queries/2026-03-24__21574__new-query.sql",
+    "updated_at": "2026-03-24T05:27:33.601Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21568,
+    "name": "Actual IR  exclusion 30 days Order, Brokerage and Turnover",
+    "file": "queries/2026-03-23__21568__actual-ir-exclusion-30-days-order-brokerage-and-turnover.sql",
+    "updated_at": "2026-03-23T11:22:10.093Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21559,
+    "name": "Actual IR Order, Brokerage and Turnover",
+    "file": "queries/2026-03-23__21559__actual-ir-order-brokerage-and-turnover.sql",
+    "updated_at": "2026-03-23T11:20:48.540Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21556,
+    "name": "New Query",
+    "file": "queries/2026-03-23__21556__new-query.sql",
+    "updated_at": "2026-03-23T07:47:44.797Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21552,
+    "name": "New Query",
+    "file": "queries/2026-03-23__21552__new-query.sql",
+    "updated_at": "2026-03-23T07:31:18.621Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21551,
+    "name": "New Query",
+    "file": "queries/2026-03-23__21551__new-query.sql",
+    "updated_at": "2026-03-23T07:31:18.621Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21520,
+    "name": "missed brokerage for ir_ready> 1 sep 25",
+    "file": "queries/2026-03-20__21520__missed-brokerage-for-ir-ready-1-sep-25.sql",
+    "updated_at": "2026-03-20T04:29:26.508Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21430,
+    "name": "AOP  acchievd & cmtd",
+    "file": "queries/2026-03-19__21430__aop-acchievd-cmtd.sql",
+    "updated_at": "2026-03-19T08:34:44.252Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21495,
+    "name": "SIP order sum with mandate analytics_team.vw_sip_order_with_mandate",
+    "file": "queries/2026-03-19__21495__sip-order-sum-with-mandate-analytics-teamvw-sip-order-with-mandate.sql",
+    "updated_at": "2026-03-19T04:44:52.542Z",
+    "categories": [
+      "mf",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21498,
+    "name": "Turnover, Brokerage, Orders data with user ir_ini > 1 Sep 2025 + base",
+    "file": "queries/2026-03-19__21498__turnover-brokerage-orders-data-with-user-ir-ini-1-sep-2025-base.sql",
+    "updated_at": "2026-03-19T04:26:57.088Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21429,
+    "name": "VIEW prt_trading_days_rnk",
+    "file": "queries/2026-03-19__21429__view-prt-trading-days-rnk.sql",
+    "updated_at": "2026-03-19T04:24:30.489Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21479,
+    "name": "SIP  mandate retention",
+    "file": "queries/2026-03-19__21479__sip-mandate-retention.sql",
+    "updated_at": "2026-03-19T04:23:29.262Z",
+    "categories": [
+      "retention",
+      "mf",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21423,
+    "name": "2.0 MOM SIP orders details with stock ES/ETF",
+    "file": "queries/2026-03-18__21423__20-mom-sip-orders-details-with-stock-esetf.sql",
+    "updated_at": "2026-03-18T11:59:51.013Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21418,
+    "name": "MOM SIP order success fail against mandate",
+    "file": "queries/2026-03-18__21418__mom-sip-order-success-fail-against-mandate.sql",
+    "updated_at": "2026-03-18T11:58:13.734Z",
+    "categories": [
+      "mf",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21473,
+    "name": "Ir ini >  1sep , ir ready + 30d brok data",
+    "file": "queries/2026-03-18__21473__ir-ini-1sep-ir-ready-30d-brok-data.sql",
+    "updated_at": "2026-03-18T08:29:58.908Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21410,
+    "name": "order_summary_sip ( better )",
+    "file": "queries/2026-03-18__21410__order-summary-sip-better.sql",
+    "updated_at": "2026-03-18T07:56:33.573Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21472,
+    "name": "New Query",
+    "file": "queries/2026-03-18__21472__new-query.sql",
+    "updated_at": "2026-03-18T07:38:25.772Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21471,
+    "name": "New Query",
+    "file": "queries/2026-03-18__21471__new-query.sql",
+    "updated_at": "2026-03-18T07:38:25.739Z",
+    "categories": [
+      "onboarding",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21465,
+    "name": "New Query",
+    "file": "queries/2026-03-18__21465__new-query.sql",
+    "updated_at": "2026-03-18T06:55:43.322Z",
+    "categories": [
+      "onboarding"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21464,
+    "name": "broko ini",
+    "file": "queries/2026-03-18__21464__broko-ini.sql",
+    "updated_at": "2026-03-18T06:31:05.116Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21459,
+    "name": "PNL data for specific user",
+    "file": "queries/2026-03-17__21459__pnl-data-for-specific-user.sql",
+    "updated_at": "2026-03-17T19:54:14.713Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21457,
+    "name": "web monthly Brokerage & users 1.3v ( highly optimised )",
+    "file": "queries/2026-03-17__21457__web-monthly-brokerage-users-13v-highly-optimised.sql",
+    "updated_at": "2026-03-17T13:34:54.140Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21448,
+    "name": "web monthly Brokerage & users",
+    "file": "queries/2026-03-17__21448__web-monthly-brokerage-users.sql",
+    "updated_at": "2026-03-17T11:59:18.295Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21453,
+    "name": "web monthly Brokerage & users 1.2v ( highly optimised )",
+    "file": "queries/2026-03-17__21453__web-monthly-brokerage-users-12v-highly-optimised.sql",
+    "updated_at": "2026-03-17T11:56:45.148Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21446,
+    "name": "web monthly orders & users 1.2v",
+    "file": "queries/2026-03-17__21446__web-monthly-orders-users-12v.sql",
+    "updated_at": "2026-03-17T10:23:40.945Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21445,
+    "name": "New Query",
+    "file": "queries/2026-03-17__21445__new-query.sql",
+    "updated_at": "2026-03-17T09:56:37.245Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21443,
+    "name": "Web Monthly Orders & users",
+    "file": "queries/2026-03-17__21443__web-monthly-orders-users.sql",
+    "updated_at": "2026-03-17T09:53:46.102Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21427,
+    "name": "AOP achieved",
+    "file": "queries/2026-03-17__21427__aop-achieved.sql",
+    "updated_at": "2026-03-17T05:28:02.908Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21426,
+    "name": "New Query",
+    "file": "queries/2026-03-16__21426__new-query.sql",
+    "updated_at": "2026-03-16T11:40:38.906Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21419,
+    "name": "MOM SIP orders details with stock ES/ETF",
+    "file": "queries/2026-03-16__21419__mom-sip-orders-details-with-stock-esetf.sql",
+    "updated_at": "2026-03-16T07:32:30.375Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21415,
+    "name": "MOM SIP data - prt vw  ( no fan out )",
+    "file": "queries/2026-03-16__21415__mom-sip-data---prt-vw-no-fan-out.sql",
+    "updated_at": "2026-03-16T05:32:47.040Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21413,
+    "name": "MoM SIP data",
+    "file": "queries/2026-03-16__21413__mom-sip-data.sql",
+    "updated_at": "2026-03-16T05:18:52.319Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21408,
+    "name": "New Query",
+    "file": "queries/2026-03-13__21408__new-query.sql",
+    "updated_at": "2026-03-13T11:08:56.797Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21406,
+    "name": "Bkg Plan Product Wise 1.2",
+    "file": "queries/2026-03-13__21406__bkg-plan-product-wise-12.sql",
+    "updated_at": "2026-03-13T10:15:11.275Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21401,
+    "name": "New Query",
+    "file": "queries/2026-03-12__21401__new-query.sql",
+    "updated_at": "2026-03-12T19:28:41.369Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21390,
+    "name": "New Query",
+    "file": "queries/2026-03-12__21390__new-query.sql",
+    "updated_at": "2026-03-12T18:12:46.654Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21385,
+    "name": "Dp_dpc_flag",
+    "file": "queries/2026-03-11__21385__dp-dpc-flag.sql",
+    "updated_at": "2026-03-11T11:53:24.034Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21378,
+    "name": "user  share holding  data",
+    "file": "queries/2026-03-11__21378__user-share-holding-data.sql",
+    "updated_at": "2026-03-11T09:24:19.555Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21376,
+    "name": "New Query",
+    "file": "queries/2026-03-11__21376__new-query.sql",
+    "updated_at": "2026-03-11T06:25:44.272Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21375,
+    "name": "New Query",
+    "file": "queries/2026-03-11__21375__new-query.sql",
+    "updated_at": "2026-03-11T06:25:44.256Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21350,
+    "name": "USER TAG WITH STATE - RESEARCH TNC",
+    "file": "queries/2026-03-09__21350__user-tag-with-state---research-tnc.sql",
+    "updated_at": "2026-03-09T09:32:17.861Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21325,
+    "name": "New Query",
+    "file": "queries/2026-03-05__21325__new-query.sql",
+    "updated_at": "2026-03-05T13:10:11.466Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21322,
+    "name": "New Query",
+    "file": "queries/2026-03-05__21322__new-query.sql",
+    "updated_at": "2026-03-05T12:17:38.569Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21320,
+    "name": "New Query",
+    "file": "queries/2026-03-05__21320__new-query.sql",
+    "updated_at": "2026-03-05T11:58:19.174Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21307,
+    "name": "ebu_daily_mis_CM_LM_Comparision_view_m6_bifctn",
+    "file": "queries/2026-03-05__21307__ebu-daily-mis-cm-lm-comparision-view-m6-bifctn.sql",
+    "updated_at": "2026-03-05T09:25:51.689Z",
+    "categories": [
+      "funnel"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21312,
+    "name": "New Query",
+    "file": "queries/2026-03-05__21312__new-query.sql",
+    "updated_at": "2026-03-05T07:13:29.969Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21311,
+    "name": "New Query",
+    "file": "queries/2026-03-05__21311__new-query.sql",
+    "updated_at": "2026-03-05T07:12:33.409Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21274,
+    "name": "New Query",
+    "file": "queries/2026-03-05__21274__new-query.sql",
+    "updated_at": "2026-03-05T06:59:38.866Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21306,
+    "name": "Check user unusual trade activity ( prat personal )",
+    "file": "queries/2026-03-04__21306__check-user-unusual-trade-activity-prat-personal.sql",
+    "updated_at": "2026-03-04T14:30:32.430Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21304,
+    "name": "New Query",
+    "file": "queries/2026-03-04__21304__new-query.sql",
+    "updated_at": "2026-03-04T11:54:52.096Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21302,
+    "name": "get order detail user wise",
+    "file": "queries/2026-03-04__21302__get-order-detail-user-wise.sql",
+    "updated_at": "2026-03-04T10:13:38.839Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21290,
+    "name": "ebu trial v1 tpg  source 290",
+    "file": "queries/2026-03-04__21290__ebu-trial-v1-tpg-source-290.sql",
+    "updated_at": "2026-03-04T10:13:20.273Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21301,
+    "name": "ebu trial cld 2",
+    "file": "queries/2026-03-04__21301__ebu-trial-cld-2.sql",
+    "updated_at": "2026-03-04T10:09:58.424Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21285,
+    "name": "Acc FTD M0 to M6 , react , repeat , dormant",
+    "file": "queries/2026-03-03__21285__acc-ftd-m0-to-m6-react-repeat-dormant.sql",
+    "updated_at": "2026-03-03T04:33:14.487Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21284,
+    "name": "New Query",
+    "file": "queries/2026-03-02__21284__new-query.sql",
+    "updated_at": "2026-03-02T17:06:01.107Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21282,
+    "name": "New Query",
+    "file": "queries/2026-03-02__21282__new-query.sql",
+    "updated_at": "2026-03-02T16:29:04.187Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21279,
+    "name": "New Query",
+    "file": "queries/2026-03-02__21279__new-query.sql",
+    "updated_at": "2026-03-02T12:51:54.421Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21268,
+    "name": "New Query",
+    "file": "queries/2026-03-02__21268__new-query.sql",
+    "updated_at": "2026-03-02T09:45:57.027Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21270,
+    "name": "New Query",
+    "file": "queries/2026-03-02__21270__new-query.sql",
+    "updated_at": "2026-03-02T09:45:39.038Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21259,
+    "name": "Delivery to MTF CLOSE funnel MOM",
+    "file": "queries/2026-02-27__21259__delivery-to-mtf-close-funnel-mom.sql",
+    "updated_at": "2026-02-27T11:44:51.687Z",
+    "categories": [
+      "funnel",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21256,
+    "name": "Delivery to MTF CLOSE funnel DOD",
+    "file": "queries/2026-02-27__21256__delivery-to-mtf-close-funnel-dod.sql",
+    "updated_at": "2026-02-27T11:39:21.311Z",
+    "categories": [
+      "funnel",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21258,
+    "name": "Delivery to MTF CLOSE funnel WOW",
+    "file": "queries/2026-02-27__21258__delivery-to-mtf-close-funnel-wow.sql",
+    "updated_at": "2026-02-27T11:37:50.546Z",
+    "categories": [
+      "funnel",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21262,
+    "name": "Distinct symbols from order summary",
+    "file": "queries/2026-02-27__21262__distinct-symbols-from-order-summary.sql",
+    "updated_at": "2026-02-27T10:59:18.866Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21186,
+    "name": "CLOSED Funnel mtf ir , seg_select , first_ordr, First_trade",
+    "file": "queries/2026-02-25__21186__closed-funnel-mtf-ir-seg-select-first-ordr-first-trade.sql",
+    "updated_at": "2026-02-25T11:36:14.111Z",
+    "categories": [
+      "funnel",
+      "mtf",
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21204,
+    "name": "ABPO  for Cash , Int , t5 , Mtf , Fno , total",
+    "file": "queries/2026-02-24__21204__abpo-for-cash-int-t5-mtf-fno-total.sql",
+    "updated_at": "2026-02-24T04:32:04.962Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21205,
+    "name": "ORDERS for Cash , Int , t5 , Mtf , Fno , total",
+    "file": "queries/2026-02-24__21205__orders-for-cash-int-t5-mtf-fno-total.sql",
+    "updated_at": "2026-02-24T04:31:32.113Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21203,
+    "name": "Brokerage for Cash , Int , t5 , Mtf , Fno , total",
+    "file": "queries/2026-02-24__21203__brokerage-for-cash-int-t5-mtf-fno-total.sql",
+    "updated_at": "2026-02-24T04:28:34.547Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21200,
+    "name": "TAX HARVEST new change",
+    "file": "queries/2026-02-24__21200__tax-harvest-new-change.sql",
+    "updated_at": "2026-02-24T04:18:55.660Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21213,
+    "name": "unpledged data status wise data",
+    "file": "queries/2026-02-24__21213__unpledged-data-status-wise-data.sql",
+    "updated_at": "2026-02-24T04:15:47.467Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21212,
+    "name": "unpledged data ( NOT MY )",
+    "file": "queries/2026-02-24__21212__unpledged-data-not-my.sql",
+    "updated_at": "2026-02-24T04:15:21.380Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21211,
+    "name": "unpledged data CORR",
+    "file": "queries/2026-02-24__21211__unpledged-data-corr.sql",
+    "updated_at": "2026-02-24T04:15:18.041Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21210,
+    "name": "UNPLEDGED data  status wise count",
+    "file": "queries/2026-02-24__21210__unpledged-data-status-wise-count.sql",
+    "updated_at": "2026-02-24T04:15:14.245Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21202,
+    "name": "New Query",
+    "file": "queries/2026-02-23__21202__new-query.sql",
+    "updated_at": "2026-02-23T12:12:36.107Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21174,
+    "name": "corr user retention for dec first trade",
+    "file": "queries/2026-02-23__21174__corr-user-retention-for-dec-first-trade.sql",
+    "updated_at": "2026-02-23T04:05:07.716Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21175,
+    "name": "corr dec user details os & mf",
+    "file": "queries/2026-02-23__21175__corr-dec-user-details-os-mf.sql",
+    "updated_at": "2026-02-23T04:04:48.332Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21189,
+    "name": "corr mf user existing in os",
+    "file": "queries/2026-02-23__21189__corr-mf-user-existing-in-os.sql",
+    "updated_at": "2026-02-23T04:04:15.801Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21177,
+    "name": "CORR : first tradeDEC ,product-wise retention  for jan 2026",
+    "file": "queries/2026-02-23__21177__corr-first-tradedec-product-wise-retention-for-jan-2026.sql",
+    "updated_at": "2026-02-23T04:03:41.937Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21176,
+    "name": "corr mf user not present in OS",
+    "file": "queries/2026-02-23__21176__corr-mf-user-not-present-in-os.sql",
+    "updated_at": "2026-02-23T04:03:27.065Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21172,
+    "name": "first tradeDEC ,product-wise retention  for jan 2026",
+    "file": "queries/2026-02-20__21172__first-tradedec-product-wise-retention-for-jan-2026.sql",
+    "updated_at": "2026-02-20T04:08:07.154Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21169,
+    "name": "dec",
+    "file": "queries/2026-02-19__21169__dec.sql",
+    "updated_at": "2026-02-19T12:28:37.782Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21164,
+    "name": "DEC users product trade min date for jan 2026",
+    "file": "queries/2026-02-19__21164__dec-users-product-trade-min-date-for-jan-2026.sql",
+    "updated_at": "2026-02-19T11:12:22.845Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21162,
+    "name": "DEC product-wise user min trade date",
+    "file": "queries/2026-02-19__21162__dec-product-wise-user-min-trade-date.sql",
+    "updated_at": "2026-02-19T08:09:37.552Z",
+    "categories": [
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21144,
+    "name": "MF_active_sip_report_monthly lk",
+    "file": "queries/2026-02-19__21144__mf-active-sip-report-monthly-lk.sql",
+    "updated_at": "2026-02-19T05:12:54.712Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21143,
+    "name": "MF_active_sip_report_monthly",
+    "file": "queries/2026-02-18__21143__mf-active-sip-report-monthly.sql",
+    "updated_at": "2026-02-18T13:10:10.818Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21141,
+    "name": "retention all products",
+    "file": "queries/2026-02-18__21141__retention-all-products.sql",
+    "updated_at": "2026-02-18T12:26:17.821Z",
+    "categories": [
+      "retention",
+      "mtf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21119,
+    "name": "MF_active_SIP_report_p7",
+    "file": "queries/2026-02-18__21119__mf-active-sip-report-p7.sql",
+    "updated_at": "2026-02-18T10:58:40.308Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21129,
+    "name": "SIP MF_active_report lk",
+    "file": "queries/2026-02-18__21129__sip-mf-active-report-lk.sql",
+    "updated_at": "2026-02-18T10:49:08.477Z",
+    "categories": [
+      "mf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21126,
+    "name": "ETF RETENTION",
+    "file": "queries/2026-02-18__21126__etf-retention.sql",
+    "updated_at": "2026-02-18T10:06:52.319Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21120,
+    "name": "TAX HARVEST user_id",
+    "file": "queries/2026-02-18__21120__tax-harvest-user-id.sql",
+    "updated_at": "2026-02-18T07:07:30.239Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21115,
+    "name": "USER TAG",
+    "file": "queries/2026-02-17__21115__user-tag.sql",
+    "updated_at": "2026-02-17T13:23:08.773Z",
+    "categories": [
+      "mtf"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21118,
+    "name": "TAX HARVEST",
+    "file": "queries/2026-02-17__21118__tax-harvest.sql",
+    "updated_at": "2026-02-17T12:21:57.489Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21114,
+    "name": "MTF segment selected funnel",
+    "file": "queries/2026-02-17__21114__mtf-segment-selected-funnel.sql",
+    "updated_at": "2026-02-17T09:18:53.447Z",
+    "categories": [
+      "funnel",
+      "mtf",
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21090,
+    "name": "open funnel MTF",
+    "file": "queries/2026-02-16__21090__open-funnel-mtf.sql",
+    "updated_at": "2026-02-16T08:05:05.445Z",
+    "categories": [
+      "funnel",
+      "mtf",
+      "eq_trading",
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21080,
+    "name": "user Retention analysis",
+    "file": "queries/2026-02-14__21080__user-retention-analysis.sql",
+    "updated_at": "2026-02-14T13:29:33.165Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21079,
+    "name": "Closed Funnel",
+    "file": "queries/2026-02-14__21079__closed-funnel.sql",
+    "updated_at": "2026-02-14T09:26:46.688Z",
+    "categories": [
+      "onboarding",
+      "funnel"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21078,
+    "name": "New Query",
+    "file": "queries/2026-02-14__21078__new-query.sql",
+    "updated_at": "2026-02-14T09:26:19.559Z",
+    "categories": [
+      "onboarding"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21077,
+    "name": "OPEN FUNNEL",
+    "file": "queries/2026-02-14__21077__open-funnel.sql",
+    "updated_at": "2026-02-14T09:05:26.842Z",
+    "categories": [
+      "onboarding",
+      "funnel"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21047,
+    "name": "Mandate Analysis MOM",
+    "file": "queries/2026-02-13__21047__mandate-analysis-mom.sql",
+    "updated_at": "2026-02-13T10:33:07.788Z",
+    "categories": [
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21046,
+    "name": "Mandate Analysis  DOD",
+    "file": "queries/2026-02-13__21046__mandate-analysis-dod.sql",
+    "updated_at": "2026-02-13T10:30:10.085Z",
+    "categories": [
+      "payments"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21071,
+    "name": "New Query",
+    "file": "queries/2026-02-13__21071__new-query.sql",
+    "updated_at": "2026-02-13T04:34:56.234Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21065,
+    "name": "New Query",
+    "file": "queries/2026-02-12__21065__new-query.sql",
+    "updated_at": "2026-02-12T12:32:10.471Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21026,
+    "name": "PMLPRO Fno realised PNL",
+    "file": "queries/2026-02-10__21026__pmlpro-fno-realised-pnl.sql",
+    "updated_at": "2026-02-10T13:00:53.383Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21025,
+    "name": "grossnet pnl quiries",
+    "file": "queries/2026-02-10__21025__grossnet-pnl-quiries.sql",
+    "updated_at": "2026-02-10T12:42:14.539Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21016,
+    "name": "New Query",
+    "file": "queries/2026-02-10__21016__new-query.sql",
+    "updated_at": "2026-02-10T09:05:39.114Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21002,
+    "name": "FnO Checkbox Clicked but not activated",
+    "file": "queries/2026-02-10__21002__fno-checkbox-clicked-but-not-activated.sql",
+    "updated_at": "2026-02-10T08:28:49.940Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21013,
+    "name": "AA landed not activated",
+    "file": "queries/2026-02-10__21013__aa-landed-not-activated.sql",
+    "updated_at": "2026-02-10T08:26:30.913Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21009,
+    "name": "FNO active NOT traded",
+    "file": "queries/2026-02-10__21009__fno-active-not-traded.sql",
+    "updated_at": "2026-02-10T08:23:55.968Z",
+    "categories": [
+      "retention",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21014,
+    "name": "New Query",
+    "file": "queries/2026-02-10__21014__new-query.sql",
+    "updated_at": "2026-02-10T08:20:55.478Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 21008,
+    "name": "EQ AUM> 5000 not active Fno",
+    "file": "queries/2026-02-10__21008__eq-aum-5000-not-active-fno.sql",
+    "updated_at": "2026-02-10T08:07:30.282Z",
+    "categories": [
+      "mf",
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 20976,
+    "name": "New Query",
+    "file": "queries/2026-02-06__20976__new-query.sql",
+    "updated_at": "2026-02-06T09:21:16.212Z",
+    "categories": [
+      "eq_trading"
+    ],
+    "tags": []
+  },
+  {
+    "id": 20941,
+    "name": "New Query",
+    "file": "queries/2026-02-06__20941__new-query.sql",
+    "updated_at": "2026-02-06T06:17:06.007Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  },
+  {
+    "id": 20945,
+    "name": "New Query",
+    "file": "queries/2026-02-04__20945__new-query.sql",
+    "updated_at": "2026-02-04T07:12:16.337Z",
+    "categories": [
+      "uncategorized"
+    ],
+    "tags": []
+  }
+]

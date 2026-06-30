@@ -1,0 +1,1 @@
+../../queries/2026-04-01__21738__loss-stats-live-data-avg.sql

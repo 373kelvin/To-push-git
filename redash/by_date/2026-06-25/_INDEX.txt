@@ -1,0 +1,21 @@
+# Queries updated on 2026-06-25
+# Count: 6
+
+ 23399  CANCEL REJECTED QUERY
+        queries/2026-06-25__23399__cancel-rejected-query.sql
+
+ 23392  New Query
+        queries/2026-06-25__23392__new-query.sql
+
+ 23380  failure ir never traded query
+        queries/2026-06-25__23380__failure-ir-never-traded-query.sql
+
+ 23382  vw_retention_first_trurn_over_flag
+        queries/2026-06-25__23382__vw-retention-first-trurn-over-flag.sql
+
+ 22828  MTF DATA DOD
+        queries/2026-06-25__22828__mtf-data-dod.sql
+
+ 23377  user_wise_brokerage_daily_v2 AWS incremental ( 25 jun )
+        queries/2026-06-25__23377__user-wise-brokerage-daily-v2-aws-incremental-25-jun.sql
+

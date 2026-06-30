@@ -1,0 +1,1 @@
+../../queries/2026-05-21__22678__ag-etf-new-user-today.sql

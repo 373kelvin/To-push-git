@@ -1,0 +1,1 @@
+../../queries/2026-04-29__22208__ir-ready-never-traded-visited-main-app-in-last-15-d-m7-to-m24.sql

@@ -1,0 +1,12 @@
+# Queries updated on 2026-04-28
+# Count: 3
+
+ 22195  DoD -Dormant and Rekyc Done , traded after rekyc(Open Funnel)
+        queries/2026-04-28__22195__dod--dormant-and-rekyc-done-traded-after-rekycopen-funnel.sql
+
+ 22194  New Query
+        queries/2026-04-28__22194__new-query.sql
+
+ 22107  DOD app uninstall
+        queries/2026-04-28__22107__dod-app-uninstall.sql
+

@@ -1,0 +1,30 @@
+# Queries updated on 2026-06-17
+# Count: 9
+
+ 23208  New Query
+        queries/2026-06-17__23208__new-query.sql
+
+ 23207  New Query
+        queries/2026-06-17__23207__new-query.sql
+
+ 23111  analytics_team.table_order_summary_d0_d1_d7 (dt. 15 jun)
+        queries/2026-06-17__23111__analytics-teamtable-order-summary-d0-d1-d7-dt-15-jun.sql
+
+ 23204  New Query
+        queries/2026-06-17__23204__new-query.sql
+
+ 23203  New Query
+        queries/2026-06-17__23203__new-query.sql
+
+ 23056  NEW
+        queries/2026-06-17__23056__new.sql
+
+ 23195  New Query
+        queries/2026-06-17__23195__new-query.sql
+
+ 23125  ebu_base_mom_v5
+        queries/2026-06-17__23125__ebu-base-mom-v5.sql
+
+ 23178  New Query
+        queries/2026-06-17__23178__new-query.sql
+

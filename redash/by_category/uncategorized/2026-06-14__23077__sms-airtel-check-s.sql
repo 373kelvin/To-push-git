@@ -1,0 +1,1 @@
+../../queries/2026-06-14__23077__sms-airtel-check-s.sql

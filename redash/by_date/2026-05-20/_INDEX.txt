@@ -1,0 +1,57 @@
+# Queries updated on 2026-05-20
+# Count: 18
+
+ 22636  New Query
+        queries/2026-05-20__22636__new-query.sql
+
+ 22630  New Query
+        queries/2026-05-20__22630__new-query.sql
+
+ 22629  INTRADAY user order brok
+        queries/2026-05-20__22629__intraday-user-order-brok.sql
+
+ 22618  TNC Accept date range
+        queries/2026-05-20__22618__tnc-accept-date-range.sql
+
+ 22617  user  - full tnc history
+        queries/2026-05-20__22617__user---full-tnc-history.sql
+
+ 22616  AGENT QUERY : tnc_id 33 user duplicate check
+        queries/2026-05-20__22616__agent-query-tnc-id-33-user-duplicate-check.sql
+
+ 22614  agentic query
+        queries/2026-05-20__22614__agentic-query.sql
+
+ 22599  AGENT QUERY: scheme month aggregation pattern
+        queries/2026-05-20__22599__agent-query-scheme-month-aggregation-pattern.sql
+
+ 22598  AGENT QUERY: ucc vs pm_user_id relationship
+        queries/2026-05-20__22598__agent-query-ucc-vs-pm-user-id-relationship.sql
+
+ 22597  AGENT QUERY: MAU MTU monthly pattern validation
+        queries/2026-05-20__22597__agent-query-mau-mtu-monthly-pattern-validation.sql
+
+ 22595  MF SILVER 2 trial
+        queries/2026-05-20__22595__mf-silver-2-trial.sql
+
+ 22593  AGENT QUERY: mf_transaction object type check
+        queries/2026-05-20__22593__agent-query-mf-transaction-object-type-check.sql
+
+ 22591  AGENT QUERY: initiated_by_sip distinct values
+        queries/2026-05-20__22591__agent-query-initiated-by-sip-distinct-values.sql
+
+ 22590  AGENT QUERY: payment method values distribution
+        queries/2026-05-20__22590__agent-query-payment-method-values-distribution.sql
+
+ 22589  AGENT QUERY: SIP installment null coverage
+        queries/2026-05-20__22589__agent-query-sip-installment-null-coverage.sql
+
+ 22588  New Query
+        queries/2026-05-20__22588__new-query.sql
+
+ 22586  New Query
+        queries/2026-05-20__22586__new-query.sql
+
+ 22585  New Query
+        queries/2026-05-20__22585__new-query.sql
+

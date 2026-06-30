@@ -1,0 +1,873 @@
+{
+  "synced_at": "2026-06-30 03:32:11",
+  "source": "aws_console_scheduled_queries_panel",
+  "panel": "Scheduled queries (193+)",
+  "total": 173,
+  "jobs": [
+    {
+      "name": "QS-analytics-prod-bi-Appflyers_event_user_wise",
+      "id": "qs-analytics-prod-bi-appflyers-event-user-wise",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Appflyers_event_user_wise"
+    },
+    {
+      "name": "QS-analytics-prod-bi-CRITICAL_TABLE_ob_data_prep_LK1",
+      "id": "qs-analytics-prod-bi-critical-table-ob-data-prep-lk1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-CRITICAL_TABLE_ob_data_prep_LK1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Channel_Wise_User_Base",
+      "id": "qs-analytics-prod-bi-channel-wise-user-base",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Channel_Wise_User_Base"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Channel_wise_user_base",
+      "id": "qs-analytics-prod-bi-channel-wise-user-base",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Channel_wise_user_base"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Daily_AUM_8AM",
+      "id": "qs-analytics-prod-bi-daily-aum-8am",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Daily_AUM_8AM"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Delete_idle_connections_redshift",
+      "id": "qs-analytics-prod-bi-delete-idle-connections-redshift",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Delete_idle_connections_redshift"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Demo1",
+      "id": "qs-analytics-prod-bi-demo1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Demo1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Ever_traded_users",
+      "id": "qs-analytics-prod-bi-ever-traded-users",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Ever_traded_users"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Finance_Retention_Cohort-Step-1",
+      "id": "qs-analytics-prod-bi-finance-retention-cohort-step-1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Finance_Retention_Cohort-Step-1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Finance_Retention_Query2_Cohort-Step-1",
+      "id": "qs-analytics-prod-bi-finance-retention-query2-cohort-step-1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Finance_Retention_Query2_Cohort-Step-1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Finance_retention_cohort_Overall-Step-2",
+      "id": "qs-analytics-prod-bi-finance-retention-cohort-overall-step-2",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Finance_retention_cohort_Overall-Step-2"
+    },
+    {
+      "name": "QS-analytics-prod-bi-HNI_Table",
+      "id": "qs-analytics-prod-bi-hni-table",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-HNI_Table"
+    },
+    {
+      "name": "QS-analytics-prod-bi-IPO_mandate_approval_pending",
+      "id": "qs-analytics-prod-bi-ipo-mandate-approval-pending",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-IPO_mandate_approval_pending"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Increment_query_check_brok_daily_v2_PRT",
+      "id": "qs-analytics-prod-bi-increment-query-check-brok-daily-v2-prt",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Increment_query_check_brok_daily_v2_PRT"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Incremental-channel_new_attribution",
+      "id": "qs-analytics-prod-bi-incremental-channel-new-attribution",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Incremental-channel_new_attribution"
+    },
+    {
+      "name": "QS-analytics-prod-bi-M0_Activation_for_central_team",
+      "id": "qs-analytics-prod-bi-m0-activation-for-central-team",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-M0_Activation_for_central_team"
+    },
+    {
+      "name": "QS-analytics-prod-bi-MTF_LMTD_VS_MTD",
+      "id": "qs-analytics-prod-bi-mtf-lmtd-vs-mtd",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-MTF_LMTD_VS_MTD"
+    },
+    {
+      "name": "QS-analytics-prod-bi-MoneyControl",
+      "id": "qs-analytics-prod-bi-moneycontrol",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-MoneyControl"
+    },
+    {
+      "name": "QS-analytics-prod-bi-NBU_data_A-B-C-D_buckets_basis",
+      "id": "qs-analytics-prod-bi-nbu-data-a-b-c-d-buckets-basis",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-NBU_data_A-B-C-D_buckets_basis"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Onboarding_Table",
+      "id": "qs-analytics-prod-bi-onboarding-table",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Onboarding_Table"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Overall-Channels_split-Step-3",
+      "id": "qs-analytics-prod-bi-overall-channels-split-step-3",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Overall-Channels_split-Step-3"
+    },
+    {
+      "name": "QS-analytics-prod-bi-PML_Daily_Transacting_User_Daily",
+      "id": "qs-analytics-prod-bi-pml-daily-transacting-user-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-PML_Daily_Transacting_User_Daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-PML_Turnover_Daily_at_1205AM",
+      "id": "qs-analytics-prod-bi-pml-turnover-daily-at-1205am",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-PML_Turnover_Daily_at_1205AM"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Scyllaunload",
+      "id": "qs-analytics-prod-bi-scyllaunload",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Scyllaunload"
+    },
+    {
+      "name": "QS-analytics-prod-bi-UWO_test",
+      "id": "qs-analytics-prod-bi-uwo-test",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-UWO_test"
+    },
+    {
+      "name": "QS-analytics-prod-bi-User_Wise_Onboarding",
+      "id": "qs-analytics-prod-bi-user-wise-onboarding",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-User_Wise_Onboarding"
+    },
+    {
+      "name": "QS-analytics-prod-bi-Users",
+      "id": "qs-analytics-prod-bi-users",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-Users"
+    },
+    {
+      "name": "QS-analytics-prod-bi-affiliate_mom_rm_change",
+      "id": "qs-analytics-prod-bi-affiliate-mom-rm-change",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-affiliate_mom_rm_change"
+    },
+    {
+      "name": "QS-analytics-prod-bi-affiliate_mom_rm_change_new",
+      "id": "qs-analytics-prod-bi-affiliate-mom-rm-change-new",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-affiliate_mom_rm_change_new"
+    },
+    {
+      "name": "QS-analytics-prod-bi-affiliate_onboarding_details",
+      "id": "qs-analytics-prod-bi-affiliate-onboarding-details",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-affiliate_onboarding_details"
+    },
+    {
+      "name": "QS-analytics-prod-bi-alter_sort_keys",
+      "id": "qs-analytics-prod-bi-alter-sort-keys",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-alter_sort_keys"
+    },
+    {
+      "name": "QS-analytics-prod-bi-amo_pending_orders_t_value",
+      "id": "qs-analytics-prod-bi-amo-pending-orders-t-value",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-amo_pending_orders_t_value"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-MF_IR_users",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-mf-ir-users",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-MF_IR_users"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-amo_pending_dod",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-amo-pending-dod",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-amo_pending_dod"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-amo_pending_orders",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-amo-pending-orders",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-amo_pending_orders"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-ipo_appiled_today",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-ipo-appiled-today",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-ipo_appiled_today"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-ipo_mandate",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-ipo-mandate",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-ipo_mandate"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-mtf_lifetime",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-mtf-lifetime",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-mtf_lifetime"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-pledged_today",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-pledged-today",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-pledged_today"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-pmla102cohort",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-pmla102cohort",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-pmla102cohort"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-sip_order_today",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-sip-order-today",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-sip_order_today"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-sip_orders_due",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-sip-orders-due",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-sip_orders_due"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-userWiseAumD-insert",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-userwiseaumd-insert",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-userWiseAumD-insert"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics-prod-bi-verified_user_count",
+      "id": "qs-analytics-prod-bi-analytics-prod-bi-verified-user-count",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-verified_user_count"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics_gold.mf_amc_since_2025",
+      "id": "qs-analytics-prod-bi-analytics-gold.mf-amc-since-2025",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_gold.mf_amc_since_2025"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics_team.now",
+      "id": "qs-analytics-prod-bi-analytics-team.now",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.now"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics_team.ob_data_prep2.3",
+      "id": "qs-analytics-prod-bi-analytics-team.ob-data-prep2.3",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.ob_data_prep2.3"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics_team.pml_tier_day_on_day",
+      "id": "qs-analytics-prod-bi-analytics-team.pml-tier-day-on-day",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.pml_tier_day_on_day"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics_team.portfolio_team_cm_base",
+      "id": "qs-analytics-prod-bi-analytics-team.portfolio-team-cm-base",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.portfolio_team_cm_base"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics_team.portfolio_team_pm_base",
+      "id": "qs-analytics-prod-bi-analytics-team.portfolio-team-pm-base",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.portfolio_team_pm_base"
+    },
+    {
+      "name": "QS-analytics-prod-bi-analytics_team.prt_rms_portfolio_delta",
+      "id": "qs-analytics-prod-bi-analytics-team.prt-rms-portfolio-delta",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.prt_rms_portfolio_delta"
+    },
+    {
+      "name": "QS-analytics-prod-bi-brokerage_daily_sat_and_sun",
+      "id": "qs-analytics-prod-bi-brokerage-daily-sat-and-sun",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-brokerage_daily_sat_and_sun"
+    },
+    {
+      "name": "QS-analytics-prod-bi-cancelled_mf_sip_3_days",
+      "id": "qs-analytics-prod-bi-cancelled-mf-sip-3-days",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-cancelled_mf_sip_3_days"
+    },
+    {
+      "name": "QS-analytics-prod-bi-cash_ir_active_base-append",
+      "id": "qs-analytics-prod-bi-cash-ir-active-base-append",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-cash_ir_active_base-append"
+    },
+    {
+      "name": "QS-analytics-prod-bi-cash_ir_active_base-cleanup",
+      "id": "qs-analytics-prod-bi-cash-ir-active-base-cleanup",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-cash_ir_active_base-cleanup"
+    },
+    {
+      "name": "QS-analytics-prod-bi-cash_ir_active_main_app_base",
+      "id": "qs-analytics-prod-bi-cash-ir-active-main-app-base",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-cash_ir_active_main_app_base"
+    },
+    {
+      "name": "QS-analytics-prod-bi-cash_ir_active_visited_90d_base",
+      "id": "qs-analytics-prod-bi-cash-ir-active-visited-90d-base",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-cash_ir_active_visited_90d_base"
+    },
+    {
+      "name": "QS-analytics-prod-bi-daily_mis_mtf_slab",
+      "id": "qs-analytics-prod-bi-daily-mis-mtf-slab",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-daily_mis_mtf_slab"
+    },
+    {
+      "name": "QS-analytics-prod-bi-dormancy_base_snapshot",
+      "id": "qs-analytics-prod-bi-dormancy-base-snapshot",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-dormancy_base_snapshot"
+    },
+    {
+      "name": "QS-analytics-prod-bi-entity_master_alter_columns",
+      "id": "qs-analytics-prod-bi-entity-master-alter-columns",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-entity_master_alter_columns"
+    },
+    {
+      "name": "QS-analytics-prod-bi-eq_fo_ever_traded_base-append",
+      "id": "qs-analytics-prod-bi-eq-fo-ever-traded-base-append",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-eq_fo_ever_traded_base-append"
+    },
+    {
+      "name": "QS-analytics-prod-bi-eq_fo_ever_traded_base-cleanup",
+      "id": "qs-analytics-prod-bi-eq-fo-ever-traded-base-cleanup",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-eq_fo_ever_traded_base-cleanup"
+    },
+    {
+      "name": "QS-analytics-prod-bi-equity_onboarding_1",
+      "id": "qs-analytics-prod-bi-equity-onboarding-1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-equity_onboarding_1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ever_traded_behaviour4_part1",
+      "id": "qs-analytics-prod-bi-ever-traded-behaviour4-part1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ever_traded_behaviour4_part1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ever_traded_summery_new_v3",
+      "id": "qs-analytics-prod-bi-ever-traded-summery-new-v3",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ever_traded_summery_new_v3"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ever_traded_users_behavoiour4_app_ver",
+      "id": "qs-analytics-prod-bi-ever-traded-users-behavoiour4-app-ver",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ever_traded_users_behavoiour4_app_ver"
+    },
+    {
+      "name": "QS-analytics-prod-bi-extend_final",
+      "id": "qs-analytics-prod-bi-extend-final",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-extend_final"
+    },
+    {
+      "name": "QS-analytics-prod-bi-final_category_bucket",
+      "id": "qs-analytics-prod-bi-final-category-bucket",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-final_category_bucket"
+    },
+    {
+      "name": "QS-analytics-prod-bi-finance-Only_Cash-All_channels_step-4",
+      "id": "qs-analytics-prod-bi-finance-only-cash-all-channels-step-4",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Only_Cash-All_channels_step-4"
+    },
+    {
+      "name": "QS-analytics-prod-bi-finance-Only_Cash-Channels_split-Step-5",
+      "id": "qs-analytics-prod-bi-finance-only-cash-channels-split-step-5",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Only_Cash-Channels_split-Step-5"
+    },
+    {
+      "name": "QS-analytics-prod-bi-finance-Only_FNO-All_channels-Step-6",
+      "id": "qs-analytics-prod-bi-finance-only-fno-all-channels-step-6",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Only_FNO-All_channels-Step-6"
+    },
+    {
+      "name": "QS-analytics-prod-bi-finance-Only_FNO-Channels_split-Step-7",
+      "id": "qs-analytics-prod-bi-finance-only-fno-channels-split-step-7",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Only_FNO-Channels_split-Step-7"
+    },
+    {
+      "name": "QS-analytics-prod-bi-finance-Premium_All_channels-Step-8",
+      "id": "qs-analytics-prod-bi-finance-premium-all-channels-step-8",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Premium_All_channels-Step-8"
+    },
+    {
+      "name": "QS-analytics-prod-bi-finance-Premium_Channels_split-Step-9",
+      "id": "qs-analytics-prod-bi-finance-premium-channels-split-step-9",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Premium_Channels_split-Step-9"
+    },
+    {
+      "name": "QS-analytics-prod-bi-finance_cohorts_info_temp",
+      "id": "qs-analytics-prod-bi-finance-cohorts-info-temp",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-finance_cohorts_info_temp"
+    },
+    {
+      "name": "QS-analytics-prod-bi-finance_retention_cohort-Premium-Step-5",
+      "id": "qs-analytics-prod-bi-finance-retention-cohort-premium-step-5",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-finance_retention_cohort-Premium-Step-5"
+    },
+    {
+      "name": "QS-analytics-prod-bi-fno_kpi_table",
+      "id": "qs-analytics-prod-bi-fno-kpi-table",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-fno_kpi_table"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ibl_user_daily",
+      "id": "qs-analytics-prod-bi-ibl-user-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ibl_user_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ibl_users",
+      "id": "qs-analytics-prod-bi-ibl-users",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ibl_users"
+    },
+    {
+      "name": "QS-analytics-prod-bi-in_funnel_main_app_base",
+      "id": "qs-analytics-prod-bi-in-funnel-main-app-base",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-in_funnel_main_app_base"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ir_ready_last_visited_platform",
+      "id": "qs-analytics-prod-bi-ir-ready-last-visited-platform",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ir_ready_last_visited_platform"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ir_user_platform_info",
+      "id": "qs-analytics-prod-bi-ir-user-platform-info",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ir_user_platform_info"
+    },
+    {
+      "name": "QS-analytics-prod-bi-m0_dod_closed_funnel",
+      "id": "qs-analytics-prod-bi-m0-dod-closed-funnel",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-m0_dod_closed_funnel"
+    },
+    {
+      "name": "QS-analytics-prod-bi-m0_dod_open_funnel",
+      "id": "qs-analytics-prod-bi-m0-dod-open-funnel",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-m0_dod_open_funnel"
+    },
+    {
+      "name": "QS-analytics-prod-bi-m0_m3_last_traded_platform_mini_users",
+      "id": "qs-analytics-prod-bi-m0-m3-last-traded-platform-mini-users",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-m0_m3_last_traded_platform_mini_users"
+    },
+    {
+      "name": "QS-analytics-prod-bi-m0_m3_users",
+      "id": "qs-analytics-prod-bi-m0-m3-users",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-m0_m3_users"
+    },
+    {
+      "name": "QS-analytics-prod-bi-metaql-mtf_silver_user_monthly",
+      "id": "qs-analytics-prod-bi-metaql-mtf-silver-user-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-metaql-mtf_silver_user_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_aum_and_brokerage",
+      "id": "qs-analytics-prod-bi-mf-aum-and-brokerage",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_aum_and_brokerage"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_gold_kpi_daily",
+      "id": "qs-analytics-prod-bi-mf-gold-kpi-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_kpi_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_gold_kpi_monthly",
+      "id": "qs-analytics-prod-bi-mf-gold-kpi-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_kpi_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_gold_scheme_daily_v1",
+      "id": "qs-analytics-prod-bi-mf-gold-scheme-daily-v1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_scheme_daily_v1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_gold_scheme_monthly",
+      "id": "qs-analytics-prod-bi-mf-gold-scheme-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_scheme_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_gold_user_dtu",
+      "id": "qs-analytics-prod-bi-mf-gold-user-dtu",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_user_dtu"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_gold_user_mtu",
+      "id": "qs-analytics-prod-bi-mf-gold-user-mtu",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_user_mtu"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_intent_onboard_investment_status",
+      "id": "qs-analytics-prod-bi-mf-intent-onboard-investment-status",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_intent_onboard_investment_status"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_isin_since_2025",
+      "id": "qs-analytics-prod-bi-mf-isin-since-2025",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_isin_since_2025"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_scheme_monthly",
+      "id": "qs-analytics-prod-bi-mf-scheme-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_scheme_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_scheme_since_2025",
+      "id": "qs-analytics-prod-bi-mf-scheme-since-2025",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_scheme_since_2025"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_scheme_till_date",
+      "id": "qs-analytics-prod-bi-mf-scheme-till-date",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_scheme_till_date"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_score",
+      "id": "qs-analytics-prod-bi-mf-score",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_score"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_silver_isin_amc_code",
+      "id": "qs-analytics-prod-bi-mf-silver-isin-amc-code",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_silver_isin_amc_code"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_silver_user_isin_aum",
+      "id": "qs-analytics-prod-bi-mf-silver-user-isin-aum",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_silver_user_isin_aum"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_silver_users_txns",
+      "id": "qs-analytics-prod-bi-mf-silver-users-txns",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_silver_users_txns"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_sip_bifurcation_daily",
+      "id": "qs-analytics-prod-bi-mf-sip-bifurcation-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_sip_bifurcation_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_sip_bifurcation_monthly",
+      "id": "qs-analytics-prod-bi-mf-sip-bifurcation-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_sip_bifurcation_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_transaction_daily",
+      "id": "qs-analytics-prod-bi-mf-transaction-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_transaction_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_transaction_monthly",
+      "id": "qs-analytics-prod-bi-mf-transaction-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_transaction_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mf_user_sip_milestone_tracker",
+      "id": "qs-analytics-prod-bi-mf-user-sip-milestone-tracker",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mf_user_sip_milestone_tracker"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mis_data_prep",
+      "id": "qs-analytics-prod-bi-mis-data-prep",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mis_data_prep"
+    },
+    {
+      "name": "QS-analytics-prod-bi-monthly_mtf_comparison",
+      "id": "qs-analytics-prod-bi-monthly-mtf-comparison",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-monthly_mtf_comparison"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mtf_exec_db1",
+      "id": "qs-analytics-prod-bi-mtf-exec-db1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mtf_exec_db1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mv_ever_traded_users_behaviour_main",
+      "id": "qs-analytics-prod-bi-mv-ever-traded-users-behaviour-main",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mv_ever_traded_users_behaviour_main"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mv_user_sip_details",
+      "id": "qs-analytics-prod-bi-mv-user-sip-details",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mv_user_sip_details"
+    },
+    {
+      "name": "QS-analytics-prod-bi-mv_user_sip_details_1",
+      "id": "qs-analytics-prod-bi-mv-user-sip-details-1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-mv_user_sip_details_1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-notif_engine_ir_active_visited90days",
+      "id": "qs-analytics-prod-bi-notif-engine-ir-active-visited90days",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-notif_engine_ir_active_visited90days"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_fi_v1",
+      "id": "qs-analytics-prod-bi-ob-data-prep-temp-with-workflow-fi-v1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_fi_v1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1",
+      "id": "qs-analytics-prod-bi-ob-data-prep-temp-with-workflow-lk1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-ob_data_prep_test_with_workflow_lk2",
+      "id": "qs-analytics-prod-bi-ob-data-prep-test-with-workflow-lk2",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-ob_data_prep_test_with_workflow_lk2"
+    },
+    {
+      "name": "QS-analytics-prod-bi-onboarding_funnel_daily",
+      "id": "qs-analytics-prod-bi-onboarding-funnel-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-onboarding_funnel_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-onboarding_funnel_monthly",
+      "id": "qs-analytics-prod-bi-onboarding-funnel-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-onboarding_funnel_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-onboarding_user_monthly",
+      "id": "qs-analytics-prod-bi-onboarding-user-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-onboarding_user_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-orderpad-drop-off-campaign",
+      "id": "qs-analytics-prod-bi-orderpad-drop-off-campaign",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-orderpad-drop-off-campaign"
+    },
+    {
+      "name": "QS-analytics-prod-bi-orders_cte_for_mtf_exec",
+      "id": "qs-analytics-prod-bi-orders-cte-for-mtf-exec",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-orders_cte_for_mtf_exec"
+    },
+    {
+      "name": "QS-analytics-prod-bi-overall_mis_open_close_funnel",
+      "id": "qs-analytics-prod-bi-overall-mis-open-close-funnel",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-overall_mis_open_close_funnel"
+    },
+    {
+      "name": "QS-analytics-prod-bi-overall_mis_revenue_dashboard",
+      "id": "qs-analytics-prod-bi-overall-mis-revenue-dashboard",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-overall_mis_revenue_dashboard"
+    },
+    {
+      "name": "QS-analytics-prod-bi-pml_product_orders_brokerage_table",
+      "id": "qs-analytics-prod-bi-pml-product-orders-brokerage-table",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-pml_product_orders_brokerage_table"
+    },
+    {
+      "name": "QS-analytics-prod-bi-pml_product_orders_brokerage_table_v1",
+      "id": "qs-analytics-prod-bi-pml-product-orders-brokerage-table-v1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-pml_product_orders_brokerage_table_v1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-pml_product_orders_brokerage_table_v2",
+      "id": "qs-analytics-prod-bi-pml-product-orders-brokerage-table-v2",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-pml_product_orders_brokerage_table_v2"
+    },
+    {
+      "name": "QS-analytics-prod-bi-prt_28_may_ob_data_prep_workflow_lk1",
+      "id": "qs-analytics-prod-bi-prt-28-may-ob-data-prep-workflow-lk1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-prt_28_may_ob_data_prep_workflow_lk1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-prt_check_user_wise_brokerage_daily_v2_",
+      "id": "qs-analytics-prod-bi-prt-check-user-wise-brokerage-daily-v2",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-prt_check_user_wise_brokerage_daily_v2_"
+    },
+    {
+      "name": "QS-analytics-prod-bi-refresh_finance_cohorts_info_devansh",
+      "id": "qs-analytics-prod-bi-refresh-finance-cohorts-info-devansh",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-refresh_finance_cohorts_info_devansh"
+    },
+    {
+      "name": "QS-analytics-prod-bi-rs_omne_latest_order_cash_fno",
+      "id": "qs-analytics-prod-bi-rs-omne-latest-order-cash-fno",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-rs_omne_latest_order_cash_fno"
+    },
+    {
+      "name": "QS-analytics-prod-bi-scheduled-query-notifcation-test-Raj",
+      "id": "qs-analytics-prod-bi-scheduled-query-notifcation-test-raj",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-scheduled-query-notifcation-test-Raj"
+    },
+    {
+      "name": "QS-analytics-prod-bi-segment_wise_bkg",
+      "id": "qs-analytics-prod-bi-segment-wise-bkg",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-segment_wise_bkg"
+    },
+    {
+      "name": "QS-analytics-prod-bi-silver_mf_silver_user_daily",
+      "id": "qs-analytics-prod-bi-silver-mf-silver-user-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-silver_mf_silver_user_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-silver_mf_silver_user_monthly",
+      "id": "qs-analytics-prod-bi-silver-mf-silver-user-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-silver_mf_silver_user_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-stg_retention",
+      "id": "qs-analytics-prod-bi-stg-retention",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-stg_retention"
+    },
+    {
+      "name": "QS-analytics-prod-bi-table_creation_ultra-traders",
+      "id": "qs-analytics-prod-bi-table-creation-ultra-traders",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-table_creation_ultra-traders"
+    },
+    {
+      "name": "QS-analytics-prod-bi-table_creation_ultra_traders",
+      "id": "qs-analytics-prod-bi-table-creation-ultra-traders",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-table_creation_ultra_traders"
+    },
+    {
+      "name": "QS-analytics-prod-bi-tbl_au_eq_kpi_daily",
+      "id": "qs-analytics-prod-bi-tbl-au-eq-kpi-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_eq_kpi_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-tbl_au_eq_kpi_monthly",
+      "id": "qs-analytics-prod-bi-tbl-au-eq-kpi-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_eq_kpi_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-tbl_au_fno_kpi_daily",
+      "id": "qs-analytics-prod-bi-tbl-au-fno-kpi-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_fno_kpi_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-tbl_au_fno_kpi_monthly",
+      "id": "qs-analytics-prod-bi-tbl-au-fno-kpi-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_fno_kpi_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-tbl_au_mtf_kpi_daily",
+      "id": "qs-analytics-prod-bi-tbl-au-mtf-kpi-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_mtf_kpi_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-tbl_au_mtf_kpi_monthly",
+      "id": "qs-analytics-prod-bi-tbl-au-mtf-kpi-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_mtf_kpi_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-tbl_au_t5_kpi_daily",
+      "id": "qs-analytics-prod-bi-tbl-au-t5-kpi-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_t5_kpi_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-tbl_au_t5_kpi_monthly",
+      "id": "qs-analytics-prod-bi-tbl-au-t5-kpi-monthly",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_t5_kpi_monthly"
+    },
+    {
+      "name": "QS-analytics-prod-bi-testing_SNS001",
+      "id": "qs-analytics-prod-bi-testing-sns001",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-testing_SNS001"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_activity_summary",
+      "id": "qs-analytics-prod-bi-user-activity-summary",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_activity_summary"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_dpc_charges_history",
+      "id": "qs-analytics-prod-bi-user-dpc-charges-history",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_dpc_charges_history"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_investment_portfolio_summary",
+      "id": "qs-analytics-prod-bi-user-investment-portfolio-summary",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_investment_portfolio_summary"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_level_channel_New_Attribution",
+      "id": "qs-analytics-prod-bi-user-level-channel-new-attribution",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_level_channel_New_Attribution"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_level_data_khusi",
+      "id": "qs-analytics-prod-bi-user-level-data-khusi",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_level_data_khusi"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_orders_and_brokerage_daily",
+      "id": "qs-analytics-prod-bi-user-orders-and-brokerage-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_orders_and_brokerage_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_trade_dates",
+      "id": "qs-analytics-prod-bi-user-trade-dates",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_trade_dates"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_aum_ledger_daily",
+      "id": "qs-analytics-prod-bi-user-wise-aum-ledger-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_aum_ledger_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_brokerage_daily",
+      "id": "qs-analytics-prod-bi-user-wise-brokerage-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_brokerage_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_brokerage_daily_v2",
+      "id": "qs-analytics-prod-bi-user-wise-brokerage-daily-v2",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_brokerage_daily_v2"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_brokerage_daily_v3",
+      "id": "qs-analytics-prod-bi-user-wise-brokerage-daily-v3",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_brokerage_daily_v3"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_onboarding_part_1",
+      "id": "qs-analytics-prod-bi-user-wise-onboarding-part-1",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_onboarding_part_1"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_onboarding_part_2",
+      "id": "qs-analytics-prod-bi-user-wise-onboarding-part-2",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_onboarding_part_2"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_onboarding_part_3",
+      "id": "qs-analytics-prod-bi-user-wise-onboarding-part-3",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_onboarding_part_3"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_orders_daily",
+      "id": "qs-analytics-prod-bi-user-wise-orders-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_orders_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_orders_daily_v2",
+      "id": "qs-analytics-prod-bi-user-wise-orders-daily-v2",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_orders_daily_v2"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_ppc_daily",
+      "id": "qs-analytics-prod-bi-user-wise-ppc-daily",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_ppc_daily"
+    },
+    {
+      "name": "QS-analytics-prod-bi-user_wise_revenue_split",
+      "id": "qs-analytics-prod-bi-user-wise-revenue-split",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_revenue_split"
+    },
+    {
+      "name": "QS-analytics-prod-bi-v10_extend",
+      "id": "qs-analytics-prod-bi-v10-extend",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-v10_extend"
+    },
+    {
+      "name": "QS-analytics-prod-bi-v12_extend",
+      "id": "qs-analytics-prod-bi-v12-extend",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-v12_extend"
+    },
+    {
+      "name": "QS-analytics-prod-bi-v5_extended",
+      "id": "qs-analytics-prod-bi-v5-extended",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-v5_extended"
+    },
+    {
+      "name": "QS-analytics-prod-bi-vaccum_combined_trade_data",
+      "id": "qs-analytics-prod-bi-vaccum-combined-trade-data",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-vaccum_combined_trade_data"
+    },
+    {
+      "name": "QS-analytics-prod-bi-vaccum_order_summary",
+      "id": "qs-analytics-prod-bi-vaccum-order-summary",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-vaccum_order_summary"
+    },
+    {
+      "name": "QS-analytics-prod-bi-vaccum_table_3am",
+      "id": "qs-analytics-prod-bi-vaccum-table-3am",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-vaccum_table_3am"
+    },
+    {
+      "name": "QS-analytics-prod-bi-vw_ob_funnel_data_workflow_pratham_2509",
+      "id": "qs-analytics-prod-bi-vw-ob-funnel-data-workflow-pratham-2509",
+      "console_url": "#/schedule-query-details?schedule=QS-analytics-prod-bi-vw_ob_funnel_data_workflow_pratham_2509"
+    }
+  ]
+}

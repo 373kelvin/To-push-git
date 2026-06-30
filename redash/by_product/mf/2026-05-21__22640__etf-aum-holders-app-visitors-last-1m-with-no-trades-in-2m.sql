@@ -1,0 +1,1 @@
+../../queries/2026-05-21__22640__etf-aum-holders-app-visitors-last-1m-with-no-trades-in-2m.sql

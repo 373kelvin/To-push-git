@@ -1,0 +1,11 @@
+-- Redash query export
+-- id: 21071
+-- name: New Query
+-- created_at: 2026-02-13T04:34:56.234Z
+-- updated_at: 2026-02-13T04:34:56.234Z
+-- tags: (none)
+-- categories: uncategorized
+-- is_draft: True
+-- is_archived: False
+-- data_source_id: 45
+select distinct state from pm_mandates.mandate_entity

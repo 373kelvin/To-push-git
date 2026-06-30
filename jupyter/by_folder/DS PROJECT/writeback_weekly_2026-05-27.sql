@@ -1,0 +1,1 @@
+/Users/prathamsumitchowdhury/Desktop/DATA_IQ_PULSE/PRATHAM JUPYTER SCRIPTS/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/writeback_weekly_2026-05-27.sql

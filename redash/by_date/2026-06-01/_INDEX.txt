@@ -1,0 +1,21 @@
+# Queries updated on 2026-06-01
+# Count: 6
+
+ 22834  analytics_team.vw_user_d0_d1_d7 ( 2 jun )
+        queries/2026-06-01__22834__analytics-teamvw-user-d0-d1-d7-2-jun.sql
+
+ 22835  VIEW analytics_team.vw_order_d0_d1_d7 (2 jun)
+        queries/2026-06-01__22835__view-analytics-teamvw-order-d0-d1-d7-2-jun.sql
+
+ 22741  LIVE DAU ( Dt.25 may 26 ) Corr (LK Created View)
+        queries/2026-06-01__22741__live-dau-dt25-may-26-corr-lk-created-view.sql
+
+ 22829  New Query
+        queries/2026-06-01__22829__new-query.sql
+
+ 22833  user list aum>= Rs 1L NT 30 D in MARGIN
+        queries/2026-06-01__22833__user-list-aum-rs-1l-nt-30-d-in-margin.sql
+
+ 22827  ALL Product MTU's
+        queries/2026-06-01__22827__all-product-mtus.sql
+

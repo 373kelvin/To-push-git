@@ -1,0 +1,1 @@
+../../queries/2026-04-20__22080__eq-aum-pledgedunpledged-traded-in-last-30-days.sql

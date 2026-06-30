@@ -1,0 +1,132 @@
+# product: mtf (130 queries)
+
+ 23422  2026-06-28  last stage of user (prt )
+ 23409  2026-06-26  PRT User level orders and brokerage ( EQ , FNO , MTF )
+ 23402  2026-06-26  VSH cohort ebu query
+ 22828  2026-06-25  MTF DATA DOD
+ 23377  2026-06-25  user_wise_brokerage_daily_v2 AWS incremental ( 25 jun )
+ 23334  2026-06-22  new_brok_daily_v2_logic_prt
+ 23333  2026-06-22  pml_product_orders_brokerage_table_daily. Dt . 23 Jun  ( OG )
+ 23314  2026-06-21  analytics_team.pml_product_orders_brokerage_table_daily Dt.22 jun ( MAIN LOGIC )
+ 23236  2026-06-19  MTF sagar in profress dt 18 jun
+ 23240  2026-06-18  NEW BROKERAGE V2 Dt. 19 jun
+ 23241  2026-06-18  Brokerage Daily NEW V2
+ 23214  2026-06-18  MTF ANALYSIS order turnover wise B/S
+ 23182  2026-06-18  mtf sagar in progress
+ 23204  2026-06-17  New Query
+ 23203  2026-06-17  New Query
+ 23195  2026-06-17  New Query
+ 23178  2026-06-17  New Query
+ 23163  2026-06-16  MTF User cohort , First time & repeat
+ 22966  2026-06-11  New Query
+ 22964  2026-06-10  New Query
+ 22952  2026-06-10  MTF win back FINAL ( dt.10 jun 2026 ) 6mon PNL
+ 22936  2026-06-09  MTF HOLDING status buy/sell
+ 22949  2026-06-09  mtf winback : activation count added
+ 22935  2026-06-08  MTF winback all final structure ( dt. 8 jun )
+ 22937  2026-06-08  mtf avg holding days
+ 22929  2026-06-08  MTF winback all col ( dt. 8 jun )
+ 22784  2026-06-06  pml_product_orders_brokerage_table_v2 (INCREMENTAL AWS) dt. 28 may
+ 22862  2026-06-03  MTF winback (in processs)
+ 22833  2026-06-01  user list aum>= Rs 1L NT 30 D in MARGIN
+ 22736  2026-05-28  PRO MAX
+ 22774  2026-05-27  analytics_team.pml_product_brokerage_daily
+ 22773  2026-05-27  analytics_team.pml_product_orders_daily ( PRT check )
+ 22770  2026-05-27  analytics_team.user_wise_brokerage_daily_v2
+ 22709  2026-05-25  PRO MAX ETF bifuracte
+ 22708  2026-05-23  New Query
+ 22699  2026-05-22  New Query
+ 22513  2026-05-15  EBU (ETF_aum , fund , MTU ) flag , Stock invest bucket (PRT )
+ 22504  2026-05-15  New Query
+ 22498  2026-05-15  New Query
+ 22493  2026-05-15  New Query
+ 22492  2026-05-15  New Query
+ 22491  2026-05-15  New Query
+ 22489  2026-05-15  New Query
+ 22486  2026-05-15  New Query
+ 22483  2026-05-14  Silver 2  order_summmary
+ 22477  2026-05-14  brokerage daily v2 aws
+ 22476  2026-05-14  VIEW analytics_team.mtf_order_data
+ 22377  2026-05-14  EBU M0-M24 , (EQ_aum , fund , MTU ) flag , Stock invest bucket (PRT )
+ 22455  2026-05-13  New Query
+ 22457  2026-05-13  New Query
+ 22456  2026-05-13  New Query
+ 22317  2026-05-12  MTF DTU - FTD Month Split (EBU)
+ 22383  2026-05-12  MTF
+ 22376  2026-05-12  Party Code wise MTF ALL Info(Revised: all months from 2024-09) + MTF Ltd
+ 22382  2026-05-11  Live dashboard  user journey and trade
+ 22381  2026-05-11  New Query
+ 22342  2026-05-11  DOD MTF Activity
+ 22354  2026-05-11  MOM MTF new , reactivated , stopped users
+ 22348  2026-05-11  DOD MTF new , reactivated , stopped users
+ 22352  2026-05-11  Copy of (#22317) MTF DTU - FTD Month Split (EBU)
+ 22347  2026-05-11  MTF Monthly Business Snapshot
+ 22345  2026-05-11  MTF current month retention M0-
+ 22350  2026-05-11  Copy of (#22345) MTF current month retention M0-
+ 22332  2026-05-11  MTF MTU DTU
+ 22346  2026-05-10  MTF Brokerage , Interest DOD
+ 22340  2026-05-10  MTF USER RETENTION
+ 22344  2026-05-10  mtf montly user all details ( interest , brok , orders , TO , FA , booksize )
+ 22343  2026-05-10  New Query
+ 22339  2026-05-09  New Query
+ 22338  2026-05-09  New User Monthly MTF
+ 22335  2026-05-09  mtf new user details
+ 22337  2026-05-09  New Query
+ 22336  2026-05-09  New Query
+ 22330  2026-05-08  MTF Turnover
+ 22328  2026-05-08  today DTU in MTF
+ 22315  2026-05-08  MTF Portfolio improvement - CM vs PM
+ 22329  2026-05-08  New Query
+ 22305  2026-05-07  New Query
+ 22267  2026-05-07  possible brok daily v2  increment query (underVK )
+ 22299  2026-05-07  Silver query order summary
+ 22303  2026-05-07  MTF funds added and Interest for mentioned dates
+ 22301  2026-05-07  New Query
+ 22289  2026-05-07  New Query
+ 22282  2026-05-07  New Query
+ 22277  2026-05-07  EBU mtu bucketisation convert
+ 22276  2026-05-07  New Query
+ 22274  2026-05-07  EBU product wise bucketisation
+ 22271  2026-05-07  New Query
+ 22268  2026-05-07  New Query
+ 22265  2026-05-06  New Query
+ 22258  2026-05-05  MOM user if MTU or Book size open
+ 22257  2026-05-05  MOM mtf ir
+ 22254  2026-05-05  New Query
+ 22253  2026-05-05  New Query
+ 22250  2026-05-05  ETF details user last trade , visit
+ 22243  2026-05-04  IR but NOT traded funnel
+ 22241  2026-05-04  IR not Traded FT
+ 22117  2026-04-29  METRICS
+ 22131  2026-04-23  D0 line 1
+ 22135  2026-04-23  D0 - line2 Orders
+ 22132  2026-04-23  New Query
+ 21725  2026-04-23  USER orders , activity as per last trade vishal
+ 22116  2026-04-22  New Query
+ 22115  2026-04-22  New Query
+ 22081  2026-04-21  Post-Pledge Trades MTF, EQ, FO  Order, Brok
+ 22002  2026-04-17  fo and mtf prepost flag
+ 22001  2026-04-17  fo and mtf detail added
+ 21994  2026-04-17  open funnel fo , mtf
+ 21978  2026-04-16  onetime & repeat pledge margin user
+ 21976  2026-04-16  Margin Pledge - First Pledge retention
+ 21707  2026-03-31  USER activity as per last trade
+ 21712  2026-03-31  User level orders and brokerage
+ 21706  2026-03-30  New Query
+ 21696  2026-03-30  New Query
+ 21575  2026-03-25  user id, order level brokerage data for ir_ready>= 1 sep 2025
+ 21576  2026-03-24  pyhton_check brok orderdata
+ 21556  2026-03-23  New Query
+ 21350  2026-03-09  USER TAG WITH STATE - RESEARCH TNC
+ 21259  2026-02-27  Delivery to MTF CLOSE funnel MOM
+ 21256  2026-02-27  Delivery to MTF CLOSE funnel DOD
+ 21258  2026-02-27  Delivery to MTF CLOSE funnel WOW
+ 21186  2026-02-25  CLOSED Funnel mtf ir , seg_select , first_ordr, First_trade
+ 21204  2026-02-24  ABPO  for Cash , Int , t5 , Mtf , Fno , total
+ 21205  2026-02-24  ORDERS for Cash , Int , t5 , Mtf , Fno , total
+ 21203  2026-02-24  Brokerage for Cash , Int , t5 , Mtf , Fno , total
+ 21162  2026-02-19  DEC product-wise user min trade date
+ 21141  2026-02-18  retention all products
+ 21115  2026-02-17  USER TAG
+ 21114  2026-02-17  MTF segment selected funnel
+ 21090  2026-02-16  open funnel MTF

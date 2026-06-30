@@ -1,0 +1,1 @@
+../../queries/2026-02-25__21186__closed-funnel-mtf-ir-seg-select-first-ordr-first-trade.sql

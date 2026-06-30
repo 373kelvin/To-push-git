@@ -1,0 +1,24 @@
+# Queries updated on 2026-03-05
+# Count: 7
+
+ 21325  New Query
+        queries/2026-03-05__21325__new-query.sql
+
+ 21322  New Query
+        queries/2026-03-05__21322__new-query.sql
+
+ 21320  New Query
+        queries/2026-03-05__21320__new-query.sql
+
+ 21307  ebu_daily_mis_CM_LM_Comparision_view_m6_bifctn
+        queries/2026-03-05__21307__ebu-daily-mis-cm-lm-comparision-view-m6-bifctn.sql
+
+ 21312  New Query
+        queries/2026-03-05__21312__new-query.sql
+
+ 21311  New Query
+        queries/2026-03-05__21311__new-query.sql
+
+ 21274  New Query
+        queries/2026-03-05__21274__new-query.sql
+

@@ -1,0 +1,12 @@
+# Queries updated on 2026-05-22
+# Count: 3
+
+ 22699  New Query
+        queries/2026-05-22__22699__new-query.sql
+
+ 22672  AG : ETF Today Turnover Counter
+        queries/2026-05-22__22672__ag-etf-today-turnover-counter.sql
+
+ 22674  AG : ETF WoW Last 4 Weeks
+        queries/2026-05-22__22674__ag-etf-wow-last-4-weeks.sql
+

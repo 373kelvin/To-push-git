@@ -1,0 +1,9 @@
+# Queries updated on 2026-04-20
+# Count: 2
+
+ 22080  EQ AUM Pledged/Unpledged Traded in Last 30 Days
+        queries/2026-04-20__22080__eq-aum-pledgedunpledged-traded-in-last-30-days.sql
+
+ 21831  analytics_team.ebu_base_mom_v4
+        queries/2026-04-20__21831__analytics-teamebu-base-mom-v4.sql
+

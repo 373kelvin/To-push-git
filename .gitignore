@@ -1,0 +1,30 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.env
+redash.env
+redshift.env
+*.db
+*.pkl
+*.zip
+
+# Fetch progress / debug (local only)
+aws/.sql_fetch_progress.json
+aws/search_results/
+
+# Large data (not in git — sync locally if needed)
+*.csv
+*.xlsx
+*.parquet
+*.mp4
+
+# Keep structure + notebooks + py
+!**/*.ipynb
+!**/*.py
+!**/*.sql
+!**/*.json
+!**/*.txt
+!**/*.md
+!**/*.yaml

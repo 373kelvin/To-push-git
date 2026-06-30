@@ -1,0 +1,15 @@
+# Queries updated on 2026-02-19
+# Count: 4
+
+ 21169  dec
+        queries/2026-02-19__21169__dec.sql
+
+ 21164  DEC users product trade min date for jan 2026
+        queries/2026-02-19__21164__dec-users-product-trade-min-date-for-jan-2026.sql
+
+ 21162  DEC product-wise user min trade date
+        queries/2026-02-19__21162__dec-product-wise-user-min-trade-date.sql
+
+ 21144  MF_active_sip_report_monthly lk
+        queries/2026-02-19__21144__mf-active-sip-report-monthly-lk.sql
+

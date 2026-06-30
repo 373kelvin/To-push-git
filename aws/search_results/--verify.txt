@@ -1,0 +1,39 @@
+LK1 verification — search term: 'lk1'
+============================================================
+
+AWS scheduled (local catalog.json): 1 match(es)
+  • QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1
+    status: enabled  sql_available: False
+    https://ap-south-1.console.aws.amazon.com/redshiftv2/home?region=ap-south-1#/schedule-query-details?schedule=QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1
+
+Redash queries (local index): 41 match(es)
+  • [23420] LK1 Job Monitor — Status & Row Check
+  • [23413] AWS PRT critical job monitor chekc
+  • [23412] AWS LK1 back up 27 Jun
+  • [23410] LK1 view work flow ( dt.27 jun ) created by PRT
+  • [23411] vw_ob_funnel_data_workflow_pratham_2509_testing
+  • [23392] New Query
+  • [23376] just a back up of LK1 aws ( swap of lk 2 )
+  • [23375] ob_data_prep_temp_with_workflow_lk1 ( with new add_per_details samar& LK ) dt 25 Jun
+  • [23320] SWAP LK 1 -- with LK2 logic
+  • [23319] SWAP LK2 -- Lk1 logic
+  • [23048] New Query
+  • [23020] New Query
+  • [22954] swap ob_data_prep ( avoid empty table )
+  • [22953] ob_data_prep_temp_with_workflow_lk1 (dt. 10 jun )
+  • [22771] ob_data_prep_temp_with_workflow_lk1 (dt 27 may 26) AWS)
+  • [22424] new1 analytics_team.ob_data_prep_temp_with_workflow_lk1
+  • [22521] New Query
+  • [22506] LK Workflow View Dt. 15 may 26(recent one)
+  • [22511] New Query
+  • [22247] view LK workflow with fno proof & ETF sip new user added  (PRT)
+  • [22435] OLD view data
+  • [22422] prt personal LMTD logic workflow
+  • [22425] view LK workflow with Any product trade (PRT) 13 may 2026 onwards
+  • [22423] old ob_data_prep_temp_with_workflow_lk1 (as on 13 may 26 )
+  • [22417] New Query
+  … and 16 more
+
+AWS console search (live):
+  python3 search_aws_schedules.py lk1 --sql
+

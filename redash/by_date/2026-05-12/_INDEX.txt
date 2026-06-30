@@ -1,0 +1,39 @@
+# Queries updated on 2026-05-12
+# Count: 12
+
+ 22425  view LK workflow with Any product trade (PRT) 13 may 2026 onwards
+        queries/2026-05-12__22425__view-lk-workflow-with-any-product-trade-prt-13-may-2026-onwards.sql
+
+ 22423  old ob_data_prep_temp_with_workflow_lk1 (as on 13 may 26 )
+        queries/2026-05-12__22423__old-ob-data-prep-temp-with-workflow-lk1-as-on-13-may-26.sql
+
+ 22417  New Query
+        queries/2026-05-12__22417__new-query.sql
+
+ 22412  New Query
+        queries/2026-05-12__22412__new-query.sql
+
+ 22403  New Query
+        queries/2026-05-12__22403__new-query.sql
+
+ 22404  New Query
+        queries/2026-05-12__22404__new-query.sql
+
+ 22401  LK workflow view lmtd logic update
+        queries/2026-05-12__22401__lk-workflow-view-lmtd-logic-update.sql
+
+ 22400  New Query
+        queries/2026-05-12__22400__new-query.sql
+
+ 22390  First Sip
+        queries/2026-05-12__22390__first-sip.sql
+
+ 22317  MTF DTU - FTD Month Split (EBU)
+        queries/2026-05-12__22317__mtf-dtu---ftd-month-split-ebu.sql
+
+ 22383  MTF
+        queries/2026-05-12__22383__mtf.sql
+
+ 22376  Party Code wise MTF ALL Info(Revised: all months from 2024-09) + MTF Ltd
+        queries/2026-05-12__22376__party-code-wise-mtf-all-inforevised-all-months-from-2024-09-mtf-ltd.sql
+

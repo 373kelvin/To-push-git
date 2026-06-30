@@ -1,0 +1,1 @@
+../../queries/2026-03-25__21614__prt-future-trading-days-rnk-vw-for-past-future-trading-day.sql

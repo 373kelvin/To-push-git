@@ -1,0 +1,297 @@
+# eq_trading (295 queries)
+
+ 23422  2026-06-28  last stage of user (prt )
+ 21463  2026-06-27  PNL data for closed pos
+ 23409  2026-06-26  PRT User level orders and brokerage ( EQ , FNO , MTF )
+ 23402  2026-06-26  VSH cohort ebu query
+ 23399  2026-06-25  CANCEL REJECTED QUERY
+ 23380  2026-06-25  failure ir never traded query
+ 23382  2026-06-25  vw_retention_first_trurn_over_flag
+ 22828  2026-06-25  MTF DATA DOD
+ 23377  2026-06-25  user_wise_brokerage_daily_v2 AWS incremental ( 25 jun )
+ 23373  2026-06-24  First Traded Users Retention with Turnover & channel ATPU
+ 23374  2026-06-24  Copy of (#23210) First Traded Users Retention with Turnover
+ 23370  2026-06-24  New Query
+ 23366  2026-06-24  ever_traded_users_behavoiour4 app ver added Dt 24 Jun
+ 22798  2026-06-23  PDP alt base complete journey
+ 23358  2026-06-23  New Query
+ 23356  2026-06-23  monday to monday comparison
+ 23341  2026-06-23  New Query
+ 23334  2026-06-22  new_brok_daily_v2_logic_prt
+ 23333  2026-06-22  pml_product_orders_brokerage_table_daily. Dt . 23 Jun  ( OG )
+ 23314  2026-06-21  analytics_team.pml_product_orders_brokerage_table_daily Dt.22 jun ( MAIN LOGIC )
+ 23236  2026-06-19  MTF sagar in profress dt 18 jun
+ 23261  2026-06-19  New Query
+ 23253  2026-06-19  New Query
+ 23240  2026-06-18  NEW BROKERAGE V2 Dt. 19 jun
+ 23242  2026-06-18  Brokerage daily OLD v2
+ 23241  2026-06-18  Brokerage Daily NEW V2
+ 23214  2026-06-18  MTF ANALYSIS order turnover wise B/S
+ 23213  2026-06-18  New Query
+ 23182  2026-06-18  mtf sagar in progress
+ 23208  2026-06-17  New Query
+ 23207  2026-06-17  New Query
+ 23111  2026-06-17  analytics_team.table_order_summary_d0_d1_d7 (dt. 15 jun)
+ 23204  2026-06-17  New Query
+ 23203  2026-06-17  New Query
+ 23195  2026-06-17  New Query
+ 23125  2026-06-17  ebu_base_mom_v5
+ 23178  2026-06-17  New Query
+ 23164  2026-06-16  PRT. finance_retention_cohorts_info_stg_p1 AUM
+ 23163  2026-06-16  MTF User cohort , First time & repeat
+ 23159  2026-06-16  ebu monthly performance v5
+ 23136  2026-06-16  EBU performance v5
+ 23134  2026-06-16  New Query
+ 23121  2026-06-15  IR read to ft pre post closed funnel
+ 23110  2026-06-14  New Query
+ 23109  2026-06-14  New Query
+ 23072  2026-06-13  Esign To traded  close funnel
+ 23071  2026-06-12  user count pre ir , post ir , post_esign_pre_ir
+ 23070  2026-06-12  pre post FT users IR ( dt .11 june )
+ 23069  2026-06-12  PRE POST FT user count
+ 23068  2026-06-12  New Query
+ 23067  2026-06-12  New Query
+ 23064  2026-06-12  EBU BASE v4 + new base
+ 23055  2026-06-12  AWS LK2 query
+ 23050  2026-06-12  ebu base new , repeat , react
+ 23021  2026-06-12  ob_data_prep_test_with_workflow_lk2
+ 23035  2026-06-11  New Query
+ 23032  2026-06-11  ever_traded_users_behavoiour4 backup (dt. 12 jun)
+ 23024  2026-06-11  VSH PREM query T-1 campaign data
+ 22966  2026-06-11  New Query
+ 23014  2026-06-11  4490286 user not in ir_revoke_users
+ 23013  2026-06-11  4490286 active in FO ir_users
+ 22978  2026-06-10  CST TEAM , Producr Txn Count
+ 22964  2026-06-10  New Query
+ 22959  2026-06-10  New Query
+ 22936  2026-06-09  MTF HOLDING status buy/sell
+ 22937  2026-06-08  mtf avg holding days
+ 22784  2026-06-06  pml_product_orders_brokerage_table_v2 (INCREMENTAL AWS) dt. 28 may
+ 22272  2026-06-04  EBU HOLDING DATA ( Vishal )
+ 22834  2026-06-01  analytics_team.vw_user_d0_d1_d7 ( 2 jun )
+ 22835  2026-06-01  VIEW analytics_team.vw_order_d0_d1_d7 (2 jun)
+ 22815  2026-05-29  List of Users Opted for Monthly Settlement
+ 22802  2026-05-29  REQ1  Not Traded in Last 20 Days with Ledger Balance > 0
+ 22113  2026-05-29  IR active , pml app user , visit , product focused
+ 22736  2026-05-28  PRO MAX
+ 22787  2026-05-28  Orders - D0 D1 D7
+ 22788  2026-05-28  users D0 D1 D7
+ 22774  2026-05-27  analytics_team.pml_product_brokerage_daily
+ 22773  2026-05-27  analytics_team.pml_product_orders_daily ( PRT check )
+ 22771  2026-05-27  ob_data_prep_temp_with_workflow_lk1 (dt 27 may 26) AWS)
+ 22770  2026-05-27  analytics_team.user_wise_brokerage_daily_v2
+ 22753  2026-05-26  TE # 2 -analytics_team.te_migration_mtf_fno [1k]
+ 22752  2026-05-26  TE # 1 - analytics_team.te_migration_only_cash_no_mtf_no_fno
+ 22754  2026-05-26  TE 3# req
+ 22735  2026-05-25  Ucc is generated in Oct'25 to Mar'26 but IR not active
+ 22709  2026-05-25  PRO MAX ETF bifuracte
+ 22540  2026-05-25  DAU METRICS 2
+ 22708  2026-05-23  New Query
+ 22699  2026-05-22  New Query
+ 22674  2026-05-22  AG : ETF WoW Last 4 Weeks
+ 22679  2026-05-21  AG : ETF MTD Business Snapshot
+ 22685  2026-05-21  AG : ETF Current Month Retention M0-M24+
+ 22683  2026-05-21  AG : ETF User Retention Cohort
+ 22675  2026-05-21  AG : ETF Daily Orders DOD Table
+ 22681  2026-05-21  AG : ETF New SIPs Today Counter
+ 22680  2026-05-21  AG : ETF New User Monthly
+ 22678  2026-05-21  AG : ETF New User Today
+ 22676  2026-05-21  AG : ETF MOM User Movement
+ 22677  2026-05-21  AG : ETF DOD User Movement
+ 22671  2026-05-21  AG : ETF DTU MTU Counter
+ 22633  2026-05-21  VW analytics_silver.mf_user_active_sip
+ 22636  2026-05-20  New Query
+ 22629  2026-05-20  INTRADAY user order brok
+ 22573  2026-05-19  New Query
+ 22567  2026-05-19  New Query
+ 22566  2026-05-19  New Query
+ 22558  2026-05-19  SIP MOM total , new , retain , activate
+ 22538  2026-05-18  DAU metrics
+ 22537  2026-05-18  MTU_user_ids(VNL)
+ 22535  2026-05-18  VW_order_summary_user_Lvl_LK(DO,D1,D7))[PRT]
+ 22424  2026-05-18  new1 analytics_team.ob_data_prep_temp_with_workflow_lk1
+ 22517  2026-05-17  SIP Pulse Matrix (AUTO ) new , retain , activate
+ 22516  2026-05-15  SIP Pulse Matrix  (manual dt ) new , retain , activate
+ 22513  2026-05-15  EBU (ETF_aum , fund , MTU ) flag , Stock invest bucket (PRT )
+ 22247  2026-05-15  view LK workflow with fno proof & ETF sip new user added  (PRT)
+ 22504  2026-05-15  New Query
+ 22503  2026-05-15  New Query
+ 22502  2026-05-15  New Query
+ 22501  2026-05-15  New Query
+ 22499  2026-05-15  New Query
+ 22498  2026-05-15  New Query
+ 22497  2026-05-15  New Query
+ 22496  2026-05-15  New Query
+ 22495  2026-05-15  New Query
+ 22494  2026-05-15  New Query
+ 22493  2026-05-15  New Query
+ 22492  2026-05-15  New Query
+ 22491  2026-05-15  New Query
+ 22489  2026-05-15  New Query
+ 22486  2026-05-15  New Query
+ 22483  2026-05-14  Silver 2  order_summmary
+ 22477  2026-05-14  brokerage daily v2 aws
+ 22377  2026-05-14  EBU M0-M24 , (EQ_aum , fund , MTU ) flag , Stock invest bucket (PRT )
+ 22455  2026-05-13  New Query
+ 22457  2026-05-13  New Query
+ 22456  2026-05-13  New Query
+ 22423  2026-05-12  old ob_data_prep_temp_with_workflow_lk1 (as on 13 may 26 )
+ 22400  2026-05-12  New Query
+ 22376  2026-05-12  Party Code wise MTF ALL Info(Revised: all months from 2024-09) + MTF Ltd
+ 22382  2026-05-11  Live dashboard  user journey and trade
+ 22381  2026-05-11  New Query
+ 22342  2026-05-11  DOD MTF Activity
+ 22354  2026-05-11  MOM MTF new , reactivated , stopped users
+ 22348  2026-05-11  DOD MTF new , reactivated , stopped users
+ 22347  2026-05-11  MTF Monthly Business Snapshot
+ 22345  2026-05-11  MTF current month retention M0-
+ 22350  2026-05-11  Copy of (#22345) MTF current month retention M0-
+ 22349  2026-05-10  New Query
+ 22346  2026-05-10  MTF Brokerage , Interest DOD
+ 22340  2026-05-10  MTF USER RETENTION
+ 22344  2026-05-10  mtf montly user all details ( interest , brok , orders , TO , FA , booksize )
+ 22343  2026-05-10  New Query
+ 22339  2026-05-09  New Query
+ 22338  2026-05-09  New User Monthly MTF
+ 22335  2026-05-09  mtf new user details
+ 22337  2026-05-09  New Query
+ 22336  2026-05-09  New Query
+ 22315  2026-05-08  MTF Portfolio improvement - CM vs PM
+ 22329  2026-05-08  New Query
+ 22325  2026-05-08  vishal bucket change check
+ 22267  2026-05-07  possible brok daily v2  increment query (underVK )
+ 22299  2026-05-07  Silver query order summary
+ 22301  2026-05-07  New Query
+ 22289  2026-05-07  New Query
+ 22282  2026-05-07  New Query
+ 22277  2026-05-07  EBU mtu bucketisation convert
+ 22276  2026-05-07  New Query
+ 22274  2026-05-07  EBU product wise bucketisation
+ 22271  2026-05-07  New Query
+ 22268  2026-05-07  New Query
+ 22265  2026-05-06  New Query
+ 22258  2026-05-05  MOM user if MTU or Book size open
+ 22257  2026-05-05  MOM mtf ir
+ 22254  2026-05-05  New Query
+ 22253  2026-05-05  New Query
+ 22252  2026-05-05  last active dt and trade status with new plan end dt calculated
+ 22246  2026-05-05  analytics_team.new_test_ob_data_prep_temp_with_workflow_lk1 ( fno proof & etf sip ft dt )
+ 22249  2026-05-05  last active dt and trade status
+ 22250  2026-05-05  ETF details user last trade , visit
+ 22209  2026-04-29  New Query
+ 22208  2026-04-29  IR ready never traded , visited main app in last 15 D ; M7 to M24
+ 22117  2026-04-29  METRICS
+ 22195  2026-04-28  DoD -Dormant and Rekyc Done , traded after rekyc(Open Funnel)
+ 22194  2026-04-28  New Query
+ 22151  2026-04-24  ebuv4 query , with pnl logic correct & gender dob added
+ 22149  2026-04-24  New Query
+ 22143  2026-04-24  User wise onboarding Part 1 - Inprogerss prat
+ 22134  2026-04-23  D0- line 5 NEW USER today , D0,M0,m1,m2,m3+
+ 22133  2026-04-23  D0- line4 MAU DAU
+ 22135  2026-04-23  D0 - line2 Orders
+ 22132  2026-04-23  New Query
+ 21725  2026-04-23  USER orders , activity as per last trade vishal
+ 22116  2026-04-22  New Query
+ 22115  2026-04-22  New Query
+ 22097  2026-04-21  Return user
+ 22081  2026-04-21  Post-Pledge Trades MTF, EQ, FO  Order, Brok
+ 22080  2026-04-20  EQ AUM Pledged/Unpledged Traded in Last 30 Days
+ 21831  2026-04-20  analytics_team.ebu_base_mom_v4
+ 21989  2026-04-17  analytics_team.test_ob_data_prep_temp_with_workflow_lk1
+ 21994  2026-04-17  open funnel fo , mtf
+ 21993  2026-04-17  view analytics_team.test_vw_ob_data_prep_temp_with_workflow_lk1
+ 21980  2026-04-16  New Query
+ 21979  2026-04-16  New Query
+ 21305  2026-04-08  2.0 ebu_base v4 final cld , gg result with last trade of ( MW)till 2020
+ 21800  2026-04-06  24 march
+ 21799  2026-04-06  2nd April
+ 21707  2026-03-31  USER activity as per last trade
+ 21712  2026-03-31  User level orders and brokerage
+ 21706  2026-03-30  New Query
+ 21696  2026-03-30  New Query
+ 21686  2026-03-29  fast aop with table encoding
+ 21675  2026-03-28  analytics_team.vw_finance_aop_achieved_25_27
+ 21673  2026-03-28  AOP 25-27 data
+ 21655  2026-03-27  2.1v aop with abpo , aopu , arpu ( future abpo etc coming ))
+ 21670  2026-03-27  complete final AOP
+ 21666  2026-03-27  new aop data 2026 check
+ 21647  2026-03-27  2.0 aop with abpo , aopu , arpu ( nvot )
+ 21645  2026-03-27  2.1V aop with abpo , aopu , arpu with other metric
+ 21644  2026-03-26  New Query
+ 21639  2026-03-26  aop with abpo , aopu , arpu
+ 21642  2026-03-26  New Query
+ 21641  2026-03-26  New Query
+ 21640  2026-03-26  New Query
+ 21636  2026-03-26  New Query
+ 21613  2026-03-25  complete trading calender prt_calendar
+ 21611  2026-03-25  New Query
+ 21575  2026-03-25  user id, order level brokerage data for ir_ready>= 1 sep 2025
+ 21585  2026-03-24  free brokerage details part 4
+ 21584  2026-03-24  free brokerage details part 3
+ 21583  2026-03-24  free brokerage details part 2
+ 21582  2026-03-24  free brokerage details part 1
+ 21579  2026-03-24  Free brokerage users IR Initiation and Optin
+ 21576  2026-03-24  pyhton_check brok orderdata
+ 21568  2026-03-23  Actual IR  exclusion 30 days Order, Brokerage and Turnover
+ 21559  2026-03-23  Actual IR Order, Brokerage and Turnover
+ 21556  2026-03-23  New Query
+ 21552  2026-03-23  New Query
+ 21551  2026-03-23  New Query
+ 21520  2026-03-20  missed brokerage for ir_ready> 1 sep 25
+ 21498  2026-03-19  Turnover, Brokerage, Orders data with user ir_ini > 1 Sep 2025 + base
+ 21473  2026-03-18  Ir ini >  1sep , ir ready + 30d brok data
+ 21410  2026-03-18  order_summary_sip ( better )
+ 21472  2026-03-18  New Query
+ 21471  2026-03-18  New Query
+ 21459  2026-03-17  PNL data for specific user
+ 21457  2026-03-17  web monthly Brokerage & users 1.3v ( highly optimised )
+ 21448  2026-03-17  web monthly Brokerage & users
+ 21453  2026-03-17  web monthly Brokerage & users 1.2v ( highly optimised )
+ 21446  2026-03-17  web monthly orders & users 1.2v
+ 21445  2026-03-17  New Query
+ 21443  2026-03-17  Web Monthly Orders & users
+ 21427  2026-03-17  AOP achieved
+ 21426  2026-03-16  New Query
+ 21401  2026-03-12  New Query
+ 21378  2026-03-11  user  share holding  data
+ 21306  2026-03-04  Check user unusual trade activity ( prat personal )
+ 21304  2026-03-04  New Query
+ 21302  2026-03-04  get order detail user wise
+ 21290  2026-03-04  ebu trial v1 tpg  source 290
+ 21301  2026-03-04  ebu trial cld 2
+ 21285  2026-03-03  Acc FTD M0 to M6 , react , repeat , dormant
+ 21284  2026-03-02  New Query
+ 21268  2026-03-02  New Query
+ 21270  2026-03-02  New Query
+ 21259  2026-02-27  Delivery to MTF CLOSE funnel MOM
+ 21256  2026-02-27  Delivery to MTF CLOSE funnel DOD
+ 21258  2026-02-27  Delivery to MTF CLOSE funnel WOW
+ 21262  2026-02-27  Distinct symbols from order summary
+ 21186  2026-02-25  CLOSED Funnel mtf ir , seg_select , first_ordr, First_trade
+ 21204  2026-02-24  ABPO  for Cash , Int , t5 , Mtf , Fno , total
+ 21205  2026-02-24  ORDERS for Cash , Int , t5 , Mtf , Fno , total
+ 21203  2026-02-24  Brokerage for Cash , Int , t5 , Mtf , Fno , total
+ 21174  2026-02-23  corr user retention for dec first trade
+ 21175  2026-02-23  corr dec user details os & mf
+ 21189  2026-02-23  corr mf user existing in os
+ 21177  2026-02-23  CORR : first tradeDEC ,product-wise retention  for jan 2026
+ 21176  2026-02-23  corr mf user not present in OS
+ 21172  2026-02-20  first tradeDEC ,product-wise retention  for jan 2026
+ 21169  2026-02-19  dec
+ 21164  2026-02-19  DEC users product trade min date for jan 2026
+ 21162  2026-02-19  DEC product-wise user min trade date
+ 21141  2026-02-18  retention all products
+ 21126  2026-02-18  ETF RETENTION
+ 21114  2026-02-17  MTF segment selected funnel
+ 21090  2026-02-16  open funnel MTF
+ 21080  2026-02-14  user Retention analysis
+ 21065  2026-02-12  New Query
+ 21026  2026-02-10  PMLPRO Fno realised PNL
+ 21025  2026-02-10  grossnet pnl quiries
+ 21016  2026-02-10  New Query
+ 21002  2026-02-10  FnO Checkbox Clicked but not activated
+ 21013  2026-02-10  AA landed not activated
+ 21009  2026-02-10  FNO active NOT traded
+ 21014  2026-02-10  New Query
+ 21008  2026-02-10  EQ AUM> 5000 not active Fno
+ 20976  2026-02-06  New Query

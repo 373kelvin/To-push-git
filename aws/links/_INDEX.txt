@@ -1,0 +1,6 @@
+# AWS / operational Redash queries (symlinks)
+# Count: 2
+# Sources: Redash schedule, watchdog IDs, monitoring tags (see config.json)
+
+ 23420  LK1 Job Monitor — Status & Row Check
+ 23421  Auto-Refresh Test — Hourly Active Users Today

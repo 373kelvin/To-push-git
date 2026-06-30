@@ -1,0 +1,27 @@
+# Queries updated on 2026-02-24
+# Count: 8
+
+ 21204  ABPO  for Cash , Int , t5 , Mtf , Fno , total
+        queries/2026-02-24__21204__abpo-for-cash-int-t5-mtf-fno-total.sql
+
+ 21205  ORDERS for Cash , Int , t5 , Mtf , Fno , total
+        queries/2026-02-24__21205__orders-for-cash-int-t5-mtf-fno-total.sql
+
+ 21203  Brokerage for Cash , Int , t5 , Mtf , Fno , total
+        queries/2026-02-24__21203__brokerage-for-cash-int-t5-mtf-fno-total.sql
+
+ 21200  TAX HARVEST new change
+        queries/2026-02-24__21200__tax-harvest-new-change.sql
+
+ 21213  unpledged data status wise data
+        queries/2026-02-24__21213__unpledged-data-status-wise-data.sql
+
+ 21212  unpledged data ( NOT MY )
+        queries/2026-02-24__21212__unpledged-data-not-my.sql
+
+ 21211  unpledged data CORR
+        queries/2026-02-24__21211__unpledged-data-corr.sql
+
+ 21210  UNPLEDGED data  status wise count
+        queries/2026-02-24__21210__unpledged-data-status-wise-count.sql
+

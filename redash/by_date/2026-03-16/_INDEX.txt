@@ -1,0 +1,15 @@
+# Queries updated on 2026-03-16
+# Count: 4
+
+ 21426  New Query
+        queries/2026-03-16__21426__new-query.sql
+
+ 21419  MOM SIP orders details with stock ES/ETF
+        queries/2026-03-16__21419__mom-sip-orders-details-with-stock-esetf.sql
+
+ 21415  MOM SIP data - prt vw  ( no fan out )
+        queries/2026-03-16__21415__mom-sip-data---prt-vw-no-fan-out.sql
+
+ 21413  MoM SIP data
+        queries/2026-03-16__21413__mom-sip-data.sql
+

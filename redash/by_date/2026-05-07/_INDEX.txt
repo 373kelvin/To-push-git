@@ -1,0 +1,48 @@
+# Queries updated on 2026-05-07
+# Count: 15
+
+ 22306  funded amt & interest details for mentioned month
+        queries/2026-05-07__22306__funded-amt-interest-details-for-mentioned-month.sql
+
+ 22305  New Query
+        queries/2026-05-07__22305__new-query.sql
+
+ 22267  possible brok daily v2  increment query (underVK )
+        queries/2026-05-07__22267__possible-brok-daily-v2-increment-query-undervk.sql
+
+ 22299  Silver query order summary
+        queries/2026-05-07__22299__silver-query-order-summary.sql
+
+ 22303  MTF funds added and Interest for mentioned dates
+        queries/2026-05-07__22303__mtf-funds-added-and-interest-for-mentioned-dates.sql
+
+ 22301  New Query
+        queries/2026-05-07__22301__new-query.sql
+
+ 22289  New Query
+        queries/2026-05-07__22289__new-query.sql
+
+ 22286  EBU last vist in 3mon non MTU , eq AUM
+        queries/2026-05-07__22286__ebu-last-vist-in-3mon-non-mtu-eq-aum.sql
+
+ 22282  New Query
+        queries/2026-05-07__22282__new-query.sql
+
+ 22277  EBU mtu bucketisation convert
+        queries/2026-05-07__22277__ebu-mtu-bucketisation-convert.sql
+
+ 22276  New Query
+        queries/2026-05-07__22276__new-query.sql
+
+ 22274  EBU product wise bucketisation
+        queries/2026-05-07__22274__ebu-product-wise-bucketisation.sql
+
+ 22271  New Query
+        queries/2026-05-07__22271__new-query.sql
+
+ 22269  LTD bucket wise user count from base
+        queries/2026-05-07__22269__ltd-bucket-wise-user-count-from-base.sql
+
+ 22268  New Query
+        queries/2026-05-07__22268__new-query.sql
+

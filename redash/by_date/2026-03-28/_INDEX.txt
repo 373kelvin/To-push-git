@@ -1,0 +1,9 @@
+# Queries updated on 2026-03-28
+# Count: 2
+
+ 21675  analytics_team.vw_finance_aop_achieved_25_27
+        queries/2026-03-28__21675__analytics-teamvw-finance-aop-achieved-25-27.sql
+
+ 21673  AOP 25-27 data
+        queries/2026-03-28__21673__aop-25-27-data.sql
+

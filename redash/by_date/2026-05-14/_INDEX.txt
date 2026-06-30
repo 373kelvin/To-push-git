@@ -1,0 +1,15 @@
+# Queries updated on 2026-05-14
+# Count: 4
+
+ 22483  Silver 2  order_summmary
+        queries/2026-05-14__22483__silver-2-order-summmary.sql
+
+ 22477  brokerage daily v2 aws
+        queries/2026-05-14__22477__brokerage-daily-v2-aws.sql
+
+ 22476  VIEW analytics_team.mtf_order_data
+        queries/2026-05-14__22476__view-analytics-teammtf-order-data.sql
+
+ 22377  EBU M0-M24 , (EQ_aum , fund , MTU ) flag , Stock invest bucket (PRT )
+        queries/2026-05-14__22377__ebu-m0-m24-eq-aum-fund-mtu-flag-stock-invest-bucket-prt.sql
+

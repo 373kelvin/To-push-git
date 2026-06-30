@@ -1,0 +1,11 @@
+-- Redash query export
+-- id: 21689
+-- name: AOP view 2025-27 ( fast )
+-- created_at: 2026-03-30T04:02:22.551Z
+-- updated_at: 2026-03-30T04:02:22.551Z
+-- tags: (none)
+-- categories: uncategorized
+-- is_draft: True
+-- is_archived: False
+-- data_source_id: 45
+select * from analytics_team.prt2_vw_finance_aop_achieved

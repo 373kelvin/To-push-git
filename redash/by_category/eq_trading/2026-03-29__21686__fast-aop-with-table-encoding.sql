@@ -1,0 +1,1 @@
+../../queries/2026-03-29__21686__fast-aop-with-table-encoding.sql

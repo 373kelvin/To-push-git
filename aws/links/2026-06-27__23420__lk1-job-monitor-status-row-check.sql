@@ -1,0 +1,1 @@
+../../queries/2026-06-27__23420__lk1-job-monitor-status-row-check.sql

@@ -1,0 +1,9 @@
+# lk1_ob_data_prep (7 queries)
+
+ 23420  2026-06-27  LK1 Job Monitor — Status & Row Check
+ 23413  2026-06-26  AWS PRT critical job monitor chekc
+ 23412  2026-06-26  AWS LK1 back up 27 Jun
+ 23410  2026-06-26  LK1 view work flow ( dt.27 jun ) created by PRT
+ 23376  2026-06-24  just a back up of LK1 aws ( swap of lk 2 )
+ 23319  2026-06-22  SWAP LK2 -- Lk1 logic
+ 22954  2026-06-09  swap ob_data_prep ( avoid empty table )

@@ -1,0 +1,21 @@
+# Queries updated on 2026-04-23
+# Count: 6
+
+ 22134  D0- line 5 NEW USER today , D0,M0,m1,m2,m3+
+        queries/2026-04-23__22134__d0--line-5-new-user-today-d0m0m1m2m3.sql
+
+ 22133  D0- line4 MAU DAU
+        queries/2026-04-23__22133__d0--line4-mau-dau.sql
+
+ 22131  D0 line 1
+        queries/2026-04-23__22131__d0-line-1.sql
+
+ 22135  D0 - line2 Orders
+        queries/2026-04-23__22135__d0---line2-orders.sql
+
+ 22132  New Query
+        queries/2026-04-23__22132__new-query.sql
+
+ 21725  USER orders , activity as per last trade vishal
+        queries/2026-04-23__21725__user-orders-activity-as-per-last-trade-vishal.sql
+

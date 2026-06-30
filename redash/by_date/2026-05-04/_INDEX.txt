@@ -1,0 +1,18 @@
+# Queries updated on 2026-05-04
+# Count: 5
+
+ 22243  IR but NOT traded funnel
+        queries/2026-05-04__22243__ir-but-not-traded-funnel.sql
+
+ 22241  IR not Traded FT
+        queries/2026-05-04__22241__ir-not-traded-ft.sql
+
+ 22235  user Porfolio
+        queries/2026-05-04__22235__user-porfolio.sql
+
+ 22234  watchlist related
+        queries/2026-05-04__22234__watchlist-related.sql
+
+ 22233  user holding data from base
+        queries/2026-05-04__22233__user-holding-data-from-base.sql
+

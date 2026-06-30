@@ -1,0 +1,21 @@
+# Queries updated on 2026-02-18
+# Count: 6
+
+ 21143  MF_active_sip_report_monthly
+        queries/2026-02-18__21143__mf-active-sip-report-monthly.sql
+
+ 21141  retention all products
+        queries/2026-02-18__21141__retention-all-products.sql
+
+ 21119  MF_active_SIP_report_p7
+        queries/2026-02-18__21119__mf-active-sip-report-p7.sql
+
+ 21129  SIP MF_active_report lk
+        queries/2026-02-18__21129__sip-mf-active-report-lk.sql
+
+ 21126  ETF RETENTION
+        queries/2026-02-18__21126__etf-retention.sql
+
+ 21120  TAX HARVEST user_id
+        queries/2026-02-18__21120__tax-harvest-user-id.sql
+

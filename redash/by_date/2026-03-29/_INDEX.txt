@@ -1,0 +1,9 @@
+# Queries updated on 2026-03-29
+# Count: 2
+
+ 21686  fast aop with table encoding
+        queries/2026-03-29__21686__fast-aop-with-table-encoding.sql
+
+ 21684  table encoding
+        queries/2026-03-29__21684__table-encoding.sql
+

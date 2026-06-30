@@ -1,0 +1,79 @@
+# IQ Pulse configuration
+# Everything the engine does is steered from here.
+
+source:
+  kind: synthetic            # synthetic | csv | redash
+  csv_path: data/events.csv
+  redash:
+    base_url: https://redash.paytmmoney.com   # set to your instance
+    data_source_id: 45                          # Redshift - Analytics Team
+    table: analytics_team.pml_product_orders_brokerage_table_v2
+    api_key_env: YOUR_REDACT_API_KEY                 # read from environment, never hardcode
+    lookback_days: 180
+
+store:
+  path: iqpulse_state.db      # SQLite state (insights, feedback, baselines, drift)
+
+writeback:
+  # push each run's insights into a date-wise warehouse table (one row per insight).
+  # build a Redash dashboard on top of this table.
+  enabled: false              # turn on with --write or set true here
+  schema: analytics_team
+  table: iqpulse_insights
+  csv_path: digests/iqpulse_insights.csv   # used in local/synthetic mode
+  data_source_id: 45          # Redshift - Analytics Team (read+write)
+  emit_sql: true              # also drop a .sql script you can paste into Redash
+
+metrics:
+  # 1-D slices to materialize in the daily panel (besides the total)
+  segment_dimensions: [sub_product, platform, main_product]
+
+baselines:
+  trailing_days: 56           # window used to learn "normal"
+  min_history_days: 21        # below this, detectors stay quiet
+  seasonality: weekday        # weekday | none
+
+detectors:
+  anomaly:
+    enabled: true
+    z_threshold: 3.0          # robust MAD z-score to flag (critical)
+    warn_z: 2.5               # warn level
+    min_pct: 0.05             # ignore moves smaller than 5% even if high-sigma
+  changepoint:
+    enabled: true
+    min_segment: 7            # min days each side of a changepoint
+    min_shift_pct: 0.12       # ignore shifts smaller than this
+  trend:
+    enabled: true
+    min_weeks: 3
+    min_weekly_pct: 0.04
+  segment_shift:
+    enabled: true
+    top_k: 3                  # how many driving segments to name
+  crosssell:
+    enabled: true
+    propensity_threshold: 0.65
+  churn:
+    enabled: true
+    inactivity_days: 30
+    risk_threshold: 0.6
+  driver:
+    enabled: true
+    min_abs_corr: 0.5
+
+ranking:
+  weights:
+    severity: 0.30
+    impact: 0.30
+    novelty: 0.20
+    confidence: 0.10
+    trust: 0.10
+  daily_top_n: 8
+  weekly_top_n: 12
+  monthly_top_n: 15
+
+economics:
+  # rough ₹ assumptions used only for impact sizing / prioritization
+  avg_brokerage_per_order: 18.0
+  crosssell_ltv_uplift_inr: 2180     # incremental 6m brokerage when 1->2 products
+  churn_ltv_inr: 1500                # ~ value at risk per churning active user

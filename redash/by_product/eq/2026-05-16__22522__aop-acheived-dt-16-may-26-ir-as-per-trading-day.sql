@@ -1,0 +1,1 @@
+../../queries/2026-05-16__22522__aop-acheived-dt-16-may-26-ir-as-per-trading-day.sql

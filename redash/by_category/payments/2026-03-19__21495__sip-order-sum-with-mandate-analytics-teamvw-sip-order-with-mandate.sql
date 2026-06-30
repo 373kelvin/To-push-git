@@ -1,0 +1,1 @@
+../../queries/2026-03-19__21495__sip-order-sum-with-mandate-analytics-teamvw-sip-order-with-mandate.sql

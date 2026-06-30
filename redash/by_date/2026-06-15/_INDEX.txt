@@ -1,0 +1,9 @@
+# Queries updated on 2026-06-15
+# Count: 2
+
+ 23121  IR read to ft pre post closed funnel
+        queries/2026-06-15__23121__ir-read-to-ft-pre-post-closed-funnel.sql
+
+ 23112  lk2 aws old back up ( dt 15 jun )
+        queries/2026-06-15__23112__lk2-aws-old-back-up-dt-15-jun.sql
+

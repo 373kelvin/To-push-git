@@ -1,0 +1,159 @@
+# product: general (157 queries)
+
+ 23429  2026-06-29  Bank details for only reactivate user, first bank is eq default
+ 23420  2026-06-27  LK1 Job Monitor — Status & Row Check
+ 23421  2026-06-27  Auto-Refresh Test — Hourly Active Users Today
+ 23414  2026-06-27  LIVE DAU
+ 23415  2026-06-27  New Query
+ 23413  2026-06-26  AWS PRT critical job monitor chekc
+ 23411  2026-06-26  vw_ob_funnel_data_workflow_pratham_2509_testing
+ 23346  2026-06-23  tnc_logs_oct2025.csv
+ 23335  2026-06-22  v2 monthly sum brok old
+ 23321  2026-06-22  VISHAL TRIVEDI ASK PMLA 1655
+ 23316  2026-06-22  IPO Data by User level
+ 23242  2026-06-18  Brokerage daily OLD v2
+ 23159  2026-06-16  ebu monthly performance v5
+ 23136  2026-06-16  EBU performance v5
+ 23134  2026-06-16  New Query
+ 22976  2026-06-14  mf_sip_bifurcation_daily
+ 22960  2026-06-14  MF_sip_bifurcation_monthly
+ 23078  2026-06-14  SMS airtel insertion
+ 23077  2026-06-14  SMS airtel check s
+ 23076  2026-06-14  SMS AIRTEL COPY FROM AWS
+ 23075  2026-06-14  sms route mobile adjusted copy and insert after check
+ 23074  2026-06-14  sms route mobile and bct checks
+ 22839  2026-06-12  deva internal
+ 22448  2026-06-12  routme mobile internal
+ 23015  2026-06-11  4490286 in bo_request_queue
+ 22951  2026-06-10  Auto2 :Trader Metrics- MD Template
+ 22950  2026-06-09  Auto :Trader Metrics- MD Template Nov'24 data
+ 22925  2026-06-08  New Query
+ 22923  2026-06-08  New Query
+ 22922  2026-06-08  New Query
+ 22920  2026-06-08  New Query
+ 22906  2026-06-05  New Query
+ 22905  2026-06-05  New Query
+ 22903  2026-06-05  New Query
+ 22884  2026-06-04  New Query
+ 22875  2026-06-04  sms internal valid checks
+ 22874  2026-06-04  SMS internal insert
+ 22871  2026-06-03  LIST of accepted tnc ( NOV 25 to MAR 26 )
+ 22829  2026-06-01  New Query
+ 22827  2026-06-01  ALL Product MTU's
+ 22792  2026-05-28  dt_txn_info_2026_05_27
+ 22769  2026-05-26  SMS recon Internal ingestion ( normal CSV )
+ 22768  2026-05-26  SMS recon Internal ingestion ( PIPE CSV )
+ 22760  2026-05-26  analytics_team.NCRP_Rejection_Report ( with fms left join )
+ 22740  2026-05-25  New Query
+ 22581  2026-05-25  LIVE DAU (PRT )
+ 22672  2026-05-22  AG : ETF Today Turnover Counter
+ 22684  2026-05-21  AG : ETF DTU FTD Month Split
+ 22630  2026-05-20  New Query
+ 22618  2026-05-20  TNC Accept date range
+ 22617  2026-05-20  user  - full tnc history
+ 22616  2026-05-20  AGENT QUERY : tnc_id 33 user duplicate check
+ 22614  2026-05-20  agentic query
+ 22598  2026-05-20  AGENT QUERY: ucc vs pm_user_id relationship
+ 22595  2026-05-20  MF SILVER 2 trial
+ 22593  2026-05-20  AGENT QUERY: mf_transaction object type check
+ 22591  2026-05-20  AGENT QUERY: initiated_by_sip distinct values
+ 22590  2026-05-20  AGENT QUERY: payment method values distribution
+ 22588  2026-05-20  New Query
+ 22586  2026-05-20  New Query
+ 22585  2026-05-20  New Query
+ 22557  2026-05-19  DAU User base
+ 22543  2026-05-18  TNC Accpeted user count (VSH )
+ 22534  2026-05-17  LIVE APP VISIT D0 D1 D7
+ 22506  2026-05-15  LK Workflow View Dt. 15 may 26(recent one)
+ 22426  2026-05-15  DTU, DAU, MTU, MAU - Activation month split - PREV 2 month
+ 22511  2026-05-15  New Query
+ 22501  2026-05-15  New Query
+ 22500  2026-05-15  New Query
+ 22490  2026-05-15  New Query
+ 22488  2026-05-15  New Query
+ 22487  2026-05-15  New Query
+ 22435  2026-05-13  OLD view data
+ 22422  2026-05-13  prt personal LMTD logic workflow
+ 22425  2026-05-12  view LK workflow with Any product trade (PRT) 13 may 2026 onwards
+ 22417  2026-05-12  New Query
+ 22412  2026-05-12  New Query
+ 22403  2026-05-12  New Query
+ 22404  2026-05-12  New Query
+ 22401  2026-05-12  LK workflow view lmtd logic update
+ 22356  2026-05-11  New Query
+ 22355  2026-05-11  New Query
+ 22341  2026-05-10  New Query
+ 22331  2026-05-08  New Query
+ 22306  2026-05-07  funded amt & interest details for mentioned month
+ 22269  2026-05-07  LTD bucket wise user count from base
+ 22251  2026-05-05  New Query
+ 22248  2026-05-05  rekyc completed
+ 22235  2026-05-04  user Porfolio
+ 22234  2026-05-04  watchlist related
+ 22233  2026-05-04  user holding data from base
+ 22215  2026-04-30  Funds Avail Non MTU, Last trade date added
+ 22200  2026-04-29  Funds Avail Non MTU
+ 22107  2026-04-28  DOD app uninstall
+ 22146  2026-04-24  mismatches bw ebu4 newv3 & evertraded behaviour 4
+ 22145  2026-04-24  mismatche count  bw ebu4 newv3 & evertraded behaviour 4
+ 22108  2026-04-22  MOM app uninstall
+ 22098  2026-04-21  LK based query added rekyc , dormant added
+ 22064  2026-04-21  fo flag , dormancy , rekyc added
+ 22006  2026-04-17  fo prepost flag added
+ 21977  2026-04-16  New Query
+ 21798  2026-04-06  redshift 24 mar dbo.TRADE1_C
+ 21797  2026-04-06  redshift 24 mar dbo.TRADE1_C_vIEW
+ 21796  2026-04-06  redshift 2nd April dbo.TRADE1_C
+ 21795  2026-04-06  redshift 2nd April dbo.TRADE1_C_vIEW
+ 21794  2026-04-06  24 mar dbo.TRADE1_C
+ 21793  2026-04-06  2nd April dbo.TRADE1_C
+ 21792  2026-04-06  24 mar dbo.TRADE1_C_vIEW
+ 21791  2026-04-06  2nd April dbo.TRADE1_C_vIEW
+ 21790  2026-04-06  24 mar 2026capso dbo.TRADE1_C_vIEW
+ 21789  2026-04-06  capso dbo.TRADE1_C_vIEW
+ 21783  2026-04-06  instruction product flag
+ 21780  2026-04-06  New Query
+ 21738  2026-04-01  loss stats live data Avg.
+ 21729  2026-03-31  New Query
+ 21689  2026-03-30  AOP view 2025-27 ( fast )
+ 21684  2026-03-29  table encoding
+ 21628  2026-03-25  Email Log - user ids (correction)
+ 21614  2026-03-25  prt_future_trading_days_rnk : VW for past future trading day
+ 21608  2026-03-25  analytics_team.prt_calendar start point ( but logic err)
+ 21620  2026-03-25  New Query
+ 21609  2026-03-25  New Query
+ 21585  2026-03-24  free brokerage details part 4
+ 21584  2026-03-24  free brokerage details part 3
+ 21583  2026-03-24  free brokerage details part 2
+ 21582  2026-03-24  free brokerage details part 1
+ 21581  2026-03-24  New Query
+ 21574  2026-03-24  New Query
+ 21429  2026-03-19  VIEW prt_trading_days_rnk
+ 21464  2026-03-18  broko ini
+ 21408  2026-03-13  New Query
+ 21406  2026-03-13  Bkg Plan Product Wise 1.2
+ 21390  2026-03-12  New Query
+ 21385  2026-03-11  Dp_dpc_flag
+ 21376  2026-03-11  New Query
+ 21375  2026-03-11  New Query
+ 21322  2026-03-05  New Query
+ 21320  2026-03-05  New Query
+ 21312  2026-03-05  New Query
+ 21311  2026-03-05  New Query
+ 21274  2026-03-05  New Query
+ 21282  2026-03-02  New Query
+ 21279  2026-03-02  New Query
+ 21200  2026-02-24  TAX HARVEST new change
+ 21213  2026-02-24  unpledged data status wise data
+ 21212  2026-02-24  unpledged data ( NOT MY )
+ 21211  2026-02-24  unpledged data CORR
+ 21210  2026-02-24  UNPLEDGED data  status wise count
+ 21202  2026-02-23  New Query
+ 21120  2026-02-18  TAX HARVEST user_id
+ 21118  2026-02-17  TAX HARVEST
+ 21047  2026-02-13  Mandate Analysis MOM
+ 21046  2026-02-13  Mandate Analysis  DOD
+ 21071  2026-02-13  New Query
+ 21065  2026-02-12  New Query
+ 20941  2026-02-06  New Query
+ 20945  2026-02-04  New Query

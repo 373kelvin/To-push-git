@@ -1,0 +1,1 @@
+../../queries/2026-04-08__21305__20-ebu-base-v4-final-cld-gg-result-with-last-trade-of-mwtill-2020.sql

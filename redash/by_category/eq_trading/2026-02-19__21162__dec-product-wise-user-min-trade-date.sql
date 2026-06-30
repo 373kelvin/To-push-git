@@ -1,0 +1,1 @@
+../../queries/2026-02-19__21162__dec-product-wise-user-min-trade-date.sql

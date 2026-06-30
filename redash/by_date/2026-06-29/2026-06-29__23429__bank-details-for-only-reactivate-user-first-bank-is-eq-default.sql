@@ -1,0 +1,1 @@
+../../queries/2026-06-29__23429__bank-details-for-only-reactivate-user-first-bank-is-eq-default.sql

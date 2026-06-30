@@ -1,0 +1,1 @@
+../../queries/2026-06-13__23072__esign-to-traded-close-funnel.sql

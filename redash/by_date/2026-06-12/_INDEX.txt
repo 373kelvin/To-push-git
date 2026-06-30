@@ -1,0 +1,39 @@
+# Queries updated on 2026-06-12
+# Count: 12
+
+ 23071  user count pre ir , post ir , post_esign_pre_ir
+        queries/2026-06-12__23071__user-count-pre-ir-post-ir-post-esign-pre-ir.sql
+
+ 23070  pre post FT users IR ( dt .11 june )
+        queries/2026-06-12__23070__pre-post-ft-users-ir-dt-11-june.sql
+
+ 23069  PRE POST FT user count
+        queries/2026-06-12__23069__pre-post-ft-user-count.sql
+
+ 23068  New Query
+        queries/2026-06-12__23068__new-query.sql
+
+ 23067  New Query
+        queries/2026-06-12__23067__new-query.sql
+
+ 22839  deva internal
+        queries/2026-06-12__22839__deva-internal.sql
+
+ 22448  routme mobile internal
+        queries/2026-06-12__22448__routme-mobile-internal.sql
+
+ 23064  EBU BASE v4 + new base
+        queries/2026-06-12__23064__ebu-base-v4-new-base.sql
+
+ 23055  AWS LK2 query
+        queries/2026-06-12__23055__aws-lk2-query.sql
+
+ 23050  ebu base new , repeat , react
+        queries/2026-06-12__23050__ebu-base-new-repeat-react.sql
+
+ 23021  ob_data_prep_test_with_workflow_lk2
+        queries/2026-06-12__23021__ob-data-prep-test-with-workflow-lk2.sql
+
+ 23048  New Query
+        queries/2026-06-12__23048__new-query.sql
+

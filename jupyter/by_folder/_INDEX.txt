@@ -1,0 +1,358 @@
+# PRATHAM Jupyter scripts — by top folder
+
+## CHECK MARO (1 files)
+  notebook  CHECK MARO/Untitled.ipynb
+
+## DS PROJECT (95 files)
+  file      DS PROJECT/TTTRRRAAASSSHHHH/=1.10
+  file      DS PROJECT/TTTRRRAAASSSHHHH/=1.24
+  file      DS PROJECT/TTTRRRAAASSSHHHH/=1.3
+  file      DS PROJECT/TTTRRRAAASSSHHHH/=2.0
+  file      DS PROJECT/TTTRRRAAASSSHHHH/=3.7
+  file      DS PROJECT/TTTRRRAAASSSHHHH/=6.0
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/__init__.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/__init__.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/__init__.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/__init__.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/__init__.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/__init__.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/__init__.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/__init__.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/__init__.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/__init__.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/__init__.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/__init__.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/anomaly.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/anomaly.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/base.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/base.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/baselines.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/baselines.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/builder.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/builder.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/catalog.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/catalog.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/changepoint.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/changepoint.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/churn.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/churn.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/cli.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/cli.py
+  file      DS PROJECT/checks insigts/iq_pulse/config.local.yaml
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/config.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/config.py
+  file      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/config.yaml
+  file      DS PROJECT/checks insigts/iq_pulse/config.yaml
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/crosssell.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/crosssell.py
+  file      DS PROJECT/checks insigts/iq_pulse/db.env.example
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/drift.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/drift.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/driver.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/driver.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/engine.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/engine.py
+  data      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/data/events.csv
+  data      DS PROJECT/checks insigts/iq_pulse/data/events.csv
+  data      DS PROJECT/checks insigts/iq_pulse/data/events_live.parquet
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/features.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/features.py
+  file      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse.zip
+  notebook  DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse_demo.ipynb
+  file      DS PROJECT/checks insigts/iq_pulse_jupyter_upload.zip
+  notebook  DS PROJECT/checks insigts/jupyter/iq_pulse_run.ipynb
+  data      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/iqpulse_insights.csv
+  file      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iqpulse_state.db
+  file      DS PROJECT/checks insigts/iq_pulse/iqpulse_state.db
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/model.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/model.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/ranker.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/ranker.py
+  file      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/README.md
+  file      DS PROJECT/checks insigts/iq_pulse/README.md
+  file      DS PROJECT/checks insigts/jupyter/README.md
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/render.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/render.py
+  file      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/requirements.txt
+  file      DS PROJECT/checks insigts/iq_pulse/requirements.txt
+  file      DS PROJECT/checks insigts/jupyter/requirements.txt
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/schema.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/schema.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/segment_shift.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/segment_shift.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/sources.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/sources.py
+  file      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/SPEC.md
+  file      DS PROJECT/checks insigts/iq_pulse/SPEC.md
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/store.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/store.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/synth.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/synth.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/trend.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/trend.py
+  notebook  DS PROJECT/TTTRRRAAASSSHHHH/Untitled.ipynb
+  notebook  DS PROJECT/checks insigts/Untitled.ipynb
+  notebook  DS PROJECT/checks insigts/Untitled1.ipynb
+  file      DS PROJECT/checks insigts/UPLOAD_INSTRUCTIONS.txt
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/util.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/util.py
+  python    DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/writeback.py
+  python    DS PROJECT/checks insigts/iq_pulse/iq_pulse/writeback.py
+  file      DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/writeback_weekly_2026-05-27.sql
+
+## HEENA (3 files)
+  data      HEENA/combined_users.csv
+  data      HEENA/Masterclass report.xlsx
+  notebook  HEENA/Untitled.ipynb
+
+## Untitled Folder (25 files)
+  data      Untitled Folder/Active_client_1.csv
+  data      Untitled Folder/Active_client_2.csv
+  data      Untitled Folder/Active_client_3.csv
+  data      Untitled Folder/Active_client_4.csv
+  data      Untitled Folder/Active_client_5.csv
+  data      Untitled Folder/Active_client_6.csv
+  data      Untitled Folder/Active_client_7.csv
+  notebook  Untitled Folder/vishal/BOID_UCC.ipynb
+  data      Untitled Folder/vishal/BOIDUCCREQagainstUSERIDMAY2026.xlsx
+  data      Untitled Folder/vishal/BOIDUCCREQagainstUSERIDMAY2026_all_user_ids.csv
+  data      Untitled Folder/vishal/dec_pii_output (5).csv
+  notebook  Untitled Folder/vishal/enc_decr_file division.ipynb
+  notebook  Untitled Folder/Untitled.ipynb
+  notebook  Untitled Folder/vishal/Untitled.ipynb
+  notebook  Untitled Folder/Untitled1.ipynb
+  notebook  Untitled Folder/Untitled2.ipynb
+  data      Untitled Folder/vishal/back up/vishal_22_jun_PART1.csv
+  data      Untitled Folder/vishal/csv/vishal_22_jun_PART1.csv
+  data      Untitled Folder/vishal/excel/vishal_22_jun_PART1.xlsx
+  data      Untitled Folder/vishal/back up/vishal_22_jun_PART2.csv
+  data      Untitled Folder/vishal/csv/vishal_22_jun_PART2.csv
+  data      Untitled Folder/vishal/excel/vishal_22_jun_PART2.xlsx
+  data      Untitled Folder/vishal/back up/vishal_22_jun_PART3.csv
+  data      Untitled Folder/vishal/csv/vishal_22_jun_PART3.csv
+  data      Untitled Folder/vishal/excel/vishal_22_jun_PART3.xlsx
+
+## Untitled.ipynb (1 files)
+  notebook  Untitled.ipynb
+
+## Untitled1.ipynb (1 files)
+  notebook  Untitled1.ipynb
+
+## YYYYYYAAYYYYY (5 files)
+  notebook  YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA-Copy1.ipynb
+  notebook  YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA.ipynb
+  data      YYYYYYAAYYYYY/27_May/redshift_order_brok_data_27_May.csv
+  notebook  YYYYYYAAYYYYY/Untitled.ipynb
+  data      YYYYYYAAYYYYY/27_May/user_wise_orders_0_1_27_May.csv
+
+## automate (78 files)
+  notebook  automate/VSH TEAM/testing '/17_JUN_EBU_BASE_PRICE_MAPPING_&TOP2.ipynb
+  notebook  automate/inder/brok order auto.ipynb
+  data      automate/VSH TEAM/01_Jun/campaign_conversion_01_Jun.csv
+  data      automate/VSH TEAM/29_May/campaign_conversion_29_May.csv
+  data      automate/VSH TEAM/31_May/campaign_conversion_31_May.csv
+  data      automate/VSH TEAM/01_Jun/campaign_conversion_pivot_01_Jun.csv
+  data      automate/VSH TEAM/29_May/campaign_conversion_pivot_29_May.csv
+  data      automate/VSH TEAM/31_May/campaign_conversion_pivot_31_May.csv
+  data      automate/VSH TEAM/campaign_input.xlsx
+  data      automate/VSH TEAM/campaign_output_2026_jun_10.csv
+  data      automate/VSH TEAM/campaign_output_2026_jun_10.xlsx
+  notebook  automate/VSH TEAM/testing '/moretesting script live /EBU_BASE_PRICE_MAPPING_&TOP2.ipynb
+  notebook  automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_data_.ipynb
+  data      automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026/ebu_holding_clean_2026_06_16.xlsx
+  image     automate/VSH TEAM/testing '/ebu_isin_distribution.png
+  image     automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_isin_distribution_2026_06_15.png
+  image     automate/VSH TEAM/testing '/moretesting script live /ebu_isin_distribution_2026_06_15.png
+  data      automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_top2_profit_isins_2026_06_16.csv
+  data      automate/VSH TEAM/testing '/moretesting script live /ebu_top2_profit_isins_2026_06_16.csv
+  data      automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026/ebu_top2_profit_isins_2026_06_16.xlsx
+  notebook  automate/VSH TEAM/testing '/isin_live_price_fetch.ipynb
+  data      automate/VSH TEAM/01_Jun/Jupiter_Campaign_Report_01_Jun.xlsx
+  data      automate/VSH TEAM/29_May/Jupiter_Campaign_Report_29_May.xlsx
+  data      automate/VSH TEAM/31_May/Jupiter_Campaign_Report_31_May.xlsx
+  data      automate/inder/jupiter_task1_2026-05-26_to_2026-05-26.xlsx
+  notebook  automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /live_price_fetch.ipynb
+  notebook  automate/VSH TEAM/testing '/moretesting script live /live_price_fetch.ipynb
+  data      automate/isin /nse_equity_isin_20260605.csv
+  data      automate/isin /nse_equity_isin_20260606.csv
+  data      automate/VSH TEAM/testing '/nse_equity_isin_20260615.csv
+  data      automate/isin /nse_equity_isin_20260615.csv
+  data      automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /nse_equity_isin_20260616.csv
+  data      automate/VSH TEAM/testing '/moretesting script live /nse_equity_isin_20260616.csv
+  notebook  automate/isin /nse_slow_price.ipynb
+  notebook  automate/VSH TEAM/ORDER_BROK_UTM_CLICK_DATA.ipynb
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P2_19Jun2026.xlsx
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P2_MessageLog.csv
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P2_MessageLog_19Jun2026.xlsx
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P2_RAW.csv
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P2_TempVsCohortPivot.csv
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P2_TemVsCoh.csv
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P3.csv
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P3_19Jun2026.xlsx
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P3_CampaignSummary.csv
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P3_CampaignSummary_19Jun2026.xlsx
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P4.csv
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P4_19Jun2026.xlsx
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P4_SegmentBreakdown.csv
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P4_SegmentBreakdown_19Jun2026.xlsx
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/Process-1.xlsx
+  data      automate/VSH TEAM/VERY MAJOR AUTOMATING/Process-1.xlsx
+  data      automate/inder/29_May_to_29_May/redshift_order_brok_data.csv
+  data      automate/VSH TEAM/01_Jun/redshift_order_brok_data_01_Jun.csv
+  data      automate/VSH TEAM/29_May/redshift_order_brok_data_29_May.csv
+  data      automate/VSH TEAM/31_May/redshift_order_brok_data_31_May.csv
+  data      automate/VSH TEAM/01_Jun/TSDB_01_Jun_userwise_clicked_utm_campaign.csv
+  data      automate/inder/29_May_to_29_May/TSDB_29_May_intradayleverage290526_863_eqsmallcase290526_532_altmtfusers290526_2_mtfdropoff2.csv
+  data      automate/VSH TEAM/29_May/TSDB_29_May_userwise_clicked_utm_campaign.csv
+  data      automate/VSH TEAM/31_May/TSDB_31_May_userwise_clicked_utm_campaign.csv
+  data      automate/VSH TEAM/01_Jun/TSDB_Pivot_UTM_Campaign_01_Jun.csv
+  data      automate/VSH TEAM/29_May/TSDB_Pivot_UTM_Campaign_29_May.csv
+  data      automate/inder/29_May_to_29_May/TSDB_Pivot_UTM_Campaign_29_May.csv
+  data      automate/VSH TEAM/31_May/TSDB_Pivot_UTM_Campaign_31_May.csv
+  notebook  automate/inder/Untitled.ipynb
+  notebook  automate/isin /Untitled.ipynb
+  notebook  automate/isin /Untitled1.ipynb
+  notebook  automate/isin /Untitled2.ipynb
+  notebook  automate/VSH TEAM/testing '/user_profit_nudging.ipynb
+  data      automate/inder/29_May_to_29_May/user_wise_orders_0_1.csv
+  data      automate/VSH TEAM/01_Jun/user_wise_orders_0_1_01_Jun.csv
+  data      automate/VSH TEAM/29_May/user_wise_orders_0_1_29_May.csv
+  data      automate/VSH TEAM/31_May/user_wise_orders_0_1_31_May.csv
+  notebook  automate/VSH TEAM/vishal_t-1_campaign_data.ipynb
+  notebook  automate/vishal_t-1_campaign_data.ipynb
+  notebook  automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/WhatsApp_Campaign_Pipeline.ipynb
+  notebook  automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/WhatsApp_Campaign_Pipeline.ipynb
+  notebook  automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/WhatsApp_Campaign_Pipeline_v2.ipynb
+  notebook  automate/VSH TEAM/VERY MAJOR AUTOMATING/WhatsApp_Campaign_Pipeline_v2.ipynb
+
+## backup (1 files)
+  notebook  backup/snap shot.ipynb
+
+## chittara (4 files)
+  data      chittara/inout.xlsx
+  data      chittara/PMLA1686_chittara.csv
+  data      chittara/ucc_output.csv
+  notebook  chittara/user_ucc.ipynb
+
+## deci deci rypt (10 files)
+  notebook  deci deci rypt/newDECIRYPTO.ipynb
+  data      deci deci rypt/REFFERED PART 2.csv
+  data      deci deci rypt/Untitled Folder/REFFERED PART 2.csv
+  data      deci deci rypt/REFFERED PART 2_decrypted.csv
+  data      deci deci rypt/Untitled Folder/REFFERED PART 2_decrypted.csv
+  data      deci deci rypt/REFFERED_PART1.csv
+  data      deci deci rypt/Untitled Folder/REFFERED_PART1.csv
+  data      deci deci rypt/REFFERED_PART1_decrypted.csv
+  data      deci deci rypt/Untitled Folder/REFFERED_PART1_decrypted.csv
+  notebook  deci deci rypt/Untitled.ipynb
+
+## experiment (1 files)
+  notebook  experiment/Untitled.ipynb
+
+## grapcookie testing .ipynb (1 files)
+  notebook  grapcookie testing .ipynb
+
+## i.txt (1 files)
+  file      i.txt
+
+## ingestion (11 files)
+  data      ingestion/ra 4 jun/Closecall_standard_report_Paytm_1162026_105303.csv
+  data      ingestion/ra 4 jun/Closecall_standard_report_Paytm_1262026_104944.csv
+  data      ingestion/ra 4 jun/Closecall_standard_report_Paytm_1362026_112146.csv
+  data      ingestion/ra 4 jun/Closecall_standard_report_Paytm_2262026_111617.csv
+  data      ingestion/ra 4 jun/Closecall_standard_report_Paytm_2562026_114313.csv
+  data      ingestion/ra 4 jun/Closecall_standard_report_Paytm_2662026_111022.csv
+  data      ingestion/ra 4 jun/Closecall_standard_report_Paytm_862026_121849.csv
+  data      ingestion/ra 4 jun/Closecall_standard_report_Paytm_962026_145229.csv
+  notebook  ingestion/ra 4 jun/neerajRAingest.ipynb
+  notebook  ingestion/ra 4 jun/new1improved.ipynb
+  notebook  ingestion/vsh ingestion/Untitled.ipynb
+
+## insights (8 files)
+  notebook  insights/spript devide/market_snapshot.ipynb
+  notebook  insights/order_brok_niftylive_insight.ipynb
+  python    insights/order_brok_niftylive_insight.py
+  notebook  insights/spript devide/order_userd_d0_d1_d7_insight.ipynb
+  file      insights/logs/trading.log
+  notebook  insights/Untitled.ipynb
+  notebook  insights/user_and_order.ipynb
+  notebook  insights/userplusorder_insights.ipynb
+
+## internal sms (34 files)
+  data      internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aaa.csv
+  data      internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aab.csv
+  data      internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aac.csv
+  data      internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aad.csv
+  data      internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aae.csv
+  data      internal sms/checking_testing /Untitled Folder/68de7e2e61db5a774844987e5e2dd8e5aa.csv
+  data      internal sms/route/apr26/7aea049a4f7f90187cf34b64c73c352caa.csv
+  data      internal sms/route/apr26/7aea049a4f7f90187cf34b64c73c352cab.csv
+  notebook  internal sms/airtel/airtel_adjusted.ipynb
+  notebook  internal sms/airtel/airtel_file_validation.ipynb
+  notebook  internal sms/route/old_formate_for_frb_and _before.ipynb
+  data      internal sms/route/apr26/adjusted/pm-apr26-rml-adjusted.csv
+  data      internal sms/route/apr26/pm-apr26-rml.csv
+  data      internal sms/route/mar 26/adjusted/pm-mar-rml-adjusted.csv
+  data      internal sms/route/mar 26/pm-mar-rml.csv
+  data      internal sms/route/may26/adjusted/pm-may26-rml-adjusted.csv
+  data      internal sms/route/may26/pm-may26-rml.csv
+  data      internal sms/checking_testing /apr26/adjusted/pmotp-apr26-rml-adjusted.csv
+  data      internal sms/checking_testing /apr26/pmotp-apr26-rml.csv
+  data      internal sms/route/pmotp-feb-rml.csv
+  data      internal sms/route/mar 26/adjusted/pmotp-mar-rml-adjusted.csv
+  data      internal sms/route/mar 26/pmotp-mar-rml.csv
+  data      internal sms/route/may26/adjusted/pmotp-may26-rml-adjusted.csv
+  data      internal sms/route/junk/router_pmotp-feb-rml.csv
+  data      internal sms/route/router_pmotp-feb-rml.csv
+  notebook  internal sms/airtel/sms_AIRTEL_file_check_validate_generator.ipynb
+  notebook  internal sms/checking_testing /back uo/sms_recon_merge (1).ipynb
+  notebook  internal sms/checking_testing /sms_recon_merge (1).ipynb
+  notebook  internal sms/checking_testing /back uo/sms_recon_merge.ipynb
+  notebook  internal sms/checking_testing /Untitled Folder/sms_route_file_check_validate_merge_adjust_generator.ipynb
+  notebook  internal sms/route/sms_route_file_check_validate_merge_adjust_generator.ipynb
+  notebook  internal sms/Untitled.ipynb
+  notebook  internal sms/route/Untitled.ipynb
+  notebook  internal sms/route/mar 26/Untitled.ipynb
+
+## query runner (17 files)
+  data      query runner/check.csv
+  data      query runner/Not_traded_eq_26052026_.csv
+  data      query runner/Not_traded_fno_26052026_.csv
+  notebook  query runner/query_download.ipynb
+  python    query runner/query_runner.py
+  data      query runner/sagar_mtf_base_visited365.csv
+  data      query runner/user_id/SME IPO Base.xlsx
+  data      query runner/tnc_logs_dec2025.csv
+  data      query runner/tnc_logs_feb2026.csv
+  data      query runner/tnc_logs_jan2026.csv
+  data      query runner/tnc_logs_mar2026.csv
+  data      query runner/tnc_logs_nov2025.csv
+  notebook  query runner/user_id/user-id.ipynb
+  notebook  query runner/user-id_wise.ipynb
+  data      query runner/user_id/output/user_behaviour_report.csv
+  data      query runner/user_id/output/user_behaviour_report.xlsx
+  data      query runner/vishaL_COHORT.csv
+
+## router_pm-feb-rml_adjusted_bct.csv (1 files)
+  data      router_pm-feb-rml_adjusted_bct.csv
+
+## router_pmotp-feb-rml.csv (1 files)
+  data      router_pmotp-feb-rml.csv
+
+## router_pmotp-feb-rml_adjusted.csv (1 files)
+  data      router_pmotp-feb-rml_adjusted.csv
+
+## router_pmotp-feb-rml_adjusted_bct.csv (1 files)
+  data      router_pmotp-feb-rml_adjusted_bct.csv
+
+## superset_cookies.pkl (1 files)
+  file      superset_cookies.pkl
+
+## tsdb queires (6 files)
+  data      tsdb queires/onboarding.csv
+  data      tsdb queires/onboarding_23Jun_1802.csv
+  notebook  tsdb queires/PDP.ipynb
+  notebook  tsdb queires/pdp_altbase_insert.ipynb
+  notebook  tsdb queires/Untitled.ipynb
+  notebook  tsdb queires/Untitled1.ipynb
+

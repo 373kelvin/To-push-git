@@ -1,0 +1,27 @@
+# Queries updated on 2026-03-24
+# Count: 8
+
+ 21585  free brokerage details part 4
+        queries/2026-03-24__21585__free-brokerage-details-part-4.sql
+
+ 21584  free brokerage details part 3
+        queries/2026-03-24__21584__free-brokerage-details-part-3.sql
+
+ 21583  free brokerage details part 2
+        queries/2026-03-24__21583__free-brokerage-details-part-2.sql
+
+ 21582  free brokerage details part 1
+        queries/2026-03-24__21582__free-brokerage-details-part-1.sql
+
+ 21581  New Query
+        queries/2026-03-24__21581__new-query.sql
+
+ 21579  Free brokerage users IR Initiation and Optin
+        queries/2026-03-24__21579__free-brokerage-users-ir-initiation-and-optin.sql
+
+ 21576  pyhton_check brok orderdata
+        queries/2026-03-24__21576__pyhton-check-brok-orderdata.sql
+
+ 21574  New Query
+        queries/2026-03-24__21574__new-query.sql
+

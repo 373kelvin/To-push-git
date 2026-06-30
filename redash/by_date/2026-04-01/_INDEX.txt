@@ -1,0 +1,15 @@
+# Queries updated on 2026-04-01
+# Count: 4
+
+ 21744  New Query
+        queries/2026-04-01__21744__new-query.sql
+
+ 21738  loss stats live data Avg.
+        queries/2026-04-01__21738__loss-stats-live-data-avg.sql
+
+ 21737  user wise loss INT from live table
+        queries/2026-04-01__21737__user-wise-loss-int-from-live-table.sql
+
+ 21734  2.0 aop backup table refresh evd with ftd
+        queries/2026-04-01__21734__20-aop-backup-table-refresh-evd-with-ftd.sql
+

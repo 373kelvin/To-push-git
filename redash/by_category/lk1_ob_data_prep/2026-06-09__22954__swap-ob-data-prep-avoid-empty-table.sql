@@ -1,0 +1,1 @@
+../../queries/2026-06-09__22954__swap-ob-data-prep-avoid-empty-table.sql

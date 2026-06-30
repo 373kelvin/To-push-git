@@ -1,0 +1,18 @@
+# Queries updated on 2026-05-09
+# Count: 5
+
+ 22339  New Query
+        queries/2026-05-09__22339__new-query.sql
+
+ 22338  New User Monthly MTF
+        queries/2026-05-09__22338__new-user-monthly-mtf.sql
+
+ 22335  mtf new user details
+        queries/2026-05-09__22335__mtf-new-user-details.sql
+
+ 22337  New Query
+        queries/2026-05-09__22337__new-query.sql
+
+ 22336  New Query
+        queries/2026-05-09__22336__new-query.sql
+

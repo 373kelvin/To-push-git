@@ -1,0 +1,22 @@
+# funnel (20 queries)
+
+ 23422  2026-06-28  last stage of user (prt )
+ 23410  2026-06-26  LK1 view work flow ( dt.27 jun ) created by PRT
+ 23121  2026-06-15  IR read to ft pre post closed funnel
+ 23072  2026-06-13  Esign To traded  close funnel
+ 22742  2026-05-25  PRT LIVE DAU METRIC ( funnel count )
+ 22521  2026-05-16  New Query
+ 22243  2026-05-04  IR but NOT traded funnel
+ 22206  2026-04-29  all time funnel onbaording steps
+ 22195  2026-04-28  DoD -Dormant and Rekyc Done , traded after rekyc(Open Funnel)
+ 21994  2026-04-17  open funnel fo , mtf
+ 21696  2026-03-30  New Query
+ 21307  2026-03-05  ebu_daily_mis_CM_LM_Comparision_view_m6_bifctn
+ 21259  2026-02-27  Delivery to MTF CLOSE funnel MOM
+ 21256  2026-02-27  Delivery to MTF CLOSE funnel DOD
+ 21258  2026-02-27  Delivery to MTF CLOSE funnel WOW
+ 21186  2026-02-25  CLOSED Funnel mtf ir , seg_select , first_ordr, First_trade
+ 21114  2026-02-17  MTF segment selected funnel
+ 21090  2026-02-16  open funnel MTF
+ 21079  2026-02-14  Closed Funnel
+ 21077  2026-02-14  OPEN FUNNEL

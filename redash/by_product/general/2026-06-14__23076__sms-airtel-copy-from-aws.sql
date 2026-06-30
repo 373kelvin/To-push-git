@@ -1,0 +1,1 @@
+../../queries/2026-06-14__23076__sms-airtel-copy-from-aws.sql

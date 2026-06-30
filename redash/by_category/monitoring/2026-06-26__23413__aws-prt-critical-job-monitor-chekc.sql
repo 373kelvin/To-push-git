@@ -1,0 +1,1 @@
+../../queries/2026-06-26__23413__aws-prt-critical-job-monitor-chekc.sql

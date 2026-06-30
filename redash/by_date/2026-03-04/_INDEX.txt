@@ -1,0 +1,18 @@
+# Queries updated on 2026-03-04
+# Count: 5
+
+ 21306  Check user unusual trade activity ( prat personal )
+        queries/2026-03-04__21306__check-user-unusual-trade-activity-prat-personal.sql
+
+ 21304  New Query
+        queries/2026-03-04__21304__new-query.sql
+
+ 21302  get order detail user wise
+        queries/2026-03-04__21302__get-order-detail-user-wise.sql
+
+ 21290  ebu trial v1 tpg  source 290
+        queries/2026-03-04__21290__ebu-trial-v1-tpg-source-290.sql
+
+ 21301  ebu trial cld 2
+        queries/2026-03-04__21301__ebu-trial-cld-2.sql
+

@@ -1,0 +1,18 @@
+# Queries updated on 2026-05-18
+# Count: 5
+
+ 22543  TNC Accpeted user count (VSH )
+        queries/2026-05-18__22543__tnc-accpeted-user-count-vsh.sql
+
+ 22538  DAU metrics
+        queries/2026-05-18__22538__dau-metrics.sql
+
+ 22537  MTU_user_ids(VNL)
+        queries/2026-05-18__22537__mtu-user-idsvnl.sql
+
+ 22535  VW_order_summary_user_Lvl_LK(DO,D1,D7))[PRT]
+        queries/2026-05-18__22535__vw-order-summary-user-lvl-lkdod1d7prt.sql
+
+ 22424  new1 analytics_team.ob_data_prep_temp_with_workflow_lk1
+        queries/2026-05-18__22424__new1-analytics-teamob-data-prep-temp-with-workflow-lk1.sql
+

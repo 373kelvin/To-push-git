@@ -1,0 +1,11 @@
+-- Redash query export
+-- id: 22331
+-- name: New Query
+-- created_at: 2026-05-08T19:45:01.696Z
+-- updated_at: 2026-05-08T19:45:13.184Z
+-- tags: (none)
+-- categories: uncategorized
+-- is_draft: True
+-- is_archived: False
+-- data_source_id: 45
+

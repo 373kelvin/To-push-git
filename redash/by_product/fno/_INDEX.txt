@@ -1,0 +1,65 @@
+# product: fno (63 queries)
+
+ 23409  2026-06-26  PRT User level orders and brokerage ( EQ , FNO , MTF )
+ 23402  2026-06-26  VSH cohort ebu query
+ 23377  2026-06-25  user_wise_brokerage_daily_v2 AWS incremental ( 25 jun )
+ 23359  2026-06-23  PDB BASE vs LK base
+ 23334  2026-06-22  new_brok_daily_v2_logic_prt
+ 23333  2026-06-22  pml_product_orders_brokerage_table_daily. Dt . 23 Jun  ( OG )
+ 23314  2026-06-21  analytics_team.pml_product_orders_brokerage_table_daily Dt.22 jun ( MAIN LOGIC )
+ 23240  2026-06-18  NEW BROKERAGE V2 Dt. 19 jun
+ 23241  2026-06-18  Brokerage Daily NEW V2
+ 23195  2026-06-17  New Query
+ 22784  2026-06-06  pml_product_orders_brokerage_table_v2 (INCREMENTAL AWS) dt. 28 may
+ 22736  2026-05-28  PRO MAX
+ 22774  2026-05-27  analytics_team.pml_product_brokerage_daily
+ 22773  2026-05-27  analytics_team.pml_product_orders_daily ( PRT check )
+ 22770  2026-05-27  analytics_team.user_wise_brokerage_daily_v2
+ 22709  2026-05-25  PRO MAX ETF bifuracte
+ 22708  2026-05-23  New Query
+ 22513  2026-05-15  EBU (ETF_aum , fund , MTU ) flag , Stock invest bucket (PRT )
+ 22247  2026-05-15  view LK workflow with fno proof & ETF sip new user added  (PRT)
+ 22498  2026-05-15  New Query
+ 22493  2026-05-15  New Query
+ 22491  2026-05-15  New Query
+ 22489  2026-05-15  New Query
+ 22486  2026-05-15  New Query
+ 22483  2026-05-14  Silver 2  order_summmary
+ 22477  2026-05-14  brokerage daily v2 aws
+ 22377  2026-05-14  EBU M0-M24 , (EQ_aum , fund , MTU ) flag , Stock invest bucket (PRT )
+ 22455  2026-05-13  New Query
+ 22457  2026-05-13  New Query
+ 22456  2026-05-13  New Query
+ 22267  2026-05-07  possible brok daily v2  increment query (underVK )
+ 22299  2026-05-07  Silver query order summary
+ 22301  2026-05-07  New Query
+ 22289  2026-05-07  New Query
+ 22282  2026-05-07  New Query
+ 22271  2026-05-07  New Query
+ 22268  2026-05-07  New Query
+ 22265  2026-05-06  New Query
+ 22254  2026-05-05  New Query
+ 22253  2026-05-05  New Query
+ 22246  2026-05-05  analytics_team.new_test_ob_data_prep_temp_with_workflow_lk1 ( fno proof & etf sip ft dt )
+ 22250  2026-05-05  ETF details user last trade , visit
+ 22135  2026-04-23  D0 - line2 Orders
+ 21725  2026-04-23  USER orders , activity as per last trade vishal
+ 22081  2026-04-21  Post-Pledge Trades MTF, EQ, FO  Order, Brok
+ 21980  2026-04-16  New Query
+ 21979  2026-04-16  New Query
+ 21799  2026-04-06  2nd April
+ 21707  2026-03-31  USER activity as per last trade
+ 21706  2026-03-30  New Query
+ 21696  2026-03-30  New Query
+ 21575  2026-03-25  user id, order level brokerage data for ir_ready>= 1 sep 2025
+ 21576  2026-03-24  pyhton_check brok orderdata
+ 21520  2026-03-20  missed brokerage for ir_ready> 1 sep 25
+ 21453  2026-03-17  web monthly Brokerage & users 1.2v ( highly optimised )
+ 21204  2026-02-24  ABPO  for Cash , Int , t5 , Mtf , Fno , total
+ 21205  2026-02-24  ORDERS for Cash , Int , t5 , Mtf , Fno , total
+ 21203  2026-02-24  Brokerage for Cash , Int , t5 , Mtf , Fno , total
+ 21141  2026-02-18  retention all products
+ 21026  2026-02-10  PMLPRO Fno realised PNL
+ 21002  2026-02-10  FnO Checkbox Clicked but not activated
+ 21009  2026-02-10  FNO active NOT traded
+ 21008  2026-02-10  EQ AUM> 5000 not active Fno

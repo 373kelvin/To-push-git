@@ -1,0 +1,1 @@
+../../queries/2026-04-22__22108__mom-app-uninstall.sql

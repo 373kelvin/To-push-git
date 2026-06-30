@@ -1,0 +1,18 @@
+# Queries updated on 2026-06-16
+# Count: 5
+
+ 23164  PRT. finance_retention_cohorts_info_stg_p1 AUM
+        queries/2026-06-16__23164__prt-finance-retention-cohorts-info-stg-p1-aum.sql
+
+ 23163  MTF User cohort , First time & repeat
+        queries/2026-06-16__23163__mtf-user-cohort-first-time-repeat.sql
+
+ 23159  ebu monthly performance v5
+        queries/2026-06-16__23159__ebu-monthly-performance-v5.sql
+
+ 23136  EBU performance v5
+        queries/2026-06-16__23136__ebu-performance-v5.sql
+
+ 23134  New Query
+        queries/2026-06-16__23134__new-query.sql
+

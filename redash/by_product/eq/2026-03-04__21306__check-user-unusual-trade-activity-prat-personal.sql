@@ -1,0 +1,1 @@
+../../queries/2026-03-04__21306__check-user-unusual-trade-activity-prat-personal.sql

@@ -1,0 +1,21 @@
+# Queries updated on 2026-03-26
+# Count: 6
+
+ 21644  New Query
+        queries/2026-03-26__21644__new-query.sql
+
+ 21639  aop with abpo , aopu , arpu
+        queries/2026-03-26__21639__aop-with-abpo-aopu-arpu.sql
+
+ 21642  New Query
+        queries/2026-03-26__21642__new-query.sql
+
+ 21641  New Query
+        queries/2026-03-26__21641__new-query.sql
+
+ 21640  New Query
+        queries/2026-03-26__21640__new-query.sql
+
+ 21636  New Query
+        queries/2026-03-26__21636__new-query.sql
+

@@ -1,0 +1,27 @@
+# Queries updated on 2026-06-11
+# Count: 8
+
+ 23035  New Query
+        queries/2026-06-11__23035__new-query.sql
+
+ 23032  ever_traded_users_behavoiour4 backup (dt. 12 jun)
+        queries/2026-06-11__23032__ever-traded-users-behavoiour4-backup-dt-12-jun.sql
+
+ 23024  VSH PREM query T-1 campaign data
+        queries/2026-06-11__23024__vsh-prem-query-t-1-campaign-data.sql
+
+ 22966  New Query
+        queries/2026-06-11__22966__new-query.sql
+
+ 23020  New Query
+        queries/2026-06-11__23020__new-query.sql
+
+ 23014  4490286 user not in ir_revoke_users
+        queries/2026-06-11__23014__4490286-user-not-in-ir-revoke-users.sql
+
+ 23015  4490286 in bo_request_queue
+        queries/2026-06-11__23015__4490286-in-bo-request-queue.sql
+
+ 23013  4490286 active in FO ir_users
+        queries/2026-06-11__23013__4490286-active-in-fo-ir-users.sql
+

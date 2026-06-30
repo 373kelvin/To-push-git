@@ -1,0 +1,12 @@
+# Queries updated on 2026-05-29
+# Count: 3
+
+ 22815  List of Users Opted for Monthly Settlement
+        queries/2026-05-29__22815__list-of-users-opted-for-monthly-settlement.sql
+
+ 22802  REQ1  Not Traded in Last 20 Days with Ledger Balance > 0
+        queries/2026-05-29__22802__req1-not-traded-in-last-20-days-with-ledger-balance-0.sql
+
+ 22113  IR active , pml app user , visit , product focused
+        queries/2026-05-29__22113__ir-active-pml-app-user-visit-product-focused.sql
+

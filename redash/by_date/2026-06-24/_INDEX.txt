@@ -1,0 +1,21 @@
+# Queries updated on 2026-06-24
+# Count: 6
+
+ 23373  First Traded Users Retention with Turnover & channel ATPU
+        queries/2026-06-24__23373__first-traded-users-retention-with-turnover-channel-atpu.sql
+
+ 23376  just a back up of LK1 aws ( swap of lk 2 )
+        queries/2026-06-24__23376__just-a-back-up-of-lk1-aws-swap-of-lk-2.sql
+
+ 23375  ob_data_prep_temp_with_workflow_lk1 ( with new add_per_details samar& LK ) dt 25 Jun
+        queries/2026-06-24__23375__ob-data-prep-temp-with-workflow-lk1-with-new-add-per-details-samar-lk.sql
+
+ 23374  Copy of (#23210) First Traded Users Retention with Turnover
+        queries/2026-06-24__23374__copy-of-23210-first-traded-users-retention-with-turnover.sql
+
+ 23370  New Query
+        queries/2026-06-24__23370__new-query.sql
+
+ 23366  ever_traded_users_behavoiour4 app ver added Dt 24 Jun
+        queries/2026-06-24__23366__ever-traded-users-behavoiour4-app-ver-added-dt-24-jun.sql
+

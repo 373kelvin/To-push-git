@@ -1,0 +1,40 @@
+# onboarding (38 queries)
+
+ 23072  2026-06-13  Esign To traded  close funnel
+ 23071  2026-06-12  user count pre ir , post ir , post_esign_pre_ir
+ 23067  2026-06-12  New Query
+ 22540  2026-05-25  DAU METRICS 2
+ 22580  2026-05-19  New Query
+ 22579  2026-05-19  DAU user Level Data
+ 22538  2026-05-18  DAU metrics
+ 22476  2026-05-14  VIEW analytics_team.mtf_order_data
+ 22376  2026-05-12  Party Code wise MTF ALL Info(Revised: all months from 2024-09) + MTF Ltd
+ 22312  2026-05-08  ir but not traded with ebu_base , state , intent
+ 22254  2026-05-05  New Query
+ 22253  2026-05-05  New Query
+ 22252  2026-05-05  last active dt and trade status with new plan end dt calculated
+ 22206  2026-04-29  all time funnel onbaording steps
+ 22117  2026-04-29  METRICS
+ 22143  2026-04-24  User wise onboarding Part 1 - Inprogerss prat
+ 22133  2026-04-23  D0- line4 MAU DAU
+ 22116  2026-04-22  New Query
+ 22115  2026-04-22  New Query
+ 22106  2026-04-22  users on app , aum>500
+ 22105  2026-04-22  user coming on app
+ 22104  2026-04-22  User on APP active base
+ 21575  2026-03-25  user id, order level brokerage data for ir_ready>= 1 sep 2025
+ 21579  2026-03-24  Free brokerage users IR Initiation and Optin
+ 21576  2026-03-24  pyhton_check brok orderdata
+ 21568  2026-03-23  Actual IR  exclusion 30 days Order, Brokerage and Turnover
+ 21559  2026-03-23  Actual IR Order, Brokerage and Turnover
+ 21552  2026-03-23  New Query
+ 21551  2026-03-23  New Query
+ 21520  2026-03-20  missed brokerage for ir_ready> 1 sep 25
+ 21498  2026-03-19  Turnover, Brokerage, Orders data with user ir_ini > 1 Sep 2025 + base
+ 21473  2026-03-18  Ir ini >  1sep , ir ready + 30d brok data
+ 21472  2026-03-18  New Query
+ 21471  2026-03-18  New Query
+ 21465  2026-03-18  New Query
+ 21079  2026-02-14  Closed Funnel
+ 21078  2026-02-14  New Query
+ 21077  2026-02-14  OPEN FUNNEL

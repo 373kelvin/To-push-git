@@ -1,0 +1,9 @@
+# Queries updated on 2026-03-13
+# Count: 2
+
+ 21408  New Query
+        queries/2026-03-13__21408__new-query.sql
+
+ 21406  Bkg Plan Product Wise 1.2
+        queries/2026-03-13__21406__bkg-plan-product-wise-12.sql
+

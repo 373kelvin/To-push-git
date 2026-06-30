@@ -1,0 +1,1 @@
+../../queries/2026-05-09__22335__mtf-new-user-details.sql

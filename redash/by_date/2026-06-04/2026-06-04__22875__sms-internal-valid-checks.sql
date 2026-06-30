@@ -1,0 +1,1 @@
+../../queries/2026-06-04__22875__sms-internal-valid-checks.sql

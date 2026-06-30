@@ -1,0 +1,30 @@
+# retention (28 queries)
+
+ 23402  2026-06-26  VSH cohort ebu query
+ 23373  2026-06-24  First Traded Users Retention with Turnover & channel ATPU
+ 23374  2026-06-24  Copy of (#23210) First Traded Users Retention with Turnover
+ 23195  2026-06-17  New Query
+ 23163  2026-06-16  MTF User cohort , First time & repeat
+ 23072  2026-06-13  Esign To traded  close funnel
+ 22949  2026-06-09  mtf winback : activation count added
+ 22935  2026-06-08  MTF winback all final structure ( dt. 8 jun )
+ 22929  2026-06-08  MTF winback all col ( dt. 8 jun )
+ 22862  2026-06-03  MTF winback (in processs)
+ 22685  2026-05-21  AG : ETF Current Month Retention M0-M24+
+ 22683  2026-05-21  AG : ETF User Retention Cohort
+ 22345  2026-05-11  MTF current month retention M0-
+ 22350  2026-05-11  Copy of (#22345) MTF current month retention M0-
+ 22340  2026-05-10  MTF USER RETENTION
+ 22343  2026-05-10  New Query
+ 22339  2026-05-09  New Query
+ 21976  2026-04-16  Margin Pledge - First Pledge retention
+ 21479  2026-03-19  SIP  mandate retention
+ 21174  2026-02-23  corr user retention for dec first trade
+ 21177  2026-02-23  CORR : first tradeDEC ,product-wise retention  for jan 2026
+ 21172  2026-02-20  first tradeDEC ,product-wise retention  for jan 2026
+ 21141  2026-02-18  retention all products
+ 21126  2026-02-18  ETF RETENTION
+ 21080  2026-02-14  user Retention analysis
+ 21002  2026-02-10  FnO Checkbox Clicked but not activated
+ 21013  2026-02-10  AA landed not activated
+ 21009  2026-02-10  FNO active NOT traded

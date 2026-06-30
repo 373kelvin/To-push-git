@@ -1,0 +1,6 @@
+# Queries updated on 2026-06-29
+# Count: 1
+
+ 23429  Bank details for only reactivate user, first bank is eq default
+        queries/2026-06-29__23429__bank-details-for-only-reactivate-user-first-bank-is-eq-default.sql
+

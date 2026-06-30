@@ -1,0 +1,18 @@
+# Queries updated on 2026-06-04
+# Count: 5
+
+ 22889  Month on Month EQ AUM Users with channel tot_aum>100
+        queries/2026-06-04__22889__month-on-month-eq-aum-users-with-channel-tot-aum100.sql
+
+ 22884  New Query
+        queries/2026-06-04__22884__new-query.sql
+
+ 22272  EBU HOLDING DATA ( Vishal )
+        queries/2026-06-04__22272__ebu-holding-data-vishal.sql
+
+ 22875  sms internal valid checks
+        queries/2026-06-04__22875__sms-internal-valid-checks.sql
+
+ 22874  SMS internal insert
+        queries/2026-06-04__22874__sms-internal-insert.sql
+

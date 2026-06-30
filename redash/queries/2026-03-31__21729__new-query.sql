@@ -1,0 +1,11 @@
+-- Redash query export
+-- id: 21729
+-- name: New Query
+-- created_at: 2026-03-31T18:15:23.462Z
+-- updated_at: 2026-03-31T18:15:23.462Z
+-- tags: (none)
+-- categories: uncategorized
+-- is_draft: True
+-- is_archived: False
+-- data_source_id: 45
+select * from analytics_team.vw_finance_aop_achieved_7

@@ -1,0 +1,21 @@
+# Queries updated on 2026-05-26
+# Count: 6
+
+ 22769  SMS recon Internal ingestion ( normal CSV )
+        queries/2026-05-26__22769__sms-recon-internal-ingestion-normal-csv.sql
+
+ 22768  SMS recon Internal ingestion ( PIPE CSV )
+        queries/2026-05-26__22768__sms-recon-internal-ingestion-pipe-csv.sql
+
+ 22753  TE # 2 -analytics_team.te_migration_mtf_fno [1k]
+        queries/2026-05-26__22753__te-2--analytics-teamte-migration-mtf-fno-1k.sql
+
+ 22752  TE # 1 - analytics_team.te_migration_only_cash_no_mtf_no_fno
+        queries/2026-05-26__22752__te-1---analytics-teamte-migration-only-cash-no-mtf-no-fno.sql
+
+ 22760  analytics_team.NCRP_Rejection_Report ( with fms left join )
+        queries/2026-05-26__22760__analytics-teamncrp-rejection-report-with-fms-left-join.sql
+
+ 22754  TE 3# req
+        queries/2026-05-26__22754__te-3-req.sql
+

@@ -1,0 +1,6 @@
+# Queries updated on 2026-06-13
+# Count: 1
+
+ 23072  Esign To traded  close funnel
+        queries/2026-06-13__23072__esign-to-traded-close-funnel.sql
+

@@ -1,0 +1,1 @@
+../../queries/2026-02-13__21047__mandate-analysis-mom.sql

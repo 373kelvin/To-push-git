@@ -1,0 +1,1 @@
+../../queries/2026-04-06__21795__redshift-2nd-april-dbotrade1-c-view.sql

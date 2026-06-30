@@ -1,0 +1,522 @@
+# AWS Scheduled queries — full list from console (no search filter)
+# synced: 2026-06-30 03:32:11
+# total: 173
+
+QS-analytics-prod-bi-Appflyers_event_user_wise
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Appflyers_event_user_wise
+
+QS-analytics-prod-bi-CRITICAL_TABLE_ob_data_prep_LK1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-CRITICAL_TABLE_ob_data_prep_LK1
+
+QS-analytics-prod-bi-Channel_Wise_User_Base
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Channel_Wise_User_Base
+
+QS-analytics-prod-bi-Channel_wise_user_base
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Channel_wise_user_base
+
+QS-analytics-prod-bi-Daily_AUM_8AM
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Daily_AUM_8AM
+
+QS-analytics-prod-bi-Delete_idle_connections_redshift
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Delete_idle_connections_redshift
+
+QS-analytics-prod-bi-Demo1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Demo1
+
+QS-analytics-prod-bi-Ever_traded_users
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Ever_traded_users
+
+QS-analytics-prod-bi-Finance_Retention_Cohort-Step-1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Finance_Retention_Cohort-Step-1
+
+QS-analytics-prod-bi-Finance_Retention_Query2_Cohort-Step-1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Finance_Retention_Query2_Cohort-Step-1
+
+QS-analytics-prod-bi-Finance_retention_cohort_Overall-Step-2
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Finance_retention_cohort_Overall-Step-2
+
+QS-analytics-prod-bi-HNI_Table
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-HNI_Table
+
+QS-analytics-prod-bi-IPO_mandate_approval_pending
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-IPO_mandate_approval_pending
+
+QS-analytics-prod-bi-Increment_query_check_brok_daily_v2_PRT
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Increment_query_check_brok_daily_v2_PRT
+
+QS-analytics-prod-bi-Incremental-channel_new_attribution
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Incremental-channel_new_attribution
+
+QS-analytics-prod-bi-M0_Activation_for_central_team
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-M0_Activation_for_central_team
+
+QS-analytics-prod-bi-MTF_LMTD_VS_MTD
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-MTF_LMTD_VS_MTD
+
+QS-analytics-prod-bi-MoneyControl
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-MoneyControl
+
+QS-analytics-prod-bi-NBU_data_A-B-C-D_buckets_basis
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-NBU_data_A-B-C-D_buckets_basis
+
+QS-analytics-prod-bi-Onboarding_Table
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Onboarding_Table
+
+QS-analytics-prod-bi-Overall-Channels_split-Step-3
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Overall-Channels_split-Step-3
+
+QS-analytics-prod-bi-PML_Daily_Transacting_User_Daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-PML_Daily_Transacting_User_Daily
+
+QS-analytics-prod-bi-PML_Turnover_Daily_at_1205AM
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-PML_Turnover_Daily_at_1205AM
+
+QS-analytics-prod-bi-Scyllaunload
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Scyllaunload
+
+QS-analytics-prod-bi-UWO_test
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-UWO_test
+
+QS-analytics-prod-bi-User_Wise_Onboarding
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-User_Wise_Onboarding
+
+QS-analytics-prod-bi-Users
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-Users
+
+QS-analytics-prod-bi-affiliate_mom_rm_change
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-affiliate_mom_rm_change
+
+QS-analytics-prod-bi-affiliate_mom_rm_change_new
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-affiliate_mom_rm_change_new
+
+QS-analytics-prod-bi-affiliate_onboarding_details
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-affiliate_onboarding_details
+
+QS-analytics-prod-bi-alter_sort_keys
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-alter_sort_keys
+
+QS-analytics-prod-bi-amo_pending_orders_t_value
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-amo_pending_orders_t_value
+
+QS-analytics-prod-bi-analytics-prod-bi-MF_IR_users
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-MF_IR_users
+
+QS-analytics-prod-bi-analytics-prod-bi-amo_pending_dod
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-amo_pending_dod
+
+QS-analytics-prod-bi-analytics-prod-bi-amo_pending_orders
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-amo_pending_orders
+
+QS-analytics-prod-bi-analytics-prod-bi-ipo_appiled_today
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-ipo_appiled_today
+
+QS-analytics-prod-bi-analytics-prod-bi-ipo_mandate
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-ipo_mandate
+
+QS-analytics-prod-bi-analytics-prod-bi-mtf_lifetime
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-mtf_lifetime
+
+QS-analytics-prod-bi-analytics-prod-bi-pledged_today
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-pledged_today
+
+QS-analytics-prod-bi-analytics-prod-bi-pmla102cohort
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-pmla102cohort
+
+QS-analytics-prod-bi-analytics-prod-bi-sip_order_today
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-sip_order_today
+
+QS-analytics-prod-bi-analytics-prod-bi-sip_orders_due
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-sip_orders_due
+
+QS-analytics-prod-bi-analytics-prod-bi-userWiseAumD-insert
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-userWiseAumD-insert
+
+QS-analytics-prod-bi-analytics-prod-bi-verified_user_count
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics-prod-bi-verified_user_count
+
+QS-analytics-prod-bi-analytics_gold.mf_amc_since_2025
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_gold.mf_amc_since_2025
+
+QS-analytics-prod-bi-analytics_team.now
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.now
+
+QS-analytics-prod-bi-analytics_team.ob_data_prep2.3
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.ob_data_prep2.3
+
+QS-analytics-prod-bi-analytics_team.pml_tier_day_on_day
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.pml_tier_day_on_day
+
+QS-analytics-prod-bi-analytics_team.portfolio_team_cm_base
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.portfolio_team_cm_base
+
+QS-analytics-prod-bi-analytics_team.portfolio_team_pm_base
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.portfolio_team_pm_base
+
+QS-analytics-prod-bi-analytics_team.prt_rms_portfolio_delta
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-analytics_team.prt_rms_portfolio_delta
+
+QS-analytics-prod-bi-brokerage_daily_sat_and_sun
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-brokerage_daily_sat_and_sun
+
+QS-analytics-prod-bi-cancelled_mf_sip_3_days
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-cancelled_mf_sip_3_days
+
+QS-analytics-prod-bi-cash_ir_active_base-append
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-cash_ir_active_base-append
+
+QS-analytics-prod-bi-cash_ir_active_base-cleanup
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-cash_ir_active_base-cleanup
+
+QS-analytics-prod-bi-cash_ir_active_main_app_base
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-cash_ir_active_main_app_base
+
+QS-analytics-prod-bi-cash_ir_active_visited_90d_base
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-cash_ir_active_visited_90d_base
+
+QS-analytics-prod-bi-daily_mis_mtf_slab
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-daily_mis_mtf_slab
+
+QS-analytics-prod-bi-dormancy_base_snapshot
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-dormancy_base_snapshot
+
+QS-analytics-prod-bi-entity_master_alter_columns
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-entity_master_alter_columns
+
+QS-analytics-prod-bi-eq_fo_ever_traded_base-append
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-eq_fo_ever_traded_base-append
+
+QS-analytics-prod-bi-eq_fo_ever_traded_base-cleanup
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-eq_fo_ever_traded_base-cleanup
+
+QS-analytics-prod-bi-equity_onboarding_1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-equity_onboarding_1
+
+QS-analytics-prod-bi-ever_traded_behaviour4_part1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ever_traded_behaviour4_part1
+
+QS-analytics-prod-bi-ever_traded_summery_new_v3
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ever_traded_summery_new_v3
+
+QS-analytics-prod-bi-ever_traded_users_behavoiour4_app_ver
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ever_traded_users_behavoiour4_app_ver
+
+QS-analytics-prod-bi-extend_final
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-extend_final
+
+QS-analytics-prod-bi-final_category_bucket
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-final_category_bucket
+
+QS-analytics-prod-bi-finance-Only_Cash-All_channels_step-4
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Only_Cash-All_channels_step-4
+
+QS-analytics-prod-bi-finance-Only_Cash-Channels_split-Step-5
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Only_Cash-Channels_split-Step-5
+
+QS-analytics-prod-bi-finance-Only_FNO-All_channels-Step-6
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Only_FNO-All_channels-Step-6
+
+QS-analytics-prod-bi-finance-Only_FNO-Channels_split-Step-7
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Only_FNO-Channels_split-Step-7
+
+QS-analytics-prod-bi-finance-Premium_All_channels-Step-8
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Premium_All_channels-Step-8
+
+QS-analytics-prod-bi-finance-Premium_Channels_split-Step-9
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-finance-Premium_Channels_split-Step-9
+
+QS-analytics-prod-bi-finance_cohorts_info_temp
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-finance_cohorts_info_temp
+
+QS-analytics-prod-bi-finance_retention_cohort-Premium-Step-5
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-finance_retention_cohort-Premium-Step-5
+
+QS-analytics-prod-bi-fno_kpi_table
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-fno_kpi_table
+
+QS-analytics-prod-bi-ibl_user_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ibl_user_daily
+
+QS-analytics-prod-bi-ibl_users
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ibl_users
+
+QS-analytics-prod-bi-in_funnel_main_app_base
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-in_funnel_main_app_base
+
+QS-analytics-prod-bi-ir_ready_last_visited_platform
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ir_ready_last_visited_platform
+
+QS-analytics-prod-bi-ir_user_platform_info
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ir_user_platform_info
+
+QS-analytics-prod-bi-m0_dod_closed_funnel
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-m0_dod_closed_funnel
+
+QS-analytics-prod-bi-m0_dod_open_funnel
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-m0_dod_open_funnel
+
+QS-analytics-prod-bi-m0_m3_last_traded_platform_mini_users
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-m0_m3_last_traded_platform_mini_users
+
+QS-analytics-prod-bi-m0_m3_users
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-m0_m3_users
+
+QS-analytics-prod-bi-metaql-mtf_silver_user_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-metaql-mtf_silver_user_monthly
+
+QS-analytics-prod-bi-mf_aum_and_brokerage
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_aum_and_brokerage
+
+QS-analytics-prod-bi-mf_gold_kpi_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_kpi_daily
+
+QS-analytics-prod-bi-mf_gold_kpi_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_kpi_monthly
+
+QS-analytics-prod-bi-mf_gold_scheme_daily_v1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_scheme_daily_v1
+
+QS-analytics-prod-bi-mf_gold_scheme_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_scheme_monthly
+
+QS-analytics-prod-bi-mf_gold_user_dtu
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_user_dtu
+
+QS-analytics-prod-bi-mf_gold_user_mtu
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_gold_user_mtu
+
+QS-analytics-prod-bi-mf_intent_onboard_investment_status
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_intent_onboard_investment_status
+
+QS-analytics-prod-bi-mf_isin_since_2025
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_isin_since_2025
+
+QS-analytics-prod-bi-mf_scheme_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_scheme_monthly
+
+QS-analytics-prod-bi-mf_scheme_since_2025
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_scheme_since_2025
+
+QS-analytics-prod-bi-mf_scheme_till_date
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_scheme_till_date
+
+QS-analytics-prod-bi-mf_score
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_score
+
+QS-analytics-prod-bi-mf_silver_isin_amc_code
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_silver_isin_amc_code
+
+QS-analytics-prod-bi-mf_silver_user_isin_aum
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_silver_user_isin_aum
+
+QS-analytics-prod-bi-mf_silver_users_txns
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_silver_users_txns
+
+QS-analytics-prod-bi-mf_sip_bifurcation_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_sip_bifurcation_daily
+
+QS-analytics-prod-bi-mf_sip_bifurcation_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_sip_bifurcation_monthly
+
+QS-analytics-prod-bi-mf_transaction_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_transaction_daily
+
+QS-analytics-prod-bi-mf_transaction_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_transaction_monthly
+
+QS-analytics-prod-bi-mf_user_sip_milestone_tracker
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mf_user_sip_milestone_tracker
+
+QS-analytics-prod-bi-mis_data_prep
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mis_data_prep
+
+QS-analytics-prod-bi-monthly_mtf_comparison
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-monthly_mtf_comparison
+
+QS-analytics-prod-bi-mtf_exec_db1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mtf_exec_db1
+
+QS-analytics-prod-bi-mv_ever_traded_users_behaviour_main
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mv_ever_traded_users_behaviour_main
+
+QS-analytics-prod-bi-mv_user_sip_details
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mv_user_sip_details
+
+QS-analytics-prod-bi-mv_user_sip_details_1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-mv_user_sip_details_1
+
+QS-analytics-prod-bi-notif_engine_ir_active_visited90days
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-notif_engine_ir_active_visited90days
+
+QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_fi_v1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_fi_v1
+
+QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1
+
+QS-analytics-prod-bi-ob_data_prep_test_with_workflow_lk2
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-ob_data_prep_test_with_workflow_lk2
+
+QS-analytics-prod-bi-onboarding_funnel_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-onboarding_funnel_daily
+
+QS-analytics-prod-bi-onboarding_funnel_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-onboarding_funnel_monthly
+
+QS-analytics-prod-bi-onboarding_user_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-onboarding_user_monthly
+
+QS-analytics-prod-bi-orderpad-drop-off-campaign
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-orderpad-drop-off-campaign
+
+QS-analytics-prod-bi-orders_cte_for_mtf_exec
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-orders_cte_for_mtf_exec
+
+QS-analytics-prod-bi-overall_mis_open_close_funnel
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-overall_mis_open_close_funnel
+
+QS-analytics-prod-bi-overall_mis_revenue_dashboard
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-overall_mis_revenue_dashboard
+
+QS-analytics-prod-bi-pml_product_orders_brokerage_table
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-pml_product_orders_brokerage_table
+
+QS-analytics-prod-bi-pml_product_orders_brokerage_table_v1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-pml_product_orders_brokerage_table_v1
+
+QS-analytics-prod-bi-pml_product_orders_brokerage_table_v2
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-pml_product_orders_brokerage_table_v2
+
+QS-analytics-prod-bi-prt_28_may_ob_data_prep_workflow_lk1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-prt_28_may_ob_data_prep_workflow_lk1
+
+QS-analytics-prod-bi-prt_check_user_wise_brokerage_daily_v2_
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-prt_check_user_wise_brokerage_daily_v2_
+
+QS-analytics-prod-bi-refresh_finance_cohorts_info_devansh
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-refresh_finance_cohorts_info_devansh
+
+QS-analytics-prod-bi-rs_omne_latest_order_cash_fno
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-rs_omne_latest_order_cash_fno
+
+QS-analytics-prod-bi-scheduled-query-notifcation-test-Raj
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-scheduled-query-notifcation-test-Raj
+
+QS-analytics-prod-bi-segment_wise_bkg
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-segment_wise_bkg
+
+QS-analytics-prod-bi-silver_mf_silver_user_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-silver_mf_silver_user_daily
+
+QS-analytics-prod-bi-silver_mf_silver_user_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-silver_mf_silver_user_monthly
+
+QS-analytics-prod-bi-stg_retention
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-stg_retention
+
+QS-analytics-prod-bi-table_creation_ultra-traders
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-table_creation_ultra-traders
+
+QS-analytics-prod-bi-table_creation_ultra_traders
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-table_creation_ultra_traders
+
+QS-analytics-prod-bi-tbl_au_eq_kpi_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_eq_kpi_daily
+
+QS-analytics-prod-bi-tbl_au_eq_kpi_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_eq_kpi_monthly
+
+QS-analytics-prod-bi-tbl_au_fno_kpi_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_fno_kpi_daily
+
+QS-analytics-prod-bi-tbl_au_fno_kpi_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_fno_kpi_monthly
+
+QS-analytics-prod-bi-tbl_au_mtf_kpi_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_mtf_kpi_daily
+
+QS-analytics-prod-bi-tbl_au_mtf_kpi_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_mtf_kpi_monthly
+
+QS-analytics-prod-bi-tbl_au_t5_kpi_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_t5_kpi_daily
+
+QS-analytics-prod-bi-tbl_au_t5_kpi_monthly
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-tbl_au_t5_kpi_monthly
+
+QS-analytics-prod-bi-testing_SNS001
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-testing_SNS001
+
+QS-analytics-prod-bi-user_activity_summary
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_activity_summary
+
+QS-analytics-prod-bi-user_dpc_charges_history
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_dpc_charges_history
+
+QS-analytics-prod-bi-user_investment_portfolio_summary
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_investment_portfolio_summary
+
+QS-analytics-prod-bi-user_level_channel_New_Attribution
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_level_channel_New_Attribution
+
+QS-analytics-prod-bi-user_level_data_khusi
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_level_data_khusi
+
+QS-analytics-prod-bi-user_orders_and_brokerage_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_orders_and_brokerage_daily
+
+QS-analytics-prod-bi-user_trade_dates
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_trade_dates
+
+QS-analytics-prod-bi-user_wise_aum_ledger_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_aum_ledger_daily
+
+QS-analytics-prod-bi-user_wise_brokerage_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_brokerage_daily
+
+QS-analytics-prod-bi-user_wise_brokerage_daily_v2
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_brokerage_daily_v2
+
+QS-analytics-prod-bi-user_wise_brokerage_daily_v3
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_brokerage_daily_v3
+
+QS-analytics-prod-bi-user_wise_onboarding_part_1
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_onboarding_part_1
+
+QS-analytics-prod-bi-user_wise_onboarding_part_2
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_onboarding_part_2
+
+QS-analytics-prod-bi-user_wise_onboarding_part_3
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_onboarding_part_3
+
+QS-analytics-prod-bi-user_wise_orders_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_orders_daily
+
+QS-analytics-prod-bi-user_wise_orders_daily_v2
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_orders_daily_v2
+
+QS-analytics-prod-bi-user_wise_ppc_daily
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_ppc_daily
+
+QS-analytics-prod-bi-user_wise_revenue_split
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-user_wise_revenue_split
+
+QS-analytics-prod-bi-v10_extend
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-v10_extend
+
+QS-analytics-prod-bi-v12_extend
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-v12_extend
+
+QS-analytics-prod-bi-v5_extended
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-v5_extended
+
+QS-analytics-prod-bi-vaccum_combined_trade_data
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-vaccum_combined_trade_data
+
+QS-analytics-prod-bi-vaccum_order_summary
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-vaccum_order_summary
+
+QS-analytics-prod-bi-vaccum_table_3am
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-vaccum_table_3am
+
+QS-analytics-prod-bi-vw_ob_funnel_data_workflow_pratham_2509
+  #/schedule-query-details?schedule=QS-analytics-prod-bi-vw_ob_funnel_data_workflow_pratham_2509

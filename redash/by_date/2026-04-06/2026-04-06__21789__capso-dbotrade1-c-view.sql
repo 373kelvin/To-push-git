@@ -1,0 +1,1 @@
+../../queries/2026-04-06__21789__capso-dbotrade1-c-view.sql

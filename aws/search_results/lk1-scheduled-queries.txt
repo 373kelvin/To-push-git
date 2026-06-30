@@ -1,0 +1,8 @@
+# Scheduled queries (193+) search: 'LK1'
+# UI: 4 match
+# Found: 4
+
+QS-analytic-9fbfb457-prt_ob_data_prep_temp_with_workflow_lk1_stg
+QS-analytics-prod-bi-CRITICAL_TABLE_ob_data_prep_LK1
+QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1
+QS-analytics-prod-bi-prt_28_may_ob_data_prep_workflow_lk1

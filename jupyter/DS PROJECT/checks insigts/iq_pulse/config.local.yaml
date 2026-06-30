@@ -1,0 +1,69 @@
+# Local/offline config — uses generated CSV from `gen-data`.
+# Run README quickstart with:  python -m iq_pulse.cli run --config config.local.yaml ...
+
+source:
+  kind: csv
+  csv_path: data/events.csv
+
+store:
+  path: iqpulse_state.db
+
+writeback:
+  enabled: false
+  schema: analytics_team
+  table: iqpulse_insights
+  csv_path: digests/iqpulse_insights.csv
+  data_source_id: 45
+  emit_sql: true
+
+metrics:
+  segment_dimensions: [sub_product, platform, main_product]
+
+baselines:
+  trailing_days: 56
+  min_history_days: 21
+  seasonality: weekday
+
+detectors:
+  anomaly:
+    enabled: true
+    z_threshold: 3.0
+    warn_z: 2.5
+    min_pct: 0.05
+  changepoint:
+    enabled: true
+    min_segment: 7
+    min_shift_pct: 0.12
+  trend:
+    enabled: true
+    min_weeks: 3
+    min_weekly_pct: 0.04
+  segment_shift:
+    enabled: true
+    top_k: 3
+  crosssell:
+    enabled: true
+    propensity_threshold: 0.65
+  churn:
+    enabled: true
+    inactivity_days: 30
+    risk_threshold: 0.6
+  driver:
+    enabled: true
+    min_abs_corr: 0.5
+
+ranking:
+  weights:
+    severity: 0.30
+    impact: 0.30
+    novelty: 0.20
+    confidence: 0.10
+    trust: 0.10
+  daily_top_n: 8
+  weekly_top_n: 12
+  monthly_top_n: 15
+
+economics:
+  avg_brokerage_per_order: 18.0
+  crosssell_ltv_uplift_inr: 2180
+  churn_ltv_inr: 1500

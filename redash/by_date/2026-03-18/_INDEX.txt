@@ -1,0 +1,27 @@
+# Queries updated on 2026-03-18
+# Count: 8
+
+ 21423  2.0 MOM SIP orders details with stock ES/ETF
+        queries/2026-03-18__21423__20-mom-sip-orders-details-with-stock-esetf.sql
+
+ 21418  MOM SIP order success fail against mandate
+        queries/2026-03-18__21418__mom-sip-order-success-fail-against-mandate.sql
+
+ 21473  Ir ini >  1sep , ir ready + 30d brok data
+        queries/2026-03-18__21473__ir-ini-1sep-ir-ready-30d-brok-data.sql
+
+ 21410  order_summary_sip ( better )
+        queries/2026-03-18__21410__order-summary-sip-better.sql
+
+ 21472  New Query
+        queries/2026-03-18__21472__new-query.sql
+
+ 21471  New Query
+        queries/2026-03-18__21471__new-query.sql
+
+ 21465  New Query
+        queries/2026-03-18__21465__new-query.sql
+
+ 21464  broko ini
+        queries/2026-03-18__21464__broko-ini.sql
+

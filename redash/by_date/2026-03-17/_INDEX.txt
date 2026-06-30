@@ -1,0 +1,27 @@
+# Queries updated on 2026-03-17
+# Count: 8
+
+ 21459  PNL data for specific user
+        queries/2026-03-17__21459__pnl-data-for-specific-user.sql
+
+ 21457  web monthly Brokerage & users 1.3v ( highly optimised )
+        queries/2026-03-17__21457__web-monthly-brokerage-users-13v-highly-optimised.sql
+
+ 21448  web monthly Brokerage & users
+        queries/2026-03-17__21448__web-monthly-brokerage-users.sql
+
+ 21453  web monthly Brokerage & users 1.2v ( highly optimised )
+        queries/2026-03-17__21453__web-monthly-brokerage-users-12v-highly-optimised.sql
+
+ 21446  web monthly orders & users 1.2v
+        queries/2026-03-17__21446__web-monthly-orders-users-12v.sql
+
+ 21445  New Query
+        queries/2026-03-17__21445__new-query.sql
+
+ 21443  Web Monthly Orders & users
+        queries/2026-03-17__21443__web-monthly-orders-users.sql
+
+ 21427  AOP achieved
+        queries/2026-03-17__21427__aop-achieved.sql
+

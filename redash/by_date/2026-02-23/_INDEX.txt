@@ -1,0 +1,21 @@
+# Queries updated on 2026-02-23
+# Count: 6
+
+ 21202  New Query
+        queries/2026-02-23__21202__new-query.sql
+
+ 21174  corr user retention for dec first trade
+        queries/2026-02-23__21174__corr-user-retention-for-dec-first-trade.sql
+
+ 21175  corr dec user details os & mf
+        queries/2026-02-23__21175__corr-dec-user-details-os-mf.sql
+
+ 21189  corr mf user existing in os
+        queries/2026-02-23__21189__corr-mf-user-existing-in-os.sql
+
+ 21177  CORR : first tradeDEC ,product-wise retention  for jan 2026
+        queries/2026-02-23__21177__corr-first-tradedec-product-wise-retention-for-jan-2026.sql
+
+ 21176  corr mf user not present in OS
+        queries/2026-02-23__21176__corr-mf-user-not-present-in-os.sql
+

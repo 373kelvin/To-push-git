@@ -1,0 +1,1 @@
+../../queries/2026-03-31__21707__user-activity-as-per-last-trade.sql

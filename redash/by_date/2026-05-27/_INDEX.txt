@@ -1,0 +1,15 @@
+# Queries updated on 2026-05-27
+# Count: 4
+
+ 22774  analytics_team.pml_product_brokerage_daily
+        queries/2026-05-27__22774__analytics-teampml-product-brokerage-daily.sql
+
+ 22773  analytics_team.pml_product_orders_daily ( PRT check )
+        queries/2026-05-27__22773__analytics-teampml-product-orders-daily-prt-check.sql
+
+ 22771  ob_data_prep_temp_with_workflow_lk1 (dt 27 may 26) AWS)
+        queries/2026-05-27__22771__ob-data-prep-temp-with-workflow-lk1-dt-27-may-26-aws.sql
+
+ 22770  analytics_team.user_wise_brokerage_daily_v2
+        queries/2026-05-27__22770__analytics-teamuser-wise-brokerage-daily-v2.sql
+

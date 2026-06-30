@@ -1,0 +1,31 @@
+{
+  "search_term": "LK1",
+  "ui_match_text": "4 match",
+  "searched_at": "2026-06-30 03:24:01",
+  "count": 4,
+  "names": [
+    "QS-analytic-9fbfb457-prt_ob_data_prep_temp_with_workflow_lk1_stg",
+    "QS-analytics-prod-bi-CRITICAL_TABLE_ob_data_prep_LK1",
+    "QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1",
+    "QS-analytics-prod-bi-prt_28_may_ob_data_prep_workflow_lk1"
+  ],
+  "results": [
+    {
+      "name": "QS-analytic-9fbfb457-prt_ob_data_prep_temp_with_workflow_lk1_stg",
+      "index": 1
+    },
+    {
+      "name": "QS-analytics-prod-bi-CRITICAL_TABLE_ob_data_prep_LK1",
+      "index": 2
+    },
+    {
+      "name": "QS-analytics-prod-bi-ob_data_prep_temp_with_workflow_lk1",
+      "index": 3
+    },
+    {
+      "name": "QS-analytics-prod-bi-prt_28_may_ob_data_prep_workflow_lk1",
+      "index": 4
+    }
+  ],
+  "note": "Search box = Scheduled queries (193+) panel only"
+}

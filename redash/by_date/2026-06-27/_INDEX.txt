@@ -1,0 +1,18 @@
+# Queries updated on 2026-06-27
+# Count: 5
+
+ 23420  LK1 Job Monitor — Status & Row Check
+        queries/2026-06-27__23420__lk1-job-monitor-status-row-check.sql
+
+ 23421  Auto-Refresh Test — Hourly Active Users Today
+        queries/2026-06-27__23421__auto-refresh-test-hourly-active-users-today.sql
+
+ 21463  PNL data for closed pos
+        queries/2026-06-27__21463__pnl-data-for-closed-pos.sql
+
+ 23414  LIVE DAU
+        queries/2026-06-27__23414__live-dau.sql
+
+ 23415  New Query
+        queries/2026-06-27__23415__new-query.sql
+

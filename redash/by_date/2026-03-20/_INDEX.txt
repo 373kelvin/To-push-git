@@ -1,0 +1,6 @@
+# Queries updated on 2026-03-20
+# Count: 1
+
+ 21520  missed brokerage for ir_ready> 1 sep 25
+        queries/2026-03-20__21520__missed-brokerage-for-ir-ready-1-sep-25.sql
+

@@ -1,0 +1,1 @@
+../../queries/2026-05-04__22241__ir-not-traded-ft.sql

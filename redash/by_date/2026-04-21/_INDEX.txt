@@ -1,0 +1,15 @@
+# Queries updated on 2026-04-21
+# Count: 4
+
+ 22098  LK based query added rekyc , dormant added
+        queries/2026-04-21__22098__lk-based-query-added-rekyc-dormant-added.sql
+
+ 22097  Return user
+        queries/2026-04-21__22097__return-user.sql
+
+ 22064  fo flag , dormancy , rekyc added
+        queries/2026-04-21__22064__fo-flag-dormancy-rekyc-added.sql
+
+ 22081  Post-Pledge Trades MTF, EQ, FO  Order, Brok
+        queries/2026-04-21__22081__post-pledge-trades-mtf-eq-fo-order-brok.sql
+

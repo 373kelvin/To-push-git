@@ -1,0 +1,250 @@
+PRATHAM JUPYTER SCRIPTS — AI navigation map
+==================================================
+Local root : /Users/prathamsumitchowdhury/Desktop/DATA_IQ_PULSE/PRATHAM JUPYTER SCRIPTS
+Remote root: https://jupyter-analytics.paytmmoney.com/tree/PRATHAM
+Built      : 2026-06-30 02:45:19
+Total files: 308
+
+How to navigate (same folder names as Jupyter):
+  1. Dashboard → tab 'Jupyter Scripts' → Folders view
+  2. CLI search: python3 search_scripts.py "keyword"
+  3. Read file : PRATHAM JUPYTER SCRIPTS/<local path from tree below>
+
+Top-level folders:
+  DS PROJECT/  (95 files)
+  automate/  (78 files)
+  internal sms/  (34 files)
+  Untitled Folder/  (25 files)
+  query runner/  (17 files)
+  ingestion/  (11 files)
+  deci deci rypt/  (10 files)
+  insights/  (8 files)
+  tsdb queires/  (6 files)
+  YYYYYYAAYYYYY/  (5 files)
+  chittara/  (4 files)
+  HEENA/  (3 files)
+  CHECK MARO/  (1 files)
+  Untitled.ipynb/  (1 files)
+  Untitled1.ipynb/  (1 files)
+  backup/  (1 files)
+  experiment/  (1 files)
+  grapcookie testing .ipynb/  (1 files)
+  i.txt/  (1 files)
+  router_pm-feb-rml_adjusted_bct.csv/  (1 files)
+  router_pmotp-feb-rml.csv/  (1 files)
+  router_pmotp-feb-rml_adjusted.csv/  (1 files)
+  router_pmotp-feb-rml_adjusted_bct.csv/  (1 files)
+  superset_cookies.pkl/  (1 files)
+
+Full tree (notebooks + python highlighted):
+automate/  [1 files, 3 subfolders]
+  • vishal_t-1_campaign_data.ipynb  (notebook) → automate/vishal_t-1_campaign_data.ipynb
+  inder/  [3 files, 1 subfolders]
+    • brok order auto.ipynb  (notebook) → automate/inder/brok order auto.ipynb
+    • Untitled.ipynb  (notebook) → automate/inder/Untitled.ipynb
+    29_May_to_29_May/  [4 files, 0 subfolders]
+  isin /  [7 files, 0 subfolders]
+    • nse_slow_price.ipynb  (notebook) → automate/isin /nse_slow_price.ipynb
+    • Untitled.ipynb  (notebook) → automate/isin /Untitled.ipynb
+    • Untitled1.ipynb  (notebook) → automate/isin /Untitled1.ipynb
+    • Untitled2.ipynb  (notebook) → automate/isin /Untitled2.ipynb
+  VSH TEAM/  [5 files, 5 subfolders]
+    • ORDER_BROK_UTM_CLICK_DATA.ipynb  (notebook) → automate/VSH TEAM/ORDER_BROK_UTM_CLICK_DATA.ipynb
+    • vishal_t-1_campaign_data.ipynb  (notebook) → automate/VSH TEAM/vishal_t-1_campaign_data.ipynb
+    01_Jun/  [7 files, 0 subfolders]
+    29_May/  [7 files, 0 subfolders]
+    31_May/  [7 files, 0 subfolders]
+    testing '/  [5 files, 1 subfolders]
+      • 17_JUN_EBU_BASE_PRICE_MAPPING_&TOP2.ipynb  (notebook) → automate/VSH TEAM/testing '/17_JUN_EBU_BASE_PRICE_MAPPING_&TOP2.ipynb
+      • isin_live_price_fetch.ipynb  (notebook) → automate/VSH TEAM/testing '/isin_live_price_fetch.ipynb
+      • user_profit_nudging.ipynb  (notebook) → automate/VSH TEAM/testing '/user_profit_nudging.ipynb
+      moretesting script live /  [5 files, 2 subfolders]
+        • EBU_BASE_PRICE_MAPPING_&TOP2.ipynb  (notebook) → automate/VSH TEAM/testing '/moretesting script live /EBU_BASE_PRICE_MAPPING_&TOP2.ipynb
+        • live_price_fetch.ipynb  (notebook) → automate/VSH TEAM/testing '/moretesting script live /live_price_fetch.ipynb
+        EBU DATA for VISHAL TEAM/  [0 files, 1 subfolders]
+          16 JUN 2026/  [2 files, 0 subfolders]
+        IT WORKS BUT FLAWED /  [5 files, 0 subfolders]
+          • ebu_data_.ipynb  (notebook) → automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_data_.ipynb
+          • live_price_fetch.ipynb  (notebook) → automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /live_price_fetch.ipynb
+    VERY MAJOR AUTOMATING/  [2 files, 3 subfolders]
+      • WhatsApp_Campaign_Pipeline_v2.ipynb  (notebook) → automate/VSH TEAM/VERY MAJOR AUTOMATING/WhatsApp_Campaign_Pipeline_v2.ipynb
+      19 Jun 2026/  [4 files, 0 subfolders]
+        • WhatsApp_Campaign_Pipeline_v2.ipynb  (notebook) → automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/WhatsApp_Campaign_Pipeline_v2.ipynb
+      back up 2 /  [4 files, 0 subfolders]
+      BACKUP/  [6 files, 1 subfolders]
+        • WhatsApp_Campaign_Pipeline.ipynb  (notebook) → automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/WhatsApp_Campaign_Pipeline.ipynb
+        19 Jun 2026/  [4 files, 0 subfolders]
+          • WhatsApp_Campaign_Pipeline.ipynb  (notebook) → automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/WhatsApp_Campaign_Pipeline.ipynb
+backup/  [1 files, 0 subfolders]
+  • snap shot.ipynb  (notebook) → backup/snap shot.ipynb
+CHECK MARO/  [1 files, 0 subfolders]
+  • Untitled.ipynb  (notebook) → CHECK MARO/Untitled.ipynb
+chittara/  [4 files, 0 subfolders]
+  • user_ucc.ipynb  (notebook) → chittara/user_ucc.ipynb
+deci deci rypt/  [6 files, 1 subfolders]
+  • newDECIRYPTO.ipynb  (notebook) → deci deci rypt/newDECIRYPTO.ipynb
+  • Untitled.ipynb  (notebook) → deci deci rypt/Untitled.ipynb
+  Untitled Folder/  [4 files, 0 subfolders]
+DS PROJECT/  [0 files, 2 subfolders]
+  checks insigts/  [4 files, 2 subfolders]
+    • Untitled.ipynb  (notebook) → DS PROJECT/checks insigts/Untitled.ipynb
+    • Untitled1.ipynb  (notebook) → DS PROJECT/checks insigts/Untitled1.ipynb
+    iq_pulse/  [7 files, 2 subfolders]
+      data/  [2 files, 0 subfolders]
+      iq_pulse/  [5 files, 5 subfolders]
+        • __init__.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/__init__.py
+        • cli.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/cli.py
+        • config.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/config.py
+        • engine.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/engine.py
+        • writeback.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/writeback.py
+        data/  [4 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/__init__.py
+          • schema.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/schema.py
+          • sources.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/sources.py
+          • synth.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/synth.py
+        detectors/  [11 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/__init__.py
+          • anomaly.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/anomaly.py
+          • base.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/base.py
+          • changepoint.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/changepoint.py
+          • churn.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/churn.py
+          • crosssell.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/crosssell.py
+          • driver.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/driver.py
+          • features.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/features.py
+          • segment_shift.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/segment_shift.py
+          • trend.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/trend.py
+          • util.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/util.py
+        insights/  [5 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/__init__.py
+          • model.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/model.py
+          • ranker.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/ranker.py
+          • render.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/render.py
+          • store.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/store.py
+        learning/  [3 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/__init__.py
+          • baselines.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/baselines.py
+          • drift.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/drift.py
+        metrics/  [3 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/__init__.py
+          • builder.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/builder.py
+          • catalog.py  (python) → DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/catalog.py
+    jupyter/  [3 files, 0 subfolders]
+      • iq_pulse_run.ipynb  (notebook) → DS PROJECT/checks insigts/jupyter/iq_pulse_run.ipynb
+  TTTRRRAAASSSHHHH/  [8 files, 1 subfolders]
+    • Untitled.ipynb  (notebook) → DS PROJECT/TTTRRRAAASSSHHHH/Untitled.ipynb
+    iq_pulse/  [6 files, 3 subfolders]
+      • iq_pulse_demo.ipynb  (notebook) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse_demo.ipynb
+      data/  [1 files, 0 subfolders]
+      digests/  [2 files, 0 subfolders]
+      iq_pulse/  [5 files, 5 subfolders]
+        • __init__.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/__init__.py
+        • cli.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/cli.py
+        • config.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/config.py
+        • engine.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/engine.py
+        • writeback.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/writeback.py
+        data/  [4 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/__init__.py
+          • schema.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/schema.py
+          • sources.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/sources.py
+          • synth.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/synth.py
+        detectors/  [11 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/__init__.py
+          • anomaly.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/anomaly.py
+          • base.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/base.py
+          • changepoint.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/changepoint.py
+          • churn.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/churn.py
+          • crosssell.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/crosssell.py
+          • driver.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/driver.py
+          • features.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/features.py
+          • segment_shift.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/segment_shift.py
+          • trend.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/trend.py
+          • util.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/util.py
+        insights/  [5 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/__init__.py
+          • model.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/model.py
+          • ranker.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/ranker.py
+          • render.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/render.py
+          • store.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/store.py
+        learning/  [3 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/__init__.py
+          • baselines.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/baselines.py
+          • drift.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/drift.py
+        metrics/  [3 files, 0 subfolders]
+          • __init__.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/__init__.py
+          • builder.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/builder.py
+          • catalog.py  (python) → DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/catalog.py
+experiment/  [1 files, 0 subfolders]
+  • Untitled.ipynb  (notebook) → experiment/Untitled.ipynb
+HEENA/  [3 files, 0 subfolders]
+  • Untitled.ipynb  (notebook) → HEENA/Untitled.ipynb
+ingestion/  [0 files, 2 subfolders]
+  ra 4 jun/  [10 files, 0 subfolders]
+    • neerajRAingest.ipynb  (notebook) → ingestion/ra 4 jun/neerajRAingest.ipynb
+    • new1improved.ipynb  (notebook) → ingestion/ra 4 jun/new1improved.ipynb
+  vsh ingestion/  [1 files, 0 subfolders]
+    • Untitled.ipynb  (notebook) → ingestion/vsh ingestion/Untitled.ipynb
+insights/  [5 files, 2 subfolders]
+  • order_brok_niftylive_insight.ipynb  (notebook) → insights/order_brok_niftylive_insight.ipynb
+  • order_brok_niftylive_insight.py  (python) → insights/order_brok_niftylive_insight.py
+  • Untitled.ipynb  (notebook) → insights/Untitled.ipynb
+  • user_and_order.ipynb  (notebook) → insights/user_and_order.ipynb
+  • userplusorder_insights.ipynb  (notebook) → insights/userplusorder_insights.ipynb
+  logs/  [1 files, 0 subfolders]
+  spript devide/  [2 files, 0 subfolders]
+    • market_snapshot.ipynb  (notebook) → insights/spript devide/market_snapshot.ipynb
+    • order_userd_d0_d1_d7_insight.ipynb  (notebook) → insights/spript devide/order_userd_d0_d1_d7_insight.ipynb
+internal sms/  [1 files, 3 subfolders]
+  • Untitled.ipynb  (notebook) → internal sms/Untitled.ipynb
+  airtel/  [3 files, 0 subfolders]
+    • airtel_adjusted.ipynb  (notebook) → internal sms/airtel/airtel_adjusted.ipynb
+    • airtel_file_validation.ipynb  (notebook) → internal sms/airtel/airtel_file_validation.ipynb
+    • sms_AIRTEL_file_check_validate_generator.ipynb  (notebook) → internal sms/airtel/sms_AIRTEL_file_check_validate_generator.ipynb
+  checking_testing /  [1 files, 3 subfolders]
+    • sms_recon_merge (1).ipynb  (notebook) → internal sms/checking_testing /sms_recon_merge (1).ipynb
+    apr26/  [6 files, 1 subfolders]
+      adjusted/  [1 files, 0 subfolders]
+    back uo/  [2 files, 0 subfolders]
+      • sms_recon_merge (1).ipynb  (notebook) → internal sms/checking_testing /back uo/sms_recon_merge (1).ipynb
+      • sms_recon_merge.ipynb  (notebook) → internal sms/checking_testing /back uo/sms_recon_merge.ipynb
+    Untitled Folder/  [2 files, 0 subfolders]
+      • sms_route_file_check_validate_merge_adjust_generator.ipynb  (notebook) → internal sms/checking_testing /Untitled Folder/sms_route_file_check_validate_merge_adjust_generator.ipynb
+  route/  [5 files, 4 subfolders]
+    • old_formate_for_frb_and _before.ipynb  (notebook) → internal sms/route/old_formate_for_frb_and _before.ipynb
+    • sms_route_file_check_validate_merge_adjust_generator.ipynb  (notebook) → internal sms/route/sms_route_file_check_validate_merge_adjust_generator.ipynb
+    • Untitled.ipynb  (notebook) → internal sms/route/Untitled.ipynb
+    apr26/  [3 files, 1 subfolders]
+      adjusted/  [1 files, 0 subfolders]
+    junk/  [1 files, 0 subfolders]
+    mar 26/  [3 files, 1 subfolders]
+      • Untitled.ipynb  (notebook) → internal sms/route/mar 26/Untitled.ipynb
+      adjusted/  [2 files, 0 subfolders]
+    may26/  [1 files, 1 subfolders]
+      adjusted/  [2 files, 0 subfolders]
+query runner/  [13 files, 1 subfolders]
+  • query_download.ipynb  (notebook) → query runner/query_download.ipynb
+  • query_runner.py  (python) → query runner/query_runner.py
+  • user-id_wise.ipynb  (notebook) → query runner/user-id_wise.ipynb
+  user_id/  [2 files, 1 subfolders]
+    • user-id.ipynb  (notebook) → query runner/user_id/user-id.ipynb
+    output/  [2 files, 0 subfolders]
+tsdb queires/  [6 files, 0 subfolders]
+  • PDP.ipynb  (notebook) → tsdb queires/PDP.ipynb
+  • pdp_altbase_insert.ipynb  (notebook) → tsdb queires/pdp_altbase_insert.ipynb
+  • Untitled.ipynb  (notebook) → tsdb queires/Untitled.ipynb
+  • Untitled1.ipynb  (notebook) → tsdb queires/Untitled1.ipynb
+Untitled Folder/  [10 files, 1 subfolders]
+  • Untitled.ipynb  (notebook) → Untitled Folder/Untitled.ipynb
+  • Untitled1.ipynb  (notebook) → Untitled Folder/Untitled1.ipynb
+  • Untitled2.ipynb  (notebook) → Untitled Folder/Untitled2.ipynb
+  vishal/  [6 files, 3 subfolders]
+    • BOID_UCC.ipynb  (notebook) → Untitled Folder/vishal/BOID_UCC.ipynb
+    • enc_decr_file division.ipynb  (notebook) → Untitled Folder/vishal/enc_decr_file division.ipynb
+    • Untitled.ipynb  (notebook) → Untitled Folder/vishal/Untitled.ipynb
+    back up/  [3 files, 0 subfolders]
+    csv/  [3 files, 0 subfolders]
+    excel/  [3 files, 0 subfolders]
+YYYYYYAAYYYYY/  [3 files, 1 subfolders]
+  • ORDER_BROK_UTM_CLICK_DATA-Copy1.ipynb  (notebook) → YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA-Copy1.ipynb
+  • ORDER_BROK_UTM_CLICK_DATA.ipynb  (notebook) → YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA.ipynb
+  • Untitled.ipynb  (notebook) → YYYYYYAAYYYYY/Untitled.ipynb
+  27_May/  [2 files, 0 subfolders]

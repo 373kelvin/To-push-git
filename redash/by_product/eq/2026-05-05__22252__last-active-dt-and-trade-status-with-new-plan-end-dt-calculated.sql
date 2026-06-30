@@ -1,0 +1,1 @@
+../../queries/2026-05-05__22252__last-active-dt-and-trade-status-with-new-plan-end-dt-calculated.sql

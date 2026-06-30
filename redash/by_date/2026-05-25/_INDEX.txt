@@ -1,0 +1,21 @@
+# Queries updated on 2026-05-25
+# Count: 6
+
+ 22742  PRT LIVE DAU METRIC ( funnel count )
+        queries/2026-05-25__22742__prt-live-dau-metric-funnel-count.sql
+
+ 22740  New Query
+        queries/2026-05-25__22740__new-query.sql
+
+ 22581  LIVE DAU (PRT )
+        queries/2026-05-25__22581__live-dau-prt.sql
+
+ 22735  Ucc is generated in Oct'25 to Mar'26 but IR not active
+        queries/2026-05-25__22735__ucc-is-generated-in-oct25-to-mar26-but-ir-not-active.sql
+
+ 22709  PRO MAX ETF bifuracte
+        queries/2026-05-25__22709__pro-max-etf-bifuracte.sql
+
+ 22540  DAU METRICS 2
+        queries/2026-05-25__22540__dau-metrics-2.sql
+

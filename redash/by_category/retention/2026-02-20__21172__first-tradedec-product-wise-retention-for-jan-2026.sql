@@ -1,0 +1,1 @@
+../../queries/2026-02-20__21172__first-tradedec-product-wise-retention-for-jan-2026.sql

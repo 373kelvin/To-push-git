@@ -1,0 +1,1 @@
+../../queries/2026-04-07__21781__stock-sip-autopay-4-table-join.sql

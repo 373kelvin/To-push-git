@@ -1,0 +1,9 @@
+# Queries updated on 2026-06-03
+# Count: 2
+
+ 22871  LIST of accepted tnc ( NOV 25 to MAR 26 )
+        queries/2026-06-03__22871__list-of-accepted-tnc-nov-25-to-mar-26.sql
+
+ 22862  MTF winback (in processs)
+        queries/2026-06-03__22862__mtf-winback-in-processs.sql
+

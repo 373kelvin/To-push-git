@@ -1,0 +1,6 @@
+# Queries updated on 2026-04-08
+# Count: 1
+
+ 21305  2.0 ebu_base v4 final cld , gg result with last trade of ( MW)till 2020
+        queries/2026-04-08__21305__20-ebu-base-v4-final-cld-gg-result-with-last-trade-of-mwtill-2020.sql
+

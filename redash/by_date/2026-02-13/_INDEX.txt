@@ -1,0 +1,12 @@
+# Queries updated on 2026-02-13
+# Count: 3
+
+ 21047  Mandate Analysis MOM
+        queries/2026-02-13__21047__mandate-analysis-mom.sql
+
+ 21046  Mandate Analysis  DOD
+        queries/2026-02-13__21046__mandate-analysis-dod.sql
+
+ 21071  New Query
+        queries/2026-02-13__21071__new-query.sql
+

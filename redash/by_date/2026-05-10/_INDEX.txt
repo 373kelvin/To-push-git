@@ -1,0 +1,21 @@
+# Queries updated on 2026-05-10
+# Count: 6
+
+ 22349  New Query
+        queries/2026-05-10__22349__new-query.sql
+
+ 22346  MTF Brokerage , Interest DOD
+        queries/2026-05-10__22346__mtf-brokerage-interest-dod.sql
+
+ 22340  MTF USER RETENTION
+        queries/2026-05-10__22340__mtf-user-retention.sql
+
+ 22344  mtf montly user all details ( interest , brok , orders , TO , FA , booksize )
+        queries/2026-05-10__22344__mtf-montly-user-all-details-interest-brok-orders-to-fa-booksize.sql
+
+ 22343  New Query
+        queries/2026-05-10__22343__new-query.sql
+
+ 22341  New Query
+        queries/2026-05-10__22341__new-query.sql
+

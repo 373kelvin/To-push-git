@@ -1,0 +1,42 @@
+# Queries updated on 2026-05-11
+# Count: 13
+
+ 22382  Live dashboard  user journey and trade
+        queries/2026-05-11__22382__live-dashboard-user-journey-and-trade.sql
+
+ 22381  New Query
+        queries/2026-05-11__22381__new-query.sql
+
+ 22342  DOD MTF Activity
+        queries/2026-05-11__22342__dod-mtf-activity.sql
+
+ 22358  User wise AUM & Frequency bucket
+        queries/2026-05-11__22358__user-wise-aum-frequency-bucket.sql
+
+ 22356  New Query
+        queries/2026-05-11__22356__new-query.sql
+
+ 22355  New Query
+        queries/2026-05-11__22355__new-query.sql
+
+ 22354  MOM MTF new , reactivated , stopped users
+        queries/2026-05-11__22354__mom-mtf-new-reactivated-stopped-users.sql
+
+ 22348  DOD MTF new , reactivated , stopped users
+        queries/2026-05-11__22348__dod-mtf-new-reactivated-stopped-users.sql
+
+ 22352  Copy of (#22317) MTF DTU - FTD Month Split (EBU)
+        queries/2026-05-11__22352__copy-of-22317-mtf-dtu---ftd-month-split-ebu.sql
+
+ 22347  MTF Monthly Business Snapshot
+        queries/2026-05-11__22347__mtf-monthly-business-snapshot.sql
+
+ 22345  MTF current month retention M0-
+        queries/2026-05-11__22345__mtf-current-month-retention-m0.sql
+
+ 22350  Copy of (#22345) MTF current month retention M0-
+        queries/2026-05-11__22350__copy-of-22345-mtf-current-month-retention-m0.sql
+
+ 22332  MTF MTU DTU
+        queries/2026-05-11__22332__mtf-mtu-dtu.sql
+

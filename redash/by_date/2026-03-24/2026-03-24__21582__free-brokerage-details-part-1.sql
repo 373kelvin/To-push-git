@@ -1,0 +1,1 @@
+../../queries/2026-03-24__21582__free-brokerage-details-part-1.sql

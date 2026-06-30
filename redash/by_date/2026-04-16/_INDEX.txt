@@ -1,0 +1,18 @@
+# Queries updated on 2026-04-16
+# Count: 5
+
+ 21980  New Query
+        queries/2026-04-16__21980__new-query.sql
+
+ 21979  New Query
+        queries/2026-04-16__21979__new-query.sql
+
+ 21978  onetime & repeat pledge margin user
+        queries/2026-04-16__21978__onetime-repeat-pledge-margin-user.sql
+
+ 21977  New Query
+        queries/2026-04-16__21977__new-query.sql
+
+ 21976  Margin Pledge - First Pledge retention
+        queries/2026-04-16__21976__margin-pledge---first-pledge-retention.sql
+

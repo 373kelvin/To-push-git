@@ -1,0 +1,11 @@
+-- Redash query export
+-- id: 22630
+-- name: New Query
+-- created_at: 2026-05-20T15:42:03.293Z
+-- updated_at: 2026-05-20T15:42:03.293Z
+-- tags: (none)
+-- categories: uncategorized
+-- is_draft: True
+-- is_archived: False
+-- data_source_id: 45
+select distinct user id

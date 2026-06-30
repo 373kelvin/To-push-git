@@ -1,0 +1,183 @@
+-- Redash query export
+-- id: 21430
+-- name: AOP  acchievd & cmtd
+-- created_at: 2026-03-16T17:18:29.069Z
+-- updated_at: 2026-03-19T08:34:44.252Z
+-- tags: (none)
+-- categories: uncategorized
+-- is_draft: False
+-- is_archived: False
+-- data_source_id: 45
+--create or replace view vw_Finance_AOP_achieved as 
+(WITH
+
+-- Step 1: Current trading day rank
+current_trade_day AS (
+    SELECT MAX(rnk) AS current_trade_day
+    FROM analytics_team.prt_trading_days_rnk
+    WHERE mnth    = TO_CHAR(CURRENT_DATE, 'yyyy-mm')
+    AND trade_dt <= CURRENT_DATE
+),
+
+-- Step 2: CMTD cutoff date per month
+cmtd_cutoff AS (
+    SELECT 
+       t.mnth,
+       t.trade_dt AS cmtd_till_date
+    FROM analytics_team.prt_trading_days_rnk t
+    INNER JOIN current_trade_day cr
+        ON t.rnk = cr.current_trade_day
+    WHERE t.mnth BETWEEN '2025-03' AND '2027-03'
+    
+),
+
+
+ --select * from cmtd_cutoff
+
+-- Step 3: Trading days per month
+trading_days AS (
+    SELECT
+        mnth AS month,
+        MAX(rnk) AS trading_days,
+        (SELECT current_trade_day FROM current_trade_day)  AS current_trade_day
+    FROM analytics_team.prt_trading_days_rnk
+    WHERE mnth BETWEEN '2025-03' AND '2027-03'
+    GROUP BY 1
+) 
+--select * from trading_days
+,
+
+-- Step 4: New Traded pre-aggregated (outisde becoz min and count not in same in redshift )
+new_traded_base AS (
+    SELECT
+        a.user_id,
+        b.channel,
+        MIN(DATE(order_date)) AS first_trade_dt
+    FROM analytics_team.user_wise_orders_daily_v2 a
+    LEFT JOIN analytics_team.user_level_channel_new_attribution b
+        ON a.user_id = b.user_id
+    --WHERE DATE(order_date) >= '2025-03-01'
+    --AND   DATE(order_date) <  '2027-04-01'
+    GROUP BY 1, 2
+    HAVING MIN(DATE(order_date)) >= '2025-03-01'  
+    AND    MIN(DATE(order_date)) <  '2027-04-01'
+),
+
+-- Step 5: Actuals with CMTD
+achieved AS (
+
+ -- IR
+SELECT
+    b.channel,
+    'IR'                                                AS metric,
+    DATE_TRUNC('month', DATE(readiness_date))           AS month,
+    COUNT(DISTINCT a.user_id)                           AS achieved_number,
+    COUNT(DISTINCT CASE
+        WHEN DATE_PART('day', DATE(readiness_date)) <= DATE_PART('day', CURRENT_DATE)
+        THEN a.user_id END)                             AS cmtd
+FROM mf_paytmmoney.ir_users a
+LEFT JOIN analytics_team.user_level_channel_new_attribution b
+    ON a.user_id = b.user_id
+WHERE financial_product = 'EQUITY'
+AND   sub_product       = 'CASH'
+AND   DATE(readiness_date) >= '2025-03-01'
+AND   DATE(readiness_date) <  '2027-04-01'
+GROUP BY 1, 2, 3
+
+    UNION ALL
+
+    -- MTU
+    SELECT
+        b.channel,
+        'MTU' AS metric,
+        DATE_TRUNC('month', DATE(order_date))  AS month,
+        COUNT(DISTINCT a.user_id)  AS achieved_number,
+        COUNT(DISTINCT CASE
+            WHEN DATE(order_date) <= c.cmtd_till_date
+            THEN a.user_id END) AS cmtd
+    FROM analytics_team.user_wise_orders_daily_v2 a
+    LEFT JOIN analytics_team.user_level_channel_new_attribution b
+        ON a.user_id = b.user_id
+    LEFT JOIN cmtd_cutoff c
+        ON TO_CHAR(DATE_TRUNC('month', DATE(order_date)), 'yyyy-mm') = c.mnth
+    WHERE DATE(order_date) >= '2025-03-01'
+    AND   DATE(order_date) <  '2027-04-01'
+    GROUP BY 1, 2, 3
+
+    UNION ALL
+
+    -- Orders
+    SELECT
+        b.channel,
+        'Orders' AS metric,
+        DATE_TRUNC('month', DATE(order_date))  AS month,
+        SUM(total_orders)   AS achieved_number,
+        SUM(CASE
+            WHEN DATE(order_date) <= c.cmtd_till_date
+            THEN total_orders ELSE 0 END)  AS cmtd
+    FROM analytics_team.user_wise_orders_daily_v2 a
+    LEFT JOIN analytics_team.user_level_channel_new_attribution b
+        ON a.user_id = b.user_id
+    LEFT JOIN cmtd_cutoff c
+        ON TO_CHAR(DATE_TRUNC('month', DATE(order_date)), 'yyyy-mm') = c.mnth
+    WHERE DATE(order_date) >= '2025-03-01'
+    AND   DATE(order_date) <  '2027-04-01'
+    GROUP BY 1, 2, 3
+
+    UNION ALL
+
+    -- Brokerage
+    SELECT
+        b.channel,
+        'Brokerage'  AS metric,
+        DATE_TRUNC('month', DATE(order_date))  AS month,
+        SUM(total_brokerage) AS achieved_number,
+        SUM(CASE
+            WHEN DATE(order_date) <= c.cmtd_till_date
+            THEN total_brokerage ELSE 0 END) AS cmtd
+    FROM analytics_team.user_wise_brokerage_daily_v2 a
+    LEFT JOIN analytics_team.user_level_channel_new_attribution b
+        ON a.user_id = b.user_id
+    LEFT JOIN cmtd_cutoff c
+        ON TO_CHAR(DATE_TRUNC('month', DATE(order_date)), 'yyyy-mm') = c.mnth
+    WHERE DATE(order_date) >= '2025-03-01'
+    AND   DATE(order_date) <  '2027-04-01'
+    GROUP BY 1, 2, 3
+
+    UNION ALL
+
+    -- New Traded
+    SELECT
+        a.channel,
+        'New Traded'                                        AS metric,
+        DATE_TRUNC('month', first_trade_dt)                 AS month,
+        COUNT(DISTINCT user_id)                             AS achieved_number,
+        COUNT(DISTINCT CASE
+            WHEN first_trade_dt <= c.cmtd_till_date
+            THEN user_id END)                               AS cmtd
+    FROM new_traded_base a
+    LEFT JOIN cmtd_cutoff c
+        ON TO_CHAR(DATE_TRUNC('month', first_trade_dt), 'yyyy-mm') = c.mnth
+    GROUP BY 1, 2, 3
+
+)
+
+-- Final Output
+SELECT
+      a.channel
+    , a.metric
+    , a.month
+    , a.aop
+    , b.achieved_number  AS achieved
+    ,t.trading_days
+    , t.current_trade_day
+    , b.cmtd 
+    
+FROM analytics_team.pml_aop_fy_2026_27 a
+LEFT JOIN achieved b
+    ON  a.channel= b.channel
+    AND a.metric = b.metric
+    AND DATE_TRUNC('month', a.month) = b.month
+LEFT JOIN trading_days t
+    ON TO_CHAR(DATE_TRUNC('month', a.month), 'yyyy-mm') = t.month
+ORDER BY 1, 2, 3)

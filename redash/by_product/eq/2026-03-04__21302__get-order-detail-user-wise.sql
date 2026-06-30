@@ -1,0 +1,1 @@
+../../queries/2026-03-04__21302__get-order-detail-user-wise.sql

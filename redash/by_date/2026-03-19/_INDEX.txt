@@ -1,0 +1,18 @@
+# Queries updated on 2026-03-19
+# Count: 5
+
+ 21430  AOP  acchievd & cmtd
+        queries/2026-03-19__21430__aop-acchievd-cmtd.sql
+
+ 21495  SIP order sum with mandate analytics_team.vw_sip_order_with_mandate
+        queries/2026-03-19__21495__sip-order-sum-with-mandate-analytics-teamvw-sip-order-with-mandate.sql
+
+ 21498  Turnover, Brokerage, Orders data with user ir_ini > 1 Sep 2025 + base
+        queries/2026-03-19__21498__turnover-brokerage-orders-data-with-user-ir-ini-1-sep-2025-base.sql
+
+ 21429  VIEW prt_trading_days_rnk
+        queries/2026-03-19__21429__view-prt-trading-days-rnk.sql
+
+ 21479  SIP  mandate retention
+        queries/2026-03-19__21479__sip-mandate-retention.sql
+

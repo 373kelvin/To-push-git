@@ -1,0 +1,24 @@
+# Queries updated on 2026-05-08
+# Count: 7
+
+ 22330  MTF Turnover
+        queries/2026-05-08__22330__mtf-turnover.sql
+
+ 22328  today DTU in MTF
+        queries/2026-05-08__22328__today-dtu-in-mtf.sql
+
+ 22331  New Query
+        queries/2026-05-08__22331__new-query.sql
+
+ 22315  MTF Portfolio improvement - CM vs PM
+        queries/2026-05-08__22315__mtf-portfolio-improvement---cm-vs-pm.sql
+
+ 22329  New Query
+        queries/2026-05-08__22329__new-query.sql
+
+ 22325  vishal bucket change check
+        queries/2026-05-08__22325__vishal-bucket-change-check.sql
+
+ 22312  ir but not traded with ebu_base , state , intent
+        queries/2026-05-08__22312__ir-but-not-traded-with-ebu-base-state-intent.sql
+

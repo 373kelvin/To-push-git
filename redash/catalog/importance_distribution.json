@@ -1,0 +1,84 @@
+{
+  "tiers": {
+    "P1": "critical",
+    "P2": "high",
+    "P3": "medium",
+    "P4": "low"
+  },
+  "cutoffs_percentile": {
+    "P1": 90,
+    "P2": 75,
+    "P3": 40,
+    "P4": 0
+  },
+  "tier_counts": {
+    "P1": 55,
+    "P2": 64,
+    "P3": 216,
+    "P4": 204
+  },
+  "distribution": {
+    "bins": [
+      {
+        "lo": -5.0,
+        "hi": 2.5,
+        "count": 141
+      },
+      {
+        "lo": 2.5,
+        "hi": 10.0,
+        "count": 164
+      },
+      {
+        "lo": 10.0,
+        "hi": 17.5,
+        "count": 127
+      },
+      {
+        "lo": 17.5,
+        "hi": 25.0,
+        "count": 81
+      },
+      {
+        "lo": 25.0,
+        "hi": 32.5,
+        "count": 16
+      },
+      {
+        "lo": 32.5,
+        "hi": 40.0,
+        "count": 0
+      },
+      {
+        "lo": 40.0,
+        "hi": 47.5,
+        "count": 0
+      },
+      {
+        "lo": 47.5,
+        "hi": 55.0,
+        "count": 2
+      },
+      {
+        "lo": 55.0,
+        "hi": 62.5,
+        "count": 6
+      },
+      {
+        "lo": 62.5,
+        "hi": 70.0,
+        "count": 2
+      }
+    ],
+    "mean": 9.68,
+    "std": 10.63,
+    "min": -5.0,
+    "max": 70.0
+  },
+  "scoring_notes": [
+    "No runtime used.",
+    "Hits = Redash recent-query rank.",
+    "Duplicate clusters = same normalized name (generic names penalized).",
+    "Final tier = percentile on raw score (bell-curve buckets)."
+  ]
+}

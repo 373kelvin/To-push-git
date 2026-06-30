@@ -1,0 +1,1 @@
+../../queries/2026-05-26__22760__analytics-teamncrp-rejection-report-with-fms-left-join.sql

@@ -1,0 +1,5 @@
+{
+  "redash_watchdog_query_ids": [23420],
+  "redash_monitoring_tags": ["monitoring", "lk1", "auto-refresh-test", "pratham"],
+  "notes": "Queries matching IDs or tags are symlinked under aws_scheduled/links/. Edit and run: python3 sync_queries.py --layout-only"
+}

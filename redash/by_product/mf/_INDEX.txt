@@ -1,0 +1,67 @@
+# product: mf (65 queries)
+
+ 23350  2026-06-23  Upcoming Stock SIPs - with >1 SIP (mandate) prt
+ 23349  2026-06-23  Upcoming Stock SIPs - with 1 SIP prt
+ 23333  2026-06-22  pml_product_orders_brokerage_table_daily. Dt . 23 Jun  ( OG )
+ 23314  2026-06-21  analytics_team.pml_product_orders_brokerage_table_daily Dt.22 jun ( MAIN LOGIC )
+ 23164  2026-06-16  PRT. finance_retention_cohorts_info_stg_p1 AUM
+ 22978  2026-06-10  CST TEAM , Producr Txn Count
+ 22975  2026-06-10  Index funds holders AUM
+ 22784  2026-06-06  pml_product_orders_brokerage_table_v2 (INCREMENTAL AWS) dt. 28 may
+ 22889  2026-06-04  Month on Month EQ AUM Users with channel tot_aum>100
+ 22833  2026-06-01  user list aum>= Rs 1L NT 30 D in MARGIN
+ 22774  2026-05-27  analytics_team.pml_product_brokerage_daily
+ 22773  2026-05-27  analytics_team.pml_product_orders_daily ( PRT check )
+ 22699  2026-05-22  New Query
+ 22679  2026-05-21  AG : ETF MTD Business Snapshot
+ 22675  2026-05-21  AG : ETF Daily Orders DOD Table
+ 22681  2026-05-21  AG : ETF New SIPs Today Counter
+ 22673  2026-05-21  AG : ETF AUM Overall Counter
+ 22640  2026-05-21  "ETF AUM Holders — App Visitors (Last 1M) with No Trades in 2M"
+ 22637  2026-05-21  VW analytics_silver.mf_txn_clean
+ 22638  2026-05-21  VW analytics_silver.mf_user_wise_daily
+ 22633  2026-05-21  VW analytics_silver.mf_user_active_sip
+ 22576  2026-05-21  sip MF/eq hourly datta
+ 22636  2026-05-20  New Query
+ 22599  2026-05-20  AGENT QUERY: scheme month aggregation pattern
+ 22597  2026-05-20  AGENT QUERY: MAU MTU monthly pattern validation
+ 22589  2026-05-20  AGENT QUERY: SIP installment null coverage
+ 22580  2026-05-19  New Query
+ 22579  2026-05-19  DAU user Level Data
+ 22573  2026-05-19  New Query
+ 22567  2026-05-19  New Query
+ 22566  2026-05-19  New Query
+ 22565  2026-05-19  SIP DOD
+ 22558  2026-05-19  SIP MOM total , new , retain , activate
+ 22563  2026-05-19  New Query
+ 22517  2026-05-17  SIP Pulse Matrix (AUTO ) new , retain , activate
+ 22516  2026-05-15  SIP Pulse Matrix  (manual dt ) new , retain , activate
+ 22247  2026-05-15  view LK workflow with fno proof & ETF sip new user added  (PRT)
+ 22455  2026-05-13  New Query
+ 22390  2026-05-12  First Sip
+ 22358  2026-05-11  User wise AUM & Frequency bucket
+ 22299  2026-05-07  Silver query order summary
+ 22286  2026-05-07  EBU last vist in 3mon non MTU , eq AUM
+ 22246  2026-05-05  analytics_team.new_test_ob_data_prep_temp_with_workflow_lk1 ( fno proof & etf sip ft dt )
+ 22106  2026-04-22  users on app , aum>500
+ 22080  2026-04-20  EQ AUM Pledged/Unpledged Traded in Last 30 Days
+ 21781  2026-04-07  stock sip autopay ( 4 table join )
+ 21778  2026-04-06  New Query
+ 21745  2026-04-02  sip order , fms , instruction
+ 21744  2026-04-01  New Query
+ 21495  2026-03-19  SIP order sum with mandate analytics_team.vw_sip_order_with_mandate
+ 21479  2026-03-19  SIP  mandate retention
+ 21423  2026-03-18  2.0 MOM SIP orders details with stock ES/ETF
+ 21418  2026-03-18  MOM SIP order success fail against mandate
+ 21410  2026-03-18  order_summary_sip ( better )
+ 21419  2026-03-16  MOM SIP orders details with stock ES/ETF
+ 21415  2026-03-16  MOM SIP data - prt vw  ( no fan out )
+ 21413  2026-03-16  MoM SIP data
+ 21401  2026-03-12  New Query
+ 21268  2026-03-02  New Query
+ 21270  2026-03-02  New Query
+ 21144  2026-02-19  MF_active_sip_report_monthly lk
+ 21143  2026-02-18  MF_active_sip_report_monthly
+ 21119  2026-02-18  MF_active_SIP_report_p7
+ 21129  2026-02-18  SIP MF_active_report lk
+ 21008  2026-02-10  EQ AUM> 5000 not active Fno

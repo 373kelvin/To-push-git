@@ -1,0 +1,33 @@
+# Queries updated on 2026-05-05
+# Count: 10
+
+ 22258  MOM user if MTU or Book size open
+        queries/2026-05-05__22258__mom-user-if-mtu-or-book-size-open.sql
+
+ 22257  MOM mtf ir
+        queries/2026-05-05__22257__mom-mtf-ir.sql
+
+ 22254  New Query
+        queries/2026-05-05__22254__new-query.sql
+
+ 22253  New Query
+        queries/2026-05-05__22253__new-query.sql
+
+ 22252  last active dt and trade status with new plan end dt calculated
+        queries/2026-05-05__22252__last-active-dt-and-trade-status-with-new-plan-end-dt-calculated.sql
+
+ 22251  New Query
+        queries/2026-05-05__22251__new-query.sql
+
+ 22246  analytics_team.new_test_ob_data_prep_temp_with_workflow_lk1 ( fno proof & etf sip ft dt )
+        queries/2026-05-05__22246__analytics-teamnew-test-ob-data-prep-temp-with-workflow-lk1-fno-proof-e.sql
+
+ 22249  last active dt and trade status
+        queries/2026-05-05__22249__last-active-dt-and-trade-status.sql
+
+ 22250  ETF details user last trade , visit
+        queries/2026-05-05__22250__etf-details-user-last-trade-visit.sql
+
+ 22248  rekyc completed
+        queries/2026-05-05__22248__rekyc-completed.sql
+

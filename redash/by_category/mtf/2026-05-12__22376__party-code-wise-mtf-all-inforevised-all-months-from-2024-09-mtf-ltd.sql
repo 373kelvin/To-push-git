@@ -1,0 +1,1 @@
+../../queries/2026-05-12__22376__party-code-wise-mtf-all-inforevised-all-months-from-2024-09-mtf-ltd.sql

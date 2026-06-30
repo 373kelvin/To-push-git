@@ -1,0 +1,15 @@
+# Queries updated on 2026-02-27
+# Count: 4
+
+ 21259  Delivery to MTF CLOSE funnel MOM
+        queries/2026-02-27__21259__delivery-to-mtf-close-funnel-mom.sql
+
+ 21256  Delivery to MTF CLOSE funnel DOD
+        queries/2026-02-27__21256__delivery-to-mtf-close-funnel-dod.sql
+
+ 21258  Delivery to MTF CLOSE funnel WOW
+        queries/2026-02-27__21258__delivery-to-mtf-close-funnel-wow.sql
+
+ 21262  Distinct symbols from order summary
+        queries/2026-02-27__21262__distinct-symbols-from-order-summary.sql
+

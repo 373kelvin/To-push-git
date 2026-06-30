@@ -1,0 +1,1 @@
+../../queries/2026-06-10__22975__index-funds-holders-aum.sql

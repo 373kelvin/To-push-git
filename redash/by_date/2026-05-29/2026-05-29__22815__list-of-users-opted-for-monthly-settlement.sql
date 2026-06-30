@@ -1,0 +1,1 @@
+../../queries/2026-05-29__22815__list-of-users-opted-for-monthly-settlement.sql

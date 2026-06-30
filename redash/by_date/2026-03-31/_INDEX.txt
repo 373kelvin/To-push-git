@@ -1,0 +1,27 @@
+# Queries updated on 2026-03-31
+# Count: 8
+
+ 21728  New Query
+        queries/2026-03-31__21728__new-query.sql
+
+ 21729  New Query
+        queries/2026-03-31__21729__new-query.sql
+
+ 21727  New Query
+        queries/2026-03-31__21727__new-query.sql
+
+ 21726  New Query
+        queries/2026-03-31__21726__new-query.sql
+
+ 21700  AOP final data with ftd added
+        queries/2026-03-31__21700__aop-final-data-with-ftd-added.sql
+
+ 21707  USER activity as per last trade
+        queries/2026-03-31__21707__user-activity-as-per-last-trade.sql
+
+ 21720  New Query
+        queries/2026-03-31__21720__new-query.sql
+
+ 21712  User level orders and brokerage
+        queries/2026-03-31__21712__user-level-orders-and-brokerage.sql
+

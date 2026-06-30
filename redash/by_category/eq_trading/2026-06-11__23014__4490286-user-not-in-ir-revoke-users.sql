@@ -1,0 +1,1 @@
+../../queries/2026-06-11__23014__4490286-user-not-in-ir-revoke-users.sql

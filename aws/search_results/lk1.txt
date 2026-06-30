@@ -1,0 +1,3 @@
+# AWS Scheduled queries search: 'lk1'
+# 2026-06-30 03:19:26  —  0 matches
+# URL: https://ap-south-1.console.aws.amazon.com/redshiftv2/home?region=ap-south-1#/cluster-details?cluster=analytics-prod-bi&tab=schedules

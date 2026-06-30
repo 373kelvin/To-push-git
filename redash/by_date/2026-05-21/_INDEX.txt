@@ -1,0 +1,54 @@
+# Queries updated on 2026-05-21
+# Count: 17
+
+ 22679  AG : ETF MTD Business Snapshot
+        queries/2026-05-21__22679__ag-etf-mtd-business-snapshot.sql
+
+ 22685  AG : ETF Current Month Retention M0-M24+
+        queries/2026-05-21__22685__ag-etf-current-month-retention-m0-m24.sql
+
+ 22684  AG : ETF DTU FTD Month Split
+        queries/2026-05-21__22684__ag-etf-dtu-ftd-month-split.sql
+
+ 22683  AG : ETF User Retention Cohort
+        queries/2026-05-21__22683__ag-etf-user-retention-cohort.sql
+
+ 22675  AG : ETF Daily Orders DOD Table
+        queries/2026-05-21__22675__ag-etf-daily-orders-dod-table.sql
+
+ 22681  AG : ETF New SIPs Today Counter
+        queries/2026-05-21__22681__ag-etf-new-sips-today-counter.sql
+
+ 22680  AG : ETF New User Monthly
+        queries/2026-05-21__22680__ag-etf-new-user-monthly.sql
+
+ 22678  AG : ETF New User Today
+        queries/2026-05-21__22678__ag-etf-new-user-today.sql
+
+ 22676  AG : ETF MOM User Movement
+        queries/2026-05-21__22676__ag-etf-mom-user-movement.sql
+
+ 22677  AG : ETF DOD User Movement
+        queries/2026-05-21__22677__ag-etf-dod-user-movement.sql
+
+ 22673  AG : ETF AUM Overall Counter
+        queries/2026-05-21__22673__ag-etf-aum-overall-counter.sql
+
+ 22671  AG : ETF DTU MTU Counter
+        queries/2026-05-21__22671__ag-etf-dtu-mtu-counter.sql
+
+ 22640  "ETF AUM Holders — App Visitors (Last 1M) with No Trades in 2M"
+        queries/2026-05-21__22640__etf-aum-holders-app-visitors-last-1m-with-no-trades-in-2m.sql
+
+ 22637  VW analytics_silver.mf_txn_clean
+        queries/2026-05-21__22637__vw-analytics-silvermf-txn-clean.sql
+
+ 22638  VW analytics_silver.mf_user_wise_daily
+        queries/2026-05-21__22638__vw-analytics-silvermf-user-wise-daily.sql
+
+ 22633  VW analytics_silver.mf_user_active_sip
+        queries/2026-05-21__22633__vw-analytics-silvermf-user-active-sip.sql
+
+ 22576  sip MF/eq hourly datta
+        queries/2026-05-21__22576__sip-mfeq-hourly-datta.sql
+

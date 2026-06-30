@@ -1,0 +1,1 @@
+../../queries/2026-05-29__22802__req1-not-traded-in-last-20-days-with-ledger-balance-0.sql

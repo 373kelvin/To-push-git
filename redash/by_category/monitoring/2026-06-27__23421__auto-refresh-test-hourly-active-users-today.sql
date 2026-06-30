@@ -1,0 +1,1 @@
+../../queries/2026-06-27__23421__auto-refresh-test-hourly-active-users-today.sql

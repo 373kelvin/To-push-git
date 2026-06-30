@@ -1,0 +1,1 @@
+../../queries/2026-05-05__22249__last-active-dt-and-trade-status.sql

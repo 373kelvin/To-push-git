@@ -1,0 +1,1 @@
+../../queries/2026-06-10__22951__auto2-trader-metrics--md-template.sql

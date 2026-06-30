@@ -1,0 +1,13 @@
+# Categories
+
+eq_trading: 295
+uncategorized: 160
+mtf: 126
+mf: 67
+onboarding: 38
+retention: 28
+payments: 25
+funnel: 20
+monitoring: 8
+lk1_ob_data_prep: 7
+pdp_alt_base: 1

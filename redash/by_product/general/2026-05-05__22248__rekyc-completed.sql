@@ -1,0 +1,1 @@
+../../queries/2026-05-05__22248__rekyc-completed.sql

@@ -1,0 +1,27 @@
+# payments (25 queries)
+
+ 23350  2026-06-23  Upcoming Stock SIPs - with >1 SIP (mandate) prt
+ 23349  2026-06-23  Upcoming Stock SIPs - with 1 SIP prt
+ 22771  2026-05-27  ob_data_prep_temp_with_workflow_lk1 (dt 27 may 26) AWS)
+ 22760  2026-05-26  analytics_team.NCRP_Rejection_Report ( with fms left join )
+ 22633  2026-05-21  VW analytics_silver.mf_user_active_sip
+ 22590  2026-05-20  AGENT QUERY: payment method values distribution
+ 22424  2026-05-18  new1 analytics_team.ob_data_prep_temp_with_workflow_lk1
+ 22423  2026-05-12  old ob_data_prep_temp_with_workflow_lk1 (as on 13 may 26 )
+ 22400  2026-05-12  New Query
+ 22246  2026-05-05  analytics_team.new_test_ob_data_prep_temp_with_workflow_lk1 ( fno proof & etf sip ft dt )
+ 21989  2026-04-17  analytics_team.test_ob_data_prep_temp_with_workflow_lk1
+ 21993  2026-04-17  view analytics_team.test_vw_ob_data_prep_temp_with_workflow_lk1
+ 21781  2026-04-07  stock sip autopay ( 4 table join )
+ 21780  2026-04-06  New Query
+ 21778  2026-04-06  New Query
+ 21745  2026-04-02  sip order , fms , instruction
+ 21744  2026-04-01  New Query
+ 21495  2026-03-19  SIP order sum with mandate analytics_team.vw_sip_order_with_mandate
+ 21479  2026-03-19  SIP  mandate retention
+ 21418  2026-03-18  MOM SIP order success fail against mandate
+ 21186  2026-02-25  CLOSED Funnel mtf ir , seg_select , first_ordr, First_trade
+ 21114  2026-02-17  MTF segment selected funnel
+ 21090  2026-02-16  open funnel MTF
+ 21047  2026-02-13  Mandate Analysis MOM
+ 21046  2026-02-13  Mandate Analysis  DOD

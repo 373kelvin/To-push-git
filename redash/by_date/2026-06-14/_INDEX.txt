@@ -1,0 +1,30 @@
+# Queries updated on 2026-06-14
+# Count: 9
+
+ 23110  New Query
+        queries/2026-06-14__23110__new-query.sql
+
+ 23109  New Query
+        queries/2026-06-14__23109__new-query.sql
+
+ 22976  mf_sip_bifurcation_daily
+        queries/2026-06-14__22976__mf-sip-bifurcation-daily.sql
+
+ 22960  MF_sip_bifurcation_monthly
+        queries/2026-06-14__22960__mf-sip-bifurcation-monthly.sql
+
+ 23078  SMS airtel insertion
+        queries/2026-06-14__23078__sms-airtel-insertion.sql
+
+ 23077  SMS airtel check s
+        queries/2026-06-14__23077__sms-airtel-check-s.sql
+
+ 23076  SMS AIRTEL COPY FROM AWS
+        queries/2026-06-14__23076__sms-airtel-copy-from-aws.sql
+
+ 23075  sms route mobile adjusted copy and insert after check
+        queries/2026-06-14__23075__sms-route-mobile-adjusted-copy-and-insert-after-check.sql
+
+ 23074  sms route mobile and bct checks
+        queries/2026-06-14__23074__sms-route-mobile-and-bct-checks.sql
+

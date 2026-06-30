@@ -1,0 +1,9 @@
+# Queries updated on 2026-06-06
+# Count: 2
+
+ 21833  analytics_team.vw_finance_aop_achieved
+        queries/2026-06-06__21833__analytics-teamvw-finance-aop-achieved.sql
+
+ 22784  pml_product_orders_brokerage_table_v2 (INCREMENTAL AWS) dt. 28 may
+        queries/2026-06-06__22784__pml-product-orders-brokerage-table-v2-incremental-aws-dt-28-may.sql
+

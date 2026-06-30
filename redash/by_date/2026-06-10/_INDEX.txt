@@ -1,0 +1,21 @@
+# Queries updated on 2026-06-10
+# Count: 6
+
+ 22978  CST TEAM , Producr Txn Count
+        queries/2026-06-10__22978__cst-team-producr-txn-count.sql
+
+ 22975  Index funds holders AUM
+        queries/2026-06-10__22975__index-funds-holders-aum.sql
+
+ 22964  New Query
+        queries/2026-06-10__22964__new-query.sql
+
+ 22952  MTF win back FINAL ( dt.10 jun 2026 ) 6mon PNL
+        queries/2026-06-10__22952__mtf-win-back-final-dt10-jun-2026-6mon-pnl.sql
+
+ 22951  Auto2 :Trader Metrics- MD Template
+        queries/2026-06-10__22951__auto2-trader-metrics--md-template.sql
+
+ 22959  New Query
+        queries/2026-06-10__22959__new-query.sql
+

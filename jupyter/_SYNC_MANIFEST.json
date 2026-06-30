@@ -1,0 +1,1859 @@
+{
+  "synced_at": "2026-06-30 02:32:15",
+  "remote_root": "PRATHAM",
+  "jupyter_url": "https://jupyter-analytics.paytmmoney.com/tree/PRATHAM",
+  "local_root": "/Users/prathamsumitchowdhury/Desktop/DATA_IQ_PULSE/PRATHAM JUPYTER SCRIPTS",
+  "downloaded": 308,
+  "skipped": 20,
+  "errors": 0,
+  "files": [
+    {
+      "remote": "PRATHAM/automate/inder/29_May_to_29_May/redshift_order_brok_data.csv",
+      "local": "automate/inder/29_May_to_29_May/redshift_order_brok_data.csv",
+      "type": "file",
+      "size": 1672257
+    },
+    {
+      "remote": "PRATHAM/automate/inder/29_May_to_29_May/TSDB_29_May_intradayleverage290526_863_eqsmallcase290526_532_altmtfusers290526_2_mtfdropoff2.csv",
+      "local": "automate/inder/29_May_to_29_May/TSDB_29_May_intradayleverage290526_863_eqsmallcase290526_532_altmtfusers290526_2_mtfdropoff2.csv",
+      "type": "file",
+      "size": 256651
+    },
+    {
+      "remote": "PRATHAM/automate/inder/29_May_to_29_May/TSDB_Pivot_UTM_Campaign_29_May.csv",
+      "local": "automate/inder/29_May_to_29_May/TSDB_Pivot_UTM_Campaign_29_May.csv",
+      "type": "file",
+      "size": 503
+    },
+    {
+      "remote": "PRATHAM/automate/inder/29_May_to_29_May/user_wise_orders_0_1.csv",
+      "local": "automate/inder/29_May_to_29_May/user_wise_orders_0_1.csv",
+      "type": "file",
+      "size": 621021
+    },
+    {
+      "remote": "PRATHAM/automate/inder/brok order auto.ipynb",
+      "local": "automate/inder/brok order auto.ipynb",
+      "type": "notebook",
+      "size": 4826
+    },
+    {
+      "remote": "PRATHAM/automate/inder/jupiter_task1_2026-05-26_to_2026-05-26.xlsx",
+      "local": "automate/inder/jupiter_task1_2026-05-26_to_2026-05-26.xlsx",
+      "type": "file",
+      "size": 2254273
+    },
+    {
+      "remote": "PRATHAM/automate/inder/Untitled.ipynb",
+      "local": "automate/inder/Untitled.ipynb",
+      "type": "notebook",
+      "size": 24349
+    },
+    {
+      "remote": "PRATHAM/automate/isin /nse_equity_isin_20260605.csv",
+      "local": "automate/isin /nse_equity_isin_20260605.csv",
+      "type": "file",
+      "size": 167689
+    },
+    {
+      "remote": "PRATHAM/automate/isin /nse_equity_isin_20260606.csv",
+      "local": "automate/isin /nse_equity_isin_20260606.csv",
+      "type": "file",
+      "size": 196968
+    },
+    {
+      "remote": "PRATHAM/automate/isin /nse_equity_isin_20260615.csv",
+      "local": "automate/isin /nse_equity_isin_20260615.csv",
+      "type": "file",
+      "size": 198291
+    },
+    {
+      "remote": "PRATHAM/automate/isin /nse_slow_price.ipynb",
+      "local": "automate/isin /nse_slow_price.ipynb",
+      "type": "notebook",
+      "size": 7116
+    },
+    {
+      "remote": "PRATHAM/automate/isin /Untitled.ipynb",
+      "local": "automate/isin /Untitled.ipynb",
+      "type": "notebook",
+      "size": 11797
+    },
+    {
+      "remote": "PRATHAM/automate/isin /Untitled1.ipynb",
+      "local": "automate/isin /Untitled1.ipynb",
+      "type": "notebook",
+      "size": 30877
+    },
+    {
+      "remote": "PRATHAM/automate/isin /Untitled2.ipynb",
+      "local": "automate/isin /Untitled2.ipynb",
+      "type": "notebook",
+      "size": 8655
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/01_Jun/campaign_conversion_01_Jun.csv",
+      "local": "automate/VSH TEAM/01_Jun/campaign_conversion_01_Jun.csv",
+      "type": "file",
+      "size": 329468
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/01_Jun/campaign_conversion_pivot_01_Jun.csv",
+      "local": "automate/VSH TEAM/01_Jun/campaign_conversion_pivot_01_Jun.csv",
+      "type": "file",
+      "size": 779
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/01_Jun/Jupiter_Campaign_Report_01_Jun.xlsx",
+      "local": "automate/VSH TEAM/01_Jun/Jupiter_Campaign_Report_01_Jun.xlsx",
+      "type": "file",
+      "size": 2779854
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/01_Jun/redshift_order_brok_data_01_Jun.csv",
+      "local": "automate/VSH TEAM/01_Jun/redshift_order_brok_data_01_Jun.csv",
+      "type": "file",
+      "size": 1657678
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/01_Jun/TSDB_01_Jun_userwise_clicked_utm_campaign.csv",
+      "local": "automate/VSH TEAM/01_Jun/TSDB_01_Jun_userwise_clicked_utm_campaign.csv",
+      "type": "file",
+      "size": 196139
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/01_Jun/TSDB_Pivot_UTM_Campaign_01_Jun.csv",
+      "local": "automate/VSH TEAM/01_Jun/TSDB_Pivot_UTM_Campaign_01_Jun.csv",
+      "type": "file",
+      "size": 542
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/01_Jun/user_wise_orders_0_1_01_Jun.csv",
+      "local": "automate/VSH TEAM/01_Jun/user_wise_orders_0_1_01_Jun.csv",
+      "type": "file",
+      "size": 615321
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/29_May/campaign_conversion_29_May.csv",
+      "local": "automate/VSH TEAM/29_May/campaign_conversion_29_May.csv",
+      "type": "file",
+      "size": 431786
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/29_May/campaign_conversion_pivot_29_May.csv",
+      "local": "automate/VSH TEAM/29_May/campaign_conversion_pivot_29_May.csv",
+      "type": "file",
+      "size": 763
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/29_May/Jupiter_Campaign_Report_29_May.xlsx",
+      "local": "automate/VSH TEAM/29_May/Jupiter_Campaign_Report_29_May.xlsx",
+      "type": "file",
+      "size": 2891916
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/29_May/redshift_order_brok_data_29_May.csv",
+      "local": "automate/VSH TEAM/29_May/redshift_order_brok_data_29_May.csv",
+      "type": "file",
+      "size": 1672257
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/29_May/TSDB_29_May_userwise_clicked_utm_campaign.csv",
+      "local": "automate/VSH TEAM/29_May/TSDB_29_May_userwise_clicked_utm_campaign.csv",
+      "type": "file",
+      "size": 256651
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/29_May/TSDB_Pivot_UTM_Campaign_29_May.csv",
+      "local": "automate/VSH TEAM/29_May/TSDB_Pivot_UTM_Campaign_29_May.csv",
+      "type": "file",
+      "size": 503
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/29_May/user_wise_orders_0_1_29_May.csv",
+      "local": "automate/VSH TEAM/29_May/user_wise_orders_0_1_29_May.csv",
+      "type": "file",
+      "size": 621021
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/31_May/campaign_conversion_31_May.csv",
+      "local": "automate/VSH TEAM/31_May/campaign_conversion_31_May.csv",
+      "type": "file",
+      "size": 191352
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/31_May/campaign_conversion_pivot_31_May.csv",
+      "local": "automate/VSH TEAM/31_May/campaign_conversion_pivot_31_May.csv",
+      "type": "file",
+      "size": 566
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/31_May/Jupiter_Campaign_Report_31_May.xlsx",
+      "local": "automate/VSH TEAM/31_May/Jupiter_Campaign_Report_31_May.xlsx",
+      "type": "file",
+      "size": 197307
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/31_May/redshift_order_brok_data_31_May.csv",
+      "local": "automate/VSH TEAM/31_May/redshift_order_brok_data_31_May.csv",
+      "type": "file",
+      "size": 110
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/31_May/TSDB_31_May_userwise_clicked_utm_campaign.csv",
+      "local": "automate/VSH TEAM/31_May/TSDB_31_May_userwise_clicked_utm_campaign.csv",
+      "type": "file",
+      "size": 108048
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/31_May/TSDB_Pivot_UTM_Campaign_31_May.csv",
+      "local": "automate/VSH TEAM/31_May/TSDB_Pivot_UTM_Campaign_31_May.csv",
+      "type": "file",
+      "size": 383
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/31_May/user_wise_orders_0_1_31_May.csv",
+      "local": "automate/VSH TEAM/31_May/user_wise_orders_0_1_31_May.csv",
+      "type": "file",
+      "size": 36
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026/ebu_holding_clean_2026_06_16.xlsx",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026/ebu_holding_clean_2026_06_16.xlsx",
+      "type": "file",
+      "size": 179285299
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026/ebu_top2_profit_isins_2026_06_16.xlsx",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026/ebu_top2_profit_isins_2026_06_16.xlsx",
+      "type": "file",
+      "size": 16226924
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_data_.ipynb",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_data_.ipynb",
+      "type": "notebook",
+      "size": 196772
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_isin_distribution_2026_06_15.png",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_isin_distribution_2026_06_15.png",
+      "type": "file",
+      "size": 118949
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_top2_profit_isins_2026_06_16.csv",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_top2_profit_isins_2026_06_16.csv",
+      "type": "file",
+      "size": 47700750
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /live_price_fetch.ipynb",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /live_price_fetch.ipynb",
+      "type": "notebook",
+      "size": 27663
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /nse_equity_isin_20260616.csv",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /nse_equity_isin_20260616.csv",
+      "type": "file",
+      "size": 198522
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /EBU_BASE_PRICE_MAPPING_&TOP2.ipynb",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /EBU_BASE_PRICE_MAPPING_&TOP2.ipynb",
+      "type": "notebook",
+      "size": 239473
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /ebu_isin_distribution_2026_06_15.png",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /ebu_isin_distribution_2026_06_15.png",
+      "type": "file",
+      "size": 118949
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /ebu_top2_profit_isins_2026_06_16.csv",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /ebu_top2_profit_isins_2026_06_16.csv",
+      "type": "file",
+      "size": 24689759
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /live_price_fetch.ipynb",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /live_price_fetch.ipynb",
+      "type": "notebook",
+      "size": 11002
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/moretesting script live /nse_equity_isin_20260616.csv",
+      "local": "automate/VSH TEAM/testing '/moretesting script live /nse_equity_isin_20260616.csv",
+      "type": "file",
+      "size": 196988
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/17_JUN_EBU_BASE_PRICE_MAPPING_&TOP2.ipynb",
+      "local": "automate/VSH TEAM/testing '/17_JUN_EBU_BASE_PRICE_MAPPING_&TOP2.ipynb",
+      "type": "notebook",
+      "size": 263562
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/ebu_isin_distribution.png",
+      "local": "automate/VSH TEAM/testing '/ebu_isin_distribution.png",
+      "type": "file",
+      "size": 125390
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/isin_live_price_fetch.ipynb",
+      "local": "automate/VSH TEAM/testing '/isin_live_price_fetch.ipynb",
+      "type": "notebook",
+      "size": 10994
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/nse_equity_isin_20260615.csv",
+      "local": "automate/VSH TEAM/testing '/nse_equity_isin_20260615.csv",
+      "type": "file",
+      "size": 198522
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/testing '/user_profit_nudging.ipynb",
+      "local": "automate/VSH TEAM/testing '/user_profit_nudging.ipynb",
+      "type": "notebook",
+      "size": 136156
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P2_19Jun2026.xlsx",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P2_19Jun2026.xlsx",
+      "type": "file",
+      "size": 35044344
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P3_19Jun2026.xlsx",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P3_19Jun2026.xlsx",
+      "type": "file",
+      "size": 86557
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P4_19Jun2026.xlsx",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P4_19Jun2026.xlsx",
+      "type": "file",
+      "size": 124374
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/WhatsApp_Campaign_Pipeline_v2.ipynb",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/WhatsApp_Campaign_Pipeline_v2.ipynb",
+      "type": "notebook",
+      "size": 115153
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P2_RAW.csv",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P2_RAW.csv",
+      "type": "file",
+      "size": 135101973
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P2_TemVsCoh.csv",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P2_TemVsCoh.csv",
+      "type": "file",
+      "size": 388
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P3.csv",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P3.csv",
+      "type": "file",
+      "size": 165025
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P4.csv",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P4.csv",
+      "type": "file",
+      "size": 167382
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P2_MessageLog_19Jun2026.xlsx",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P2_MessageLog_19Jun2026.xlsx",
+      "type": "file",
+      "size": 35698977
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P3_CampaignSummary_19Jun2026.xlsx",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P3_CampaignSummary_19Jun2026.xlsx",
+      "type": "file",
+      "size": 351319
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P4_SegmentBreakdown_19Jun2026.xlsx",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P4_SegmentBreakdown_19Jun2026.xlsx",
+      "type": "file",
+      "size": 547849
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/WhatsApp_Campaign_Pipeline.ipynb",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/WhatsApp_Campaign_Pipeline.ipynb",
+      "type": "notebook",
+      "size": 48645
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P2_MessageLog.csv",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P2_MessageLog.csv",
+      "type": "file",
+      "size": 132770533
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P2_TempVsCohortPivot.csv",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P2_TempVsCohortPivot.csv",
+      "type": "file",
+      "size": 786
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P3_CampaignSummary.csv",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P3_CampaignSummary.csv",
+      "type": "file",
+      "size": 758690
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P4_SegmentBreakdown.csv",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P4_SegmentBreakdown.csv",
+      "type": "file",
+      "size": 771250
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/Process-1.xlsx",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/Process-1.xlsx",
+      "type": "file",
+      "size": 30648756
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/WhatsApp_Campaign_Pipeline.ipynb",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/WhatsApp_Campaign_Pipeline.ipynb",
+      "type": "notebook",
+      "size": 131528
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/Process-1.xlsx",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/Process-1.xlsx",
+      "type": "file",
+      "size": 30648756
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/VERY MAJOR AUTOMATING/WhatsApp_Campaign_Pipeline_v2.ipynb",
+      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/WhatsApp_Campaign_Pipeline_v2.ipynb",
+      "type": "notebook",
+      "size": 174340
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/campaign_input.xlsx",
+      "local": "automate/VSH TEAM/campaign_input.xlsx",
+      "type": "file",
+      "size": 13366690
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/campaign_output_2026_jun_10.csv",
+      "local": "automate/VSH TEAM/campaign_output_2026_jun_10.csv",
+      "type": "file",
+      "size": 66731142
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/campaign_output_2026_jun_10.xlsx",
+      "local": "automate/VSH TEAM/campaign_output_2026_jun_10.xlsx",
+      "type": "file",
+      "size": 36560336
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/ORDER_BROK_UTM_CLICK_DATA.ipynb",
+      "local": "automate/VSH TEAM/ORDER_BROK_UTM_CLICK_DATA.ipynb",
+      "type": "notebook",
+      "size": 29175
+    },
+    {
+      "remote": "PRATHAM/automate/VSH TEAM/vishal_t-1_campaign_data.ipynb",
+      "local": "automate/VSH TEAM/vishal_t-1_campaign_data.ipynb",
+      "type": "notebook",
+      "size": 16719
+    },
+    {
+      "remote": "PRATHAM/automate/vishal_t-1_campaign_data.ipynb",
+      "local": "automate/vishal_t-1_campaign_data.ipynb",
+      "type": "notebook",
+      "size": 16719
+    },
+    {
+      "remote": "PRATHAM/backup/snap shot.ipynb",
+      "local": "backup/snap shot.ipynb",
+      "type": "notebook",
+      "size": 9852
+    },
+    {
+      "remote": "PRATHAM/CHECK MARO/Untitled.ipynb",
+      "local": "CHECK MARO/Untitled.ipynb",
+      "type": "notebook",
+      "size": 2497
+    },
+    {
+      "remote": "PRATHAM/chittara/inout.xlsx",
+      "local": "chittara/inout.xlsx",
+      "type": "file",
+      "size": 1140747
+    },
+    {
+      "remote": "PRATHAM/chittara/PMLA1686_chittara.csv",
+      "local": "chittara/PMLA1686_chittara.csv",
+      "type": "file",
+      "size": 4391706
+    },
+    {
+      "remote": "PRATHAM/chittara/ucc_output.csv",
+      "local": "chittara/ucc_output.csv",
+      "type": "file",
+      "size": 1981645
+    },
+    {
+      "remote": "PRATHAM/chittara/user_ucc.ipynb",
+      "local": "chittara/user_ucc.ipynb",
+      "type": "notebook",
+      "size": 31459
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/Untitled Folder/REFFERED PART 2.csv",
+      "local": "deci deci rypt/Untitled Folder/REFFERED PART 2.csv",
+      "type": "file",
+      "size": 381
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/Untitled Folder/REFFERED PART 2_decrypted.csv",
+      "local": "deci deci rypt/Untitled Folder/REFFERED PART 2_decrypted.csv",
+      "type": "file",
+      "size": 420
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/Untitled Folder/REFFERED_PART1.csv",
+      "local": "deci deci rypt/Untitled Folder/REFFERED_PART1.csv",
+      "type": "file",
+      "size": 418
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/Untitled Folder/REFFERED_PART1_decrypted.csv",
+      "local": "deci deci rypt/Untitled Folder/REFFERED_PART1_decrypted.csv",
+      "type": "file",
+      "size": 497
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/newDECIRYPTO.ipynb",
+      "local": "deci deci rypt/newDECIRYPTO.ipynb",
+      "type": "notebook",
+      "size": 5547
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/REFFERED PART 2.csv",
+      "local": "deci deci rypt/REFFERED PART 2.csv",
+      "type": "file",
+      "size": 381
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/REFFERED PART 2_decrypted.csv",
+      "local": "deci deci rypt/REFFERED PART 2_decrypted.csv",
+      "type": "file",
+      "size": 516
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/REFFERED_PART1.csv",
+      "local": "deci deci rypt/REFFERED_PART1.csv",
+      "type": "file",
+      "size": 418
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/REFFERED_PART1_decrypted.csv",
+      "local": "deci deci rypt/REFFERED_PART1_decrypted.csv",
+      "type": "file",
+      "size": 593
+    },
+    {
+      "remote": "PRATHAM/deci deci rypt/Untitled.ipynb",
+      "local": "deci deci rypt/Untitled.ipynb",
+      "type": "notebook",
+      "size": 6072
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/data/events.csv",
+      "local": "DS PROJECT/checks insigts/iq_pulse/data/events.csv",
+      "type": "file",
+      "size": 16217912
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/data/events_live.parquet",
+      "local": "DS PROJECT/checks insigts/iq_pulse/data/events_live.parquet",
+      "type": "file",
+      "size": 45271484
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/__init__.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/__init__.py",
+      "type": "file",
+      "size": 373
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/schema.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/schema.py",
+      "type": "file",
+      "size": 2455
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/sources.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/sources.py",
+      "type": "file",
+      "size": 9157
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/synth.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/synth.py",
+      "type": "file",
+      "size": 5304
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/__init__.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/__init__.py",
+      "type": "file",
+      "size": 788
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/anomaly.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/anomaly.py",
+      "type": "file",
+      "size": 3757
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/base.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/base.py",
+      "type": "file",
+      "size": 1103
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/changepoint.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/changepoint.py",
+      "type": "file",
+      "size": 4128
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/churn.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/churn.py",
+      "type": "file",
+      "size": 5651
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/crosssell.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/crosssell.py",
+      "type": "file",
+      "size": 7870
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/driver.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/driver.py",
+      "type": "file",
+      "size": 3704
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/features.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/features.py",
+      "type": "file",
+      "size": 2461
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/segment_shift.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/segment_shift.py",
+      "type": "file",
+      "size": 4668
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/trend.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/trend.py",
+      "type": "file",
+      "size": 3394
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/util.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/util.py",
+      "type": "file",
+      "size": 1648
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/__init__.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/__init__.py",
+      "type": "file",
+      "size": 357
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/model.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/model.py",
+      "type": "file",
+      "size": 2001
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/ranker.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/ranker.py",
+      "type": "file",
+      "size": 1312
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/render.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/render.py",
+      "type": "file",
+      "size": 2428
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/store.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/store.py",
+      "type": "file",
+      "size": 5987
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/__init__.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/__init__.py",
+      "type": "file",
+      "size": 279
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/baselines.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/baselines.py",
+      "type": "file",
+      "size": 3115
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/drift.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/drift.py",
+      "type": "file",
+      "size": 1883
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/__init__.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/__init__.py",
+      "type": "file",
+      "size": 213
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/builder.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/builder.py",
+      "type": "file",
+      "size": 5511
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/catalog.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/catalog.py",
+      "type": "file",
+      "size": 2667
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/__init__.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/__init__.py",
+      "type": "file",
+      "size": 1099
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/cli.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/cli.py",
+      "type": "file",
+      "size": 3362
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/config.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/config.py",
+      "type": "file",
+      "size": 1346
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/engine.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/engine.py",
+      "type": "file",
+      "size": 5408
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iq_pulse/writeback.py",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/writeback.py",
+      "type": "file",
+      "size": 8540
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/config.local.yaml",
+      "local": "DS PROJECT/checks insigts/iq_pulse/config.local.yaml",
+      "type": "file",
+      "size": 1284
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/config.yaml",
+      "local": "DS PROJECT/checks insigts/iq_pulse/config.yaml",
+      "type": "file",
+      "size": 3019
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/db.env.example",
+      "local": "DS PROJECT/checks insigts/iq_pulse/db.env.example",
+      "type": "file",
+      "size": 284
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/iqpulse_state.db",
+      "local": "DS PROJECT/checks insigts/iq_pulse/iqpulse_state.db",
+      "type": "file",
+      "size": 53248
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/README.md",
+      "local": "DS PROJECT/checks insigts/iq_pulse/README.md",
+      "type": "file",
+      "size": 4012
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/requirements.txt",
+      "local": "DS PROJECT/checks insigts/iq_pulse/requirements.txt",
+      "type": "file",
+      "size": 176
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse/SPEC.md",
+      "local": "DS PROJECT/checks insigts/iq_pulse/SPEC.md",
+      "type": "file",
+      "size": 11469
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/jupyter/iq_pulse_run.ipynb",
+      "local": "DS PROJECT/checks insigts/jupyter/iq_pulse_run.ipynb",
+      "type": "notebook",
+      "size": 22578
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/jupyter/README.md",
+      "local": "DS PROJECT/checks insigts/jupyter/README.md",
+      "type": "file",
+      "size": 763
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/jupyter/requirements.txt",
+      "local": "DS PROJECT/checks insigts/jupyter/requirements.txt",
+      "type": "file",
+      "size": 191
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/iq_pulse_jupyter_upload.zip",
+      "local": "DS PROJECT/checks insigts/iq_pulse_jupyter_upload.zip",
+      "type": "file",
+      "size": 41647365
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/Untitled.ipynb",
+      "local": "DS PROJECT/checks insigts/Untitled.ipynb",
+      "type": "notebook",
+      "size": 1091
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/Untitled1.ipynb",
+      "local": "DS PROJECT/checks insigts/Untitled1.ipynb",
+      "type": "notebook",
+      "size": 1155
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/checks insigts/UPLOAD_INSTRUCTIONS.txt",
+      "local": "DS PROJECT/checks insigts/UPLOAD_INSTRUCTIONS.txt",
+      "type": "file",
+      "size": 998
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/data/events.csv",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/data/events.csv",
+      "type": "file",
+      "size": 13515880
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/iqpulse_insights.csv",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/iqpulse_insights.csv",
+      "type": "file",
+      "size": 7597
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/writeback_weekly_2026-05-27.sql",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/writeback_weekly_2026-05-27.sql",
+      "type": "file",
+      "size": 8652
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/__init__.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/__init__.py",
+      "type": "file",
+      "size": 373
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/schema.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/schema.py",
+      "type": "file",
+      "size": 2455
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/sources.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/sources.py",
+      "type": "file",
+      "size": 4793
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/synth.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/synth.py",
+      "type": "file",
+      "size": 5304
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/__init__.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/__init__.py",
+      "type": "file",
+      "size": 788
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/anomaly.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/anomaly.py",
+      "type": "file",
+      "size": 3757
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/base.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/base.py",
+      "type": "file",
+      "size": 1103
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/changepoint.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/changepoint.py",
+      "type": "file",
+      "size": 4128
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/churn.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/churn.py",
+      "type": "file",
+      "size": 5651
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/crosssell.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/crosssell.py",
+      "type": "file",
+      "size": 7870
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/driver.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/driver.py",
+      "type": "file",
+      "size": 3704
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/features.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/features.py",
+      "type": "file",
+      "size": 2461
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/segment_shift.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/segment_shift.py",
+      "type": "file",
+      "size": 4668
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/trend.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/trend.py",
+      "type": "file",
+      "size": 3394
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/util.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/util.py",
+      "type": "file",
+      "size": 1648
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/__init__.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/__init__.py",
+      "type": "file",
+      "size": 357
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/model.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/model.py",
+      "type": "file",
+      "size": 2001
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/ranker.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/ranker.py",
+      "type": "file",
+      "size": 1312
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/render.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/render.py",
+      "type": "file",
+      "size": 2428
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/store.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/store.py",
+      "type": "file",
+      "size": 5987
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/__init__.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/__init__.py",
+      "type": "file",
+      "size": 279
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/baselines.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/baselines.py",
+      "type": "file",
+      "size": 3115
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/drift.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/drift.py",
+      "type": "file",
+      "size": 1883
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/__init__.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/__init__.py",
+      "type": "file",
+      "size": 213
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/builder.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/builder.py",
+      "type": "file",
+      "size": 5511
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/catalog.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/catalog.py",
+      "type": "file",
+      "size": 2667
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/__init__.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/__init__.py",
+      "type": "file",
+      "size": 1099
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/cli.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/cli.py",
+      "type": "file",
+      "size": 3362
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/config.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/config.py",
+      "type": "file",
+      "size": 1346
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/engine.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/engine.py",
+      "type": "file",
+      "size": 5408
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/writeback.py",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/writeback.py",
+      "type": "file",
+      "size": 8540
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/config.yaml",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/config.yaml",
+      "type": "file",
+      "size": 2640
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse_demo.ipynb",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse_demo.ipynb",
+      "type": "notebook",
+      "size": 224767
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iqpulse_state.db",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iqpulse_state.db",
+      "type": "file",
+      "size": 77824
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/README.md",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/README.md",
+      "type": "file",
+      "size": 3186
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/requirements.txt",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/requirements.txt",
+      "type": "file",
+      "size": 82
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/SPEC.md",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/SPEC.md",
+      "type": "file",
+      "size": 11469
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/=1.10",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/=1.10",
+      "type": "file",
+      "size": 0
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/=1.24",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/=1.24",
+      "type": "file",
+      "size": 0
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/=1.3",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/=1.3",
+      "type": "file",
+      "size": 0
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/=2.0",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/=2.0",
+      "type": "file",
+      "size": 0
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/=3.7",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/=3.7",
+      "type": "file",
+      "size": 5756
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/=6.0",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/=6.0",
+      "type": "file",
+      "size": 0
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse.zip",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse.zip",
+      "type": "file",
+      "size": 2737211
+    },
+    {
+      "remote": "PRATHAM/DS PROJECT/TTTRRRAAASSSHHHH/Untitled.ipynb",
+      "local": "DS PROJECT/TTTRRRAAASSSHHHH/Untitled.ipynb",
+      "type": "notebook",
+      "size": 27780
+    },
+    {
+      "remote": "PRATHAM/experiment/Untitled.ipynb",
+      "local": "experiment/Untitled.ipynb",
+      "type": "notebook",
+      "size": 17230
+    },
+    {
+      "remote": "PRATHAM/HEENA/combined_users.csv",
+      "local": "HEENA/combined_users.csv",
+      "type": "file",
+      "size": 86736
+    },
+    {
+      "remote": "PRATHAM/HEENA/Masterclass report.xlsx",
+      "local": "HEENA/Masterclass report.xlsx",
+      "type": "file",
+      "size": 2037790
+    },
+    {
+      "remote": "PRATHAM/HEENA/Untitled.ipynb",
+      "local": "HEENA/Untitled.ipynb",
+      "type": "notebook",
+      "size": 10087
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/Closecall_standard_report_Paytm_1162026_105303.csv",
+      "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_1162026_105303.csv",
+      "type": "file",
+      "size": 552742
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/Closecall_standard_report_Paytm_1262026_104944.csv",
+      "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_1262026_104944.csv",
+      "type": "file",
+      "size": 350435
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/Closecall_standard_report_Paytm_1362026_112146.csv",
+      "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_1362026_112146.csv",
+      "type": "file",
+      "size": 363873
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/Closecall_standard_report_Paytm_2262026_111617.csv",
+      "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_2262026_111617.csv",
+      "type": "file",
+      "size": 638627
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/Closecall_standard_report_Paytm_2562026_114313.csv",
+      "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_2562026_114313.csv",
+      "type": "file",
+      "size": 678657
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/Closecall_standard_report_Paytm_2662026_111022.csv",
+      "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_2662026_111022.csv",
+      "type": "file",
+      "size": 477177
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/Closecall_standard_report_Paytm_862026_121849.csv",
+      "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_862026_121849.csv",
+      "type": "file",
+      "size": 508545
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/Closecall_standard_report_Paytm_962026_145229.csv",
+      "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_962026_145229.csv",
+      "type": "file",
+      "size": 309783
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/neerajRAingest.ipynb",
+      "local": "ingestion/ra 4 jun/neerajRAingest.ipynb",
+      "type": "notebook",
+      "size": 13629
+    },
+    {
+      "remote": "PRATHAM/ingestion/ra 4 jun/new1improved.ipynb",
+      "local": "ingestion/ra 4 jun/new1improved.ipynb",
+      "type": "notebook",
+      "size": 10087
+    },
+    {
+      "remote": "PRATHAM/ingestion/vsh ingestion/Untitled.ipynb",
+      "local": "ingestion/vsh ingestion/Untitled.ipynb",
+      "type": "notebook",
+      "size": 4699
+    },
+    {
+      "remote": "PRATHAM/insights/logs/trading.log",
+      "local": "insights/logs/trading.log",
+      "type": "file",
+      "size": 687829
+    },
+    {
+      "remote": "PRATHAM/insights/spript devide/market_snapshot.ipynb",
+      "local": "insights/spript devide/market_snapshot.ipynb",
+      "type": "notebook",
+      "size": 9855
+    },
+    {
+      "remote": "PRATHAM/insights/spript devide/order_userd_d0_d1_d7_insight.ipynb",
+      "local": "insights/spript devide/order_userd_d0_d1_d7_insight.ipynb",
+      "type": "notebook",
+      "size": 33197
+    },
+    {
+      "remote": "PRATHAM/insights/order_brok_niftylive_insight.ipynb",
+      "local": "insights/order_brok_niftylive_insight.ipynb",
+      "type": "notebook",
+      "size": 43742
+    },
+    {
+      "remote": "PRATHAM/insights/order_brok_niftylive_insight.py",
+      "local": "insights/order_brok_niftylive_insight.py",
+      "type": "file",
+      "size": 26115
+    },
+    {
+      "remote": "PRATHAM/insights/Untitled.ipynb",
+      "local": "insights/Untitled.ipynb",
+      "type": "notebook",
+      "size": 27241
+    },
+    {
+      "remote": "PRATHAM/insights/user_and_order.ipynb",
+      "local": "insights/user_and_order.ipynb",
+      "type": "notebook",
+      "size": 48746
+    },
+    {
+      "remote": "PRATHAM/insights/userplusorder_insights.ipynb",
+      "local": "insights/userplusorder_insights.ipynb",
+      "type": "notebook",
+      "size": 23487
+    },
+    {
+      "remote": "PRATHAM/internal sms/airtel/airtel_adjusted.ipynb",
+      "local": "internal sms/airtel/airtel_adjusted.ipynb",
+      "type": "notebook",
+      "size": 8406
+    },
+    {
+      "remote": "PRATHAM/internal sms/airtel/airtel_file_validation.ipynb",
+      "local": "internal sms/airtel/airtel_file_validation.ipynb",
+      "type": "notebook",
+      "size": 7104
+    },
+    {
+      "remote": "PRATHAM/internal sms/airtel/sms_AIRTEL_file_check_validate_generator.ipynb",
+      "local": "internal sms/airtel/sms_AIRTEL_file_check_validate_generator.ipynb",
+      "type": "notebook",
+      "size": 48633
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /apr26/adjusted/pmotp-apr26-rml-adjusted.csv",
+      "local": "internal sms/checking_testing /apr26/adjusted/pmotp-apr26-rml-adjusted.csv",
+      "type": "file",
+      "size": 22948908
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aaa.csv",
+      "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aaa.csv",
+      "type": "file",
+      "size": 37721171
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aab.csv",
+      "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aab.csv",
+      "type": "file",
+      "size": 36536101
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aac.csv",
+      "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aac.csv",
+      "type": "file",
+      "size": 35838021
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aad.csv",
+      "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aad.csv",
+      "type": "file",
+      "size": 37173934
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aae.csv",
+      "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aae.csv",
+      "type": "file",
+      "size": 6657426
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /apr26/pmotp-apr26-rml.csv",
+      "local": "internal sms/checking_testing /apr26/pmotp-apr26-rml.csv",
+      "type": "file",
+      "size": 134262452
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /back uo/sms_recon_merge (1).ipynb",
+      "local": "internal sms/checking_testing /back uo/sms_recon_merge (1).ipynb",
+      "type": "notebook",
+      "size": 21938
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /back uo/sms_recon_merge.ipynb",
+      "local": "internal sms/checking_testing /back uo/sms_recon_merge.ipynb",
+      "type": "notebook",
+      "size": 13441
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /Untitled Folder/68de7e2e61db5a774844987e5e2dd8e5aa.csv",
+      "local": "internal sms/checking_testing /Untitled Folder/68de7e2e61db5a774844987e5e2dd8e5aa.csv",
+      "type": "file",
+      "size": 34603008
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /Untitled Folder/sms_route_file_check_validate_merge_adjust_generator.ipynb",
+      "local": "internal sms/checking_testing /Untitled Folder/sms_route_file_check_validate_merge_adjust_generator.ipynb",
+      "type": "notebook",
+      "size": 37036
+    },
+    {
+      "remote": "PRATHAM/internal sms/checking_testing /sms_recon_merge (1).ipynb",
+      "local": "internal sms/checking_testing /sms_recon_merge (1).ipynb",
+      "type": "notebook",
+      "size": 25063
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/apr26/adjusted/pm-apr26-rml-adjusted.csv",
+      "local": "internal sms/route/apr26/adjusted/pm-apr26-rml-adjusted.csv",
+      "type": "file",
+      "size": 8059110
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/apr26/7aea049a4f7f90187cf34b64c73c352caa.csv",
+      "local": "internal sms/route/apr26/7aea049a4f7f90187cf34b64c73c352caa.csv",
+      "type": "file",
+      "size": 36884233
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/apr26/7aea049a4f7f90187cf34b64c73c352cab.csv",
+      "local": "internal sms/route/apr26/7aea049a4f7f90187cf34b64c73c352cab.csv",
+      "type": "file",
+      "size": 19362092
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/apr26/pm-apr26-rml.csv",
+      "local": "internal sms/route/apr26/pm-apr26-rml.csv",
+      "type": "file",
+      "size": 50505302
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/junk/router_pmotp-feb-rml.csv",
+      "local": "internal sms/route/junk/router_pmotp-feb-rml.csv",
+      "type": "file",
+      "size": 158404663
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/mar 26/adjusted/pm-mar-rml-adjusted.csv",
+      "local": "internal sms/route/mar 26/adjusted/pm-mar-rml-adjusted.csv",
+      "type": "file",
+      "size": 8673498
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/mar 26/adjusted/pmotp-mar-rml-adjusted.csv",
+      "local": "internal sms/route/mar 26/adjusted/pmotp-mar-rml-adjusted.csv",
+      "type": "file",
+      "size": 29206998
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/mar 26/pm-mar-rml.csv",
+      "local": "internal sms/route/mar 26/pm-mar-rml.csv",
+      "type": "file",
+      "size": 50384956
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/mar 26/pmotp-mar-rml.csv",
+      "local": "internal sms/route/mar 26/pmotp-mar-rml.csv",
+      "type": "file",
+      "size": 158404663
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/mar 26/Untitled.ipynb",
+      "local": "internal sms/route/mar 26/Untitled.ipynb",
+      "type": "notebook",
+      "size": 11875
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/may26/adjusted/pm-may26-rml-adjusted.csv",
+      "local": "internal sms/route/may26/adjusted/pm-may26-rml-adjusted.csv",
+      "type": "file",
+      "size": 22057578
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/may26/adjusted/pmotp-may26-rml-adjusted.csv",
+      "local": "internal sms/route/may26/adjusted/pmotp-may26-rml-adjusted.csv",
+      "type": "file",
+      "size": 72615822
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/may26/pm-may26-rml.csv",
+      "local": "internal sms/route/may26/pm-may26-rml.csv",
+      "type": "file",
+      "size": 138185151
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/old_formate_for_frb_and _before.ipynb",
+      "local": "internal sms/route/old_formate_for_frb_and _before.ipynb",
+      "type": "notebook",
+      "size": 26653
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/pmotp-feb-rml.csv",
+      "local": "internal sms/route/pmotp-feb-rml.csv",
+      "type": "file",
+      "size": 158404663
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/router_pmotp-feb-rml.csv",
+      "local": "internal sms/route/router_pmotp-feb-rml.csv",
+      "type": "file",
+      "size": 158404663
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/sms_route_file_check_validate_merge_adjust_generator.ipynb",
+      "local": "internal sms/route/sms_route_file_check_validate_merge_adjust_generator.ipynb",
+      "type": "notebook",
+      "size": 31418
+    },
+    {
+      "remote": "PRATHAM/internal sms/route/Untitled.ipynb",
+      "local": "internal sms/route/Untitled.ipynb",
+      "type": "notebook",
+      "size": 18596
+    },
+    {
+      "remote": "PRATHAM/internal sms/Untitled.ipynb",
+      "local": "internal sms/Untitled.ipynb",
+      "type": "notebook",
+      "size": 604
+    },
+    {
+      "remote": "PRATHAM/query runner/user_id/output/user_behaviour_report.csv",
+      "local": "query runner/user_id/output/user_behaviour_report.csv",
+      "type": "file",
+      "size": 2722514
+    },
+    {
+      "remote": "PRATHAM/query runner/user_id/output/user_behaviour_report.xlsx",
+      "local": "query runner/user_id/output/user_behaviour_report.xlsx",
+      "type": "file",
+      "size": 1973047
+    },
+    {
+      "remote": "PRATHAM/query runner/user_id/SME IPO Base.xlsx",
+      "local": "query runner/user_id/SME IPO Base.xlsx",
+      "type": "file",
+      "size": 1148344
+    },
+    {
+      "remote": "PRATHAM/query runner/user_id/user-id.ipynb",
+      "local": "query runner/user_id/user-id.ipynb",
+      "type": "notebook",
+      "size": 10190
+    },
+    {
+      "remote": "PRATHAM/query runner/check.csv",
+      "local": "query runner/check.csv",
+      "type": "file",
+      "size": 192800249
+    },
+    {
+      "remote": "PRATHAM/query runner/Not_traded_eq_26052026_.csv",
+      "local": "query runner/Not_traded_eq_26052026_.csv",
+      "type": "file",
+      "size": 2300925
+    },
+    {
+      "remote": "PRATHAM/query runner/Not_traded_fno_26052026_.csv",
+      "local": "query runner/Not_traded_fno_26052026_.csv",
+      "type": "file",
+      "size": 1801640
+    },
+    {
+      "remote": "PRATHAM/query runner/query_download.ipynb",
+      "local": "query runner/query_download.ipynb",
+      "type": "notebook",
+      "size": 45174
+    },
+    {
+      "remote": "PRATHAM/query runner/query_runner.py",
+      "local": "query runner/query_runner.py",
+      "type": "file",
+      "size": 9143
+    },
+    {
+      "remote": "PRATHAM/query runner/sagar_mtf_base_visited365.csv",
+      "local": "query runner/sagar_mtf_base_visited365.csv",
+      "type": "file",
+      "size": 9442408
+    },
+    {
+      "remote": "PRATHAM/query runner/tnc_logs_dec2025.csv",
+      "local": "query runner/tnc_logs_dec2025.csv",
+      "type": "file",
+      "size": 1115380
+    },
+    {
+      "remote": "PRATHAM/query runner/tnc_logs_feb2026.csv",
+      "local": "query runner/tnc_logs_feb2026.csv",
+      "type": "file",
+      "size": 15547634
+    },
+    {
+      "remote": "PRATHAM/query runner/tnc_logs_jan2026.csv",
+      "local": "query runner/tnc_logs_jan2026.csv",
+      "type": "file",
+      "size": 11884255
+    },
+    {
+      "remote": "PRATHAM/query runner/tnc_logs_mar2026.csv",
+      "local": "query runner/tnc_logs_mar2026.csv",
+      "type": "file",
+      "size": 11925769
+    },
+    {
+      "remote": "PRATHAM/query runner/tnc_logs_nov2025.csv",
+      "local": "query runner/tnc_logs_nov2025.csv",
+      "type": "file",
+      "size": 274212
+    },
+    {
+      "remote": "PRATHAM/query runner/user-id_wise.ipynb",
+      "local": "query runner/user-id_wise.ipynb",
+      "type": "notebook",
+      "size": 15924
+    },
+    {
+      "remote": "PRATHAM/query runner/vishaL_COHORT.csv",
+      "local": "query runner/vishaL_COHORT.csv",
+      "type": "file",
+      "size": 2501
+    },
+    {
+      "remote": "PRATHAM/tsdb queires/onboarding.csv",
+      "local": "tsdb queires/onboarding.csv",
+      "type": "file",
+      "size": 57150
+    },
+    {
+      "remote": "PRATHAM/tsdb queires/onboarding_23Jun_1802.csv",
+      "local": "tsdb queires/onboarding_23Jun_1802.csv",
+      "type": "file",
+      "size": 11370
+    },
+    {
+      "remote": "PRATHAM/tsdb queires/PDP.ipynb",
+      "local": "tsdb queires/PDP.ipynb",
+      "type": "notebook",
+      "size": 4199
+    },
+    {
+      "remote": "PRATHAM/tsdb queires/pdp_altbase_insert.ipynb",
+      "local": "tsdb queires/pdp_altbase_insert.ipynb",
+      "type": "notebook",
+      "size": 8462
+    },
+    {
+      "remote": "PRATHAM/tsdb queires/Untitled.ipynb",
+      "local": "tsdb queires/Untitled.ipynb",
+      "type": "notebook",
+      "size": 9529
+    },
+    {
+      "remote": "PRATHAM/tsdb queires/Untitled1.ipynb",
+      "local": "tsdb queires/Untitled1.ipynb",
+      "type": "notebook",
+      "size": 607
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/back up/vishal_22_jun_PART1.csv",
+      "local": "Untitled Folder/vishal/back up/vishal_22_jun_PART1.csv",
+      "type": "file",
+      "size": 6503139
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/back up/vishal_22_jun_PART2.csv",
+      "local": "Untitled Folder/vishal/back up/vishal_22_jun_PART2.csv",
+      "type": "file",
+      "size": 18201892
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/back up/vishal_22_jun_PART3.csv",
+      "local": "Untitled Folder/vishal/back up/vishal_22_jun_PART3.csv",
+      "type": "file",
+      "size": 38496981
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/csv/vishal_22_jun_PART1.csv",
+      "local": "Untitled Folder/vishal/csv/vishal_22_jun_PART1.csv",
+      "type": "file",
+      "size": 6503139
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/csv/vishal_22_jun_PART2.csv",
+      "local": "Untitled Folder/vishal/csv/vishal_22_jun_PART2.csv",
+      "type": "file",
+      "size": 18201892
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/csv/vishal_22_jun_PART3.csv",
+      "local": "Untitled Folder/vishal/csv/vishal_22_jun_PART3.csv",
+      "type": "file",
+      "size": 38496981
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/excel/vishal_22_jun_PART1.xlsx",
+      "local": "Untitled Folder/vishal/excel/vishal_22_jun_PART1.xlsx",
+      "type": "file",
+      "size": 5963994
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/excel/vishal_22_jun_PART2.xlsx",
+      "local": "Untitled Folder/vishal/excel/vishal_22_jun_PART2.xlsx",
+      "type": "file",
+      "size": 16038684
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/excel/vishal_22_jun_PART3.xlsx",
+      "local": "Untitled Folder/vishal/excel/vishal_22_jun_PART3.xlsx",
+      "type": "file",
+      "size": 33426042
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/BOID_UCC.ipynb",
+      "local": "Untitled Folder/vishal/BOID_UCC.ipynb",
+      "type": "notebook",
+      "size": 23772
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/BOIDUCCREQagainstUSERIDMAY2026.xlsx",
+      "local": "Untitled Folder/vishal/BOIDUCCREQagainstUSERIDMAY2026.xlsx",
+      "type": "file",
+      "size": 16337139
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/BOIDUCCREQagainstUSERIDMAY2026_all_user_ids.csv",
+      "local": "Untitled Folder/vishal/BOIDUCCREQagainstUSERIDMAY2026_all_user_ids.csv",
+      "type": "file",
+      "size": 17181228
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/dec_pii_output (5).csv",
+      "local": "Untitled Folder/vishal/dec_pii_output (5).csv",
+      "type": "file",
+      "size": 59914744
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/enc_decr_file division.ipynb",
+      "local": "Untitled Folder/vishal/enc_decr_file division.ipynb",
+      "type": "notebook",
+      "size": 8550
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/vishal/Untitled.ipynb",
+      "local": "Untitled Folder/vishal/Untitled.ipynb",
+      "type": "notebook",
+      "size": 22851
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Active_client_1.csv",
+      "local": "Untitled Folder/Active_client_1.csv",
+      "type": "file",
+      "size": 48888738
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Active_client_2.csv",
+      "local": "Untitled Folder/Active_client_2.csv",
+      "type": "file",
+      "size": 50000020
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Active_client_3.csv",
+      "local": "Untitled Folder/Active_client_3.csv",
+      "type": "file",
+      "size": 50000044
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Active_client_4.csv",
+      "local": "Untitled Folder/Active_client_4.csv",
+      "type": "file",
+      "size": 50000044
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Active_client_5.csv",
+      "local": "Untitled Folder/Active_client_5.csv",
+      "type": "file",
+      "size": 50000044
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Active_client_6.csv",
+      "local": "Untitled Folder/Active_client_6.csv",
+      "type": "file",
+      "size": 50000044
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Active_client_7.csv",
+      "local": "Untitled Folder/Active_client_7.csv",
+      "type": "file",
+      "size": 25711394
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Untitled.ipynb",
+      "local": "Untitled Folder/Untitled.ipynb",
+      "type": "notebook",
+      "size": 20707
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Untitled1.ipynb",
+      "local": "Untitled Folder/Untitled1.ipynb",
+      "type": "notebook",
+      "size": 34772
+    },
+    {
+      "remote": "PRATHAM/Untitled Folder/Untitled2.ipynb",
+      "local": "Untitled Folder/Untitled2.ipynb",
+      "type": "notebook",
+      "size": 31445
+    },
+    {
+      "remote": "PRATHAM/YYYYYYAAYYYYY/27_May/redshift_order_brok_data_27_May.csv",
+      "local": "YYYYYYAAYYYYY/27_May/redshift_order_brok_data_27_May.csv",
+      "type": "file",
+      "size": 1527364
+    },
+    {
+      "remote": "PRATHAM/YYYYYYAAYYYYY/27_May/user_wise_orders_0_1_27_May.csv",
+      "local": "YYYYYYAAYYYYY/27_May/user_wise_orders_0_1_27_May.csv",
+      "type": "file",
+      "size": 565660
+    },
+    {
+      "remote": "PRATHAM/YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA-Copy1.ipynb",
+      "local": "YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA-Copy1.ipynb",
+      "type": "notebook",
+      "size": 20917
+    },
+    {
+      "remote": "PRATHAM/YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA.ipynb",
+      "local": "YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA.ipynb",
+      "type": "notebook",
+      "size": 20917
+    },
+    {
+      "remote": "PRATHAM/YYYYYYAAYYYYY/Untitled.ipynb",
+      "local": "YYYYYYAAYYYYY/Untitled.ipynb",
+      "type": "notebook",
+      "size": 15883
+    },
+    {
+      "remote": "PRATHAM/grapcookie testing .ipynb",
+      "local": "grapcookie testing .ipynb",
+      "type": "notebook",
+      "size": 10737
+    },
+    {
+      "remote": "PRATHAM/i.txt",
+      "local": "i.txt",
+      "type": "file",
+      "size": 0
+    },
+    {
+      "remote": "PRATHAM/router_pm-feb-rml_adjusted_bct.csv",
+      "local": "router_pm-feb-rml_adjusted_bct.csv",
+      "type": "file",
+      "size": 40751230
+    },
+    {
+      "remote": "PRATHAM/router_pmotp-feb-rml.csv",
+      "local": "router_pmotp-feb-rml.csv",
+      "type": "file",
+      "size": 158404663
+    },
+    {
+      "remote": "PRATHAM/router_pmotp-feb-rml_adjusted.csv",
+      "local": "router_pmotp-feb-rml_adjusted.csv",
+      "type": "file",
+      "size": 140811749
+    },
+    {
+      "remote": "PRATHAM/router_pmotp-feb-rml_adjusted_bct.csv",
+      "local": "router_pmotp-feb-rml_adjusted_bct.csv",
+      "type": "file",
+      "size": 22976182
+    },
+    {
+      "remote": "PRATHAM/superset_cookies.pkl",
+      "local": "superset_cookies.pkl",
+      "type": "file",
+      "size": 299
+    },
+    {
+      "remote": "PRATHAM/Untitled.ipynb",
+      "local": "Untitled.ipynb",
+      "type": "notebook",
+      "size": 84555
+    },
+    {
+      "remote": "PRATHAM/Untitled1.ipynb",
+      "local": "Untitled1.ipynb",
+      "type": "notebook",
+      "size": 31705
+    }
+  ]
+}

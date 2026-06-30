@@ -1,0 +1,2816 @@
+{
+  "name": "PRATHAM",
+  "path": "",
+  "type": "folder",
+  "folders": [
+    {
+      "name": "automate",
+      "path": "automate",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "inder",
+          "path": "automate/inder",
+          "type": "folder",
+          "folders": [
+            {
+              "name": "29_May_to_29_May",
+              "path": "automate/inder/29_May_to_29_May",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "automate-inder-29_may_to_29_may-redshift_order_brok_data.csv",
+                  "name": "redshift_order_brok_data.csv",
+                  "kind": "data",
+                  "local": "automate/inder/29_May_to_29_May/redshift_order_brok_data.csv",
+                  "modified_at": "2026-06-30 02:32:15"
+                },
+                {
+                  "id": "automate-inder-29_may_to_29_may-tsdb_29_may_intradayleverage290526_863_eqsmallcase290526_532_altmtfusers290526_2_mtfdrop",
+                  "name": "TSDB_29_May_intradayleverage290526_863_eqsmallcase290526_532_altmtfusers290526_2_mtfdropoff2.csv",
+                  "kind": "data",
+                  "local": "automate/inder/29_May_to_29_May/TSDB_29_May_intradayleverage290526_863_eqsmallcase290526_532_altmtfusers290526_2_mtfdropoff2.csv",
+                  "modified_at": "2026-06-30 02:32:15"
+                },
+                {
+                  "id": "automate-inder-29_may_to_29_may-tsdb_pivot_utm_campaign_29_may.csv",
+                  "name": "TSDB_Pivot_UTM_Campaign_29_May.csv",
+                  "kind": "data",
+                  "local": "automate/inder/29_May_to_29_May/TSDB_Pivot_UTM_Campaign_29_May.csv",
+                  "modified_at": "2026-06-30 02:32:15"
+                },
+                {
+                  "id": "automate-inder-29_may_to_29_may-user_wise_orders_0_1.csv",
+                  "name": "user_wise_orders_0_1.csv",
+                  "kind": "data",
+                  "local": "automate/inder/29_May_to_29_May/user_wise_orders_0_1.csv",
+                  "modified_at": "2026-06-30 02:32:15"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "automate-inder-brok-order-auto.ipynb",
+              "name": "brok order auto.ipynb",
+              "kind": "notebook",
+              "local": "automate/inder/brok order auto.ipynb",
+              "modified_at": "2026-06-30 02:32:15"
+            },
+            {
+              "id": "automate-inder-jupiter_task1_2026-05-26_to_2026-05-26.xlsx",
+              "name": "jupiter_task1_2026-05-26_to_2026-05-26.xlsx",
+              "kind": "data",
+              "local": "automate/inder/jupiter_task1_2026-05-26_to_2026-05-26.xlsx",
+              "modified_at": "2026-06-30 02:32:16"
+            },
+            {
+              "id": "automate-inder-untitled.ipynb",
+              "name": "Untitled.ipynb",
+              "kind": "notebook",
+              "local": "automate/inder/Untitled.ipynb",
+              "modified_at": "2026-06-30 02:32:16"
+            }
+          ]
+        },
+        {
+          "name": "isin ",
+          "path": "automate/isin ",
+          "type": "folder",
+          "folders": [],
+          "files": [
+            {
+              "id": "automate-isin-nse_equity_isin_20260605.csv",
+              "name": "nse_equity_isin_20260605.csv",
+              "kind": "data",
+              "local": "automate/isin /nse_equity_isin_20260605.csv",
+              "modified_at": "2026-06-30 02:32:16"
+            },
+            {
+              "id": "automate-isin-nse_equity_isin_20260606.csv",
+              "name": "nse_equity_isin_20260606.csv",
+              "kind": "data",
+              "local": "automate/isin /nse_equity_isin_20260606.csv",
+              "modified_at": "2026-06-30 02:32:16"
+            },
+            {
+              "id": "automate-isin-nse_equity_isin_20260615.csv",
+              "name": "nse_equity_isin_20260615.csv",
+              "kind": "data",
+              "local": "automate/isin /nse_equity_isin_20260615.csv",
+              "modified_at": "2026-06-30 02:32:16"
+            },
+            {
+              "id": "automate-isin-nse_slow_price.ipynb",
+              "name": "nse_slow_price.ipynb",
+              "kind": "notebook",
+              "local": "automate/isin /nse_slow_price.ipynb",
+              "modified_at": "2026-06-30 02:32:16"
+            },
+            {
+              "id": "automate-isin-untitled.ipynb",
+              "name": "Untitled.ipynb",
+              "kind": "notebook",
+              "local": "automate/isin /Untitled.ipynb",
+              "modified_at": "2026-06-30 02:32:16"
+            },
+            {
+              "id": "automate-isin-untitled1.ipynb",
+              "name": "Untitled1.ipynb",
+              "kind": "notebook",
+              "local": "automate/isin /Untitled1.ipynb",
+              "modified_at": "2026-06-30 02:32:16"
+            },
+            {
+              "id": "automate-isin-untitled2.ipynb",
+              "name": "Untitled2.ipynb",
+              "kind": "notebook",
+              "local": "automate/isin /Untitled2.ipynb",
+              "modified_at": "2026-06-30 02:32:16"
+            }
+          ]
+        },
+        {
+          "name": "VSH TEAM",
+          "path": "automate/VSH TEAM",
+          "type": "folder",
+          "folders": [
+            {
+              "name": "01_Jun",
+              "path": "automate/VSH TEAM/01_Jun",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "automate-vsh-team-01_jun-campaign_conversion_01_jun.csv",
+                  "name": "campaign_conversion_01_Jun.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/01_Jun/campaign_conversion_01_Jun.csv",
+                  "modified_at": "2026-06-30 02:32:17"
+                },
+                {
+                  "id": "automate-vsh-team-01_jun-campaign_conversion_pivot_01_jun.csv",
+                  "name": "campaign_conversion_pivot_01_Jun.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/01_Jun/campaign_conversion_pivot_01_Jun.csv",
+                  "modified_at": "2026-06-30 02:32:17"
+                },
+                {
+                  "id": "automate-vsh-team-01_jun-jupiter_campaign_report_01_jun.xlsx",
+                  "name": "Jupiter_Campaign_Report_01_Jun.xlsx",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/01_Jun/Jupiter_Campaign_Report_01_Jun.xlsx",
+                  "modified_at": "2026-06-30 02:32:17"
+                },
+                {
+                  "id": "automate-vsh-team-01_jun-redshift_order_brok_data_01_jun.csv",
+                  "name": "redshift_order_brok_data_01_Jun.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/01_Jun/redshift_order_brok_data_01_Jun.csv",
+                  "modified_at": "2026-06-30 02:32:17"
+                },
+                {
+                  "id": "automate-vsh-team-01_jun-tsdb_01_jun_userwise_clicked_utm_campaign.csv",
+                  "name": "TSDB_01_Jun_userwise_clicked_utm_campaign.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/01_Jun/TSDB_01_Jun_userwise_clicked_utm_campaign.csv",
+                  "modified_at": "2026-06-30 02:32:17"
+                },
+                {
+                  "id": "automate-vsh-team-01_jun-tsdb_pivot_utm_campaign_01_jun.csv",
+                  "name": "TSDB_Pivot_UTM_Campaign_01_Jun.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/01_Jun/TSDB_Pivot_UTM_Campaign_01_Jun.csv",
+                  "modified_at": "2026-06-30 02:32:17"
+                },
+                {
+                  "id": "automate-vsh-team-01_jun-user_wise_orders_0_1_01_jun.csv",
+                  "name": "user_wise_orders_0_1_01_Jun.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/01_Jun/user_wise_orders_0_1_01_Jun.csv",
+                  "modified_at": "2026-06-30 02:32:17"
+                }
+              ]
+            },
+            {
+              "name": "29_May",
+              "path": "automate/VSH TEAM/29_May",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "automate-vsh-team-29_may-campaign_conversion_29_may.csv",
+                  "name": "campaign_conversion_29_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/29_May/campaign_conversion_29_May.csv",
+                  "modified_at": "2026-06-30 02:32:18"
+                },
+                {
+                  "id": "automate-vsh-team-29_may-campaign_conversion_pivot_29_may.csv",
+                  "name": "campaign_conversion_pivot_29_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/29_May/campaign_conversion_pivot_29_May.csv",
+                  "modified_at": "2026-06-30 02:32:18"
+                },
+                {
+                  "id": "automate-vsh-team-29_may-jupiter_campaign_report_29_may.xlsx",
+                  "name": "Jupiter_Campaign_Report_29_May.xlsx",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/29_May/Jupiter_Campaign_Report_29_May.xlsx",
+                  "modified_at": "2026-06-30 02:32:18"
+                },
+                {
+                  "id": "automate-vsh-team-29_may-redshift_order_brok_data_29_may.csv",
+                  "name": "redshift_order_brok_data_29_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/29_May/redshift_order_brok_data_29_May.csv",
+                  "modified_at": "2026-06-30 02:32:18"
+                },
+                {
+                  "id": "automate-vsh-team-29_may-tsdb_29_may_userwise_clicked_utm_campaign.csv",
+                  "name": "TSDB_29_May_userwise_clicked_utm_campaign.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/29_May/TSDB_29_May_userwise_clicked_utm_campaign.csv",
+                  "modified_at": "2026-06-30 02:32:18"
+                },
+                {
+                  "id": "automate-vsh-team-29_may-tsdb_pivot_utm_campaign_29_may.csv",
+                  "name": "TSDB_Pivot_UTM_Campaign_29_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/29_May/TSDB_Pivot_UTM_Campaign_29_May.csv",
+                  "modified_at": "2026-06-30 02:32:18"
+                },
+                {
+                  "id": "automate-vsh-team-29_may-user_wise_orders_0_1_29_may.csv",
+                  "name": "user_wise_orders_0_1_29_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/29_May/user_wise_orders_0_1_29_May.csv",
+                  "modified_at": "2026-06-30 02:32:19"
+                }
+              ]
+            },
+            {
+              "name": "31_May",
+              "path": "automate/VSH TEAM/31_May",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "automate-vsh-team-31_may-campaign_conversion_31_may.csv",
+                  "name": "campaign_conversion_31_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/31_May/campaign_conversion_31_May.csv",
+                  "modified_at": "2026-06-30 02:32:19"
+                },
+                {
+                  "id": "automate-vsh-team-31_may-campaign_conversion_pivot_31_may.csv",
+                  "name": "campaign_conversion_pivot_31_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/31_May/campaign_conversion_pivot_31_May.csv",
+                  "modified_at": "2026-06-30 02:32:19"
+                },
+                {
+                  "id": "automate-vsh-team-31_may-jupiter_campaign_report_31_may.xlsx",
+                  "name": "Jupiter_Campaign_Report_31_May.xlsx",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/31_May/Jupiter_Campaign_Report_31_May.xlsx",
+                  "modified_at": "2026-06-30 02:32:19"
+                },
+                {
+                  "id": "automate-vsh-team-31_may-redshift_order_brok_data_31_may.csv",
+                  "name": "redshift_order_brok_data_31_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/31_May/redshift_order_brok_data_31_May.csv",
+                  "modified_at": "2026-06-30 02:32:19"
+                },
+                {
+                  "id": "automate-vsh-team-31_may-tsdb_31_may_userwise_clicked_utm_campaign.csv",
+                  "name": "TSDB_31_May_userwise_clicked_utm_campaign.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/31_May/TSDB_31_May_userwise_clicked_utm_campaign.csv",
+                  "modified_at": "2026-06-30 02:32:19"
+                },
+                {
+                  "id": "automate-vsh-team-31_may-tsdb_pivot_utm_campaign_31_may.csv",
+                  "name": "TSDB_Pivot_UTM_Campaign_31_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/31_May/TSDB_Pivot_UTM_Campaign_31_May.csv",
+                  "modified_at": "2026-06-30 02:32:19"
+                },
+                {
+                  "id": "automate-vsh-team-31_may-user_wise_orders_0_1_31_may.csv",
+                  "name": "user_wise_orders_0_1_31_May.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/31_May/user_wise_orders_0_1_31_May.csv",
+                  "modified_at": "2026-06-30 02:32:19"
+                }
+              ]
+            },
+            {
+              "name": "testing '",
+              "path": "automate/VSH TEAM/testing '",
+              "type": "folder",
+              "folders": [
+                {
+                  "name": "moretesting script live ",
+                  "path": "automate/VSH TEAM/testing '/moretesting script live ",
+                  "type": "folder",
+                  "folders": [
+                    {
+                      "name": "EBU DATA for VISHAL TEAM",
+                      "path": "automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM",
+                      "type": "folder",
+                      "folders": [
+                        {
+                          "name": "16 JUN 2026",
+                          "path": "automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026",
+                          "type": "folder",
+                          "folders": [],
+                          "files": [
+                            {
+                              "id": "automate-vsh-team-testing-moretesting-script-live-ebu-data-for-vishal-team-16-jun-2026-ebu_holding_clean_2026_06_16.xlsx",
+                              "name": "ebu_holding_clean_2026_06_16.xlsx",
+                              "kind": "data",
+                              "local": "automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026/ebu_holding_clean_2026_06_16.xlsx",
+                              "modified_at": "2026-06-30 02:32:42"
+                            },
+                            {
+                              "id": "automate-vsh-team-testing-moretesting-script-live-ebu-data-for-vishal-team-16-jun-2026-ebu_top2_profit_isins_2026_06_16.",
+                              "name": "ebu_top2_profit_isins_2026_06_16.xlsx",
+                              "kind": "data",
+                              "local": "automate/VSH TEAM/testing '/moretesting script live /EBU DATA for VISHAL TEAM/16 JUN 2026/ebu_top2_profit_isins_2026_06_16.xlsx",
+                              "modified_at": "2026-06-30 02:32:44"
+                            }
+                          ]
+                        }
+                      ],
+                      "files": []
+                    },
+                    {
+                      "name": "IT WORKS BUT FLAWED ",
+                      "path": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED ",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "automate-vsh-team-testing-moretesting-script-live-it-works-but-flawed-ebu_data_.ipynb",
+                          "name": "ebu_data_.ipynb",
+                          "kind": "notebook",
+                          "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_data_.ipynb",
+                          "modified_at": "2026-06-30 02:32:44"
+                        },
+                        {
+                          "id": "automate-vsh-team-testing-moretesting-script-live-it-works-but-flawed-ebu_isin_distribution_2026_06_15.png",
+                          "name": "ebu_isin_distribution_2026_06_15.png",
+                          "kind": "image",
+                          "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_isin_distribution_2026_06_15.png",
+                          "modified_at": "2026-06-30 02:32:44"
+                        },
+                        {
+                          "id": "automate-vsh-team-testing-moretesting-script-live-it-works-but-flawed-ebu_top2_profit_isins_2026_06_16.csv",
+                          "name": "ebu_top2_profit_isins_2026_06_16.csv",
+                          "kind": "data",
+                          "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /ebu_top2_profit_isins_2026_06_16.csv",
+                          "modified_at": "2026-06-30 02:32:49"
+                        },
+                        {
+                          "id": "automate-vsh-team-testing-moretesting-script-live-it-works-but-flawed-live_price_fetch.ipynb",
+                          "name": "live_price_fetch.ipynb",
+                          "kind": "notebook",
+                          "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /live_price_fetch.ipynb",
+                          "modified_at": "2026-06-30 02:32:49"
+                        },
+                        {
+                          "id": "automate-vsh-team-testing-moretesting-script-live-it-works-but-flawed-nse_equity_isin_20260616.csv",
+                          "name": "nse_equity_isin_20260616.csv",
+                          "kind": "data",
+                          "local": "automate/VSH TEAM/testing '/moretesting script live /IT WORKS BUT FLAWED /nse_equity_isin_20260616.csv",
+                          "modified_at": "2026-06-30 02:32:49"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": [
+                    {
+                      "id": "automate-vsh-team-testing-moretesting-script-live-ebu_base_price_mapping_-top2.ipynb",
+                      "name": "EBU_BASE_PRICE_MAPPING_&TOP2.ipynb",
+                      "kind": "notebook",
+                      "local": "automate/VSH TEAM/testing '/moretesting script live /EBU_BASE_PRICE_MAPPING_&TOP2.ipynb",
+                      "modified_at": "2026-06-30 02:32:49"
+                    },
+                    {
+                      "id": "automate-vsh-team-testing-moretesting-script-live-ebu_isin_distribution_2026_06_15.png",
+                      "name": "ebu_isin_distribution_2026_06_15.png",
+                      "kind": "image",
+                      "local": "automate/VSH TEAM/testing '/moretesting script live /ebu_isin_distribution_2026_06_15.png",
+                      "modified_at": "2026-06-30 02:32:49"
+                    },
+                    {
+                      "id": "automate-vsh-team-testing-moretesting-script-live-ebu_top2_profit_isins_2026_06_16.csv",
+                      "name": "ebu_top2_profit_isins_2026_06_16.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/testing '/moretesting script live /ebu_top2_profit_isins_2026_06_16.csv",
+                      "modified_at": "2026-06-30 02:32:51"
+                    },
+                    {
+                      "id": "automate-vsh-team-testing-moretesting-script-live-live_price_fetch.ipynb",
+                      "name": "live_price_fetch.ipynb",
+                      "kind": "notebook",
+                      "local": "automate/VSH TEAM/testing '/moretesting script live /live_price_fetch.ipynb",
+                      "modified_at": "2026-06-30 02:32:51"
+                    },
+                    {
+                      "id": "automate-vsh-team-testing-moretesting-script-live-nse_equity_isin_20260616.csv",
+                      "name": "nse_equity_isin_20260616.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/testing '/moretesting script live /nse_equity_isin_20260616.csv",
+                      "modified_at": "2026-06-30 02:32:51"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "automate-vsh-team-testing-17_jun_ebu_base_price_mapping_-top2.ipynb",
+                  "name": "17_JUN_EBU_BASE_PRICE_MAPPING_&TOP2.ipynb",
+                  "kind": "notebook",
+                  "local": "automate/VSH TEAM/testing '/17_JUN_EBU_BASE_PRICE_MAPPING_&TOP2.ipynb",
+                  "modified_at": "2026-06-30 02:32:51"
+                },
+                {
+                  "id": "automate-vsh-team-testing-ebu_isin_distribution.png",
+                  "name": "ebu_isin_distribution.png",
+                  "kind": "image",
+                  "local": "automate/VSH TEAM/testing '/ebu_isin_distribution.png",
+                  "modified_at": "2026-06-30 02:32:51"
+                },
+                {
+                  "id": "automate-vsh-team-testing-isin_live_price_fetch.ipynb",
+                  "name": "isin_live_price_fetch.ipynb",
+                  "kind": "notebook",
+                  "local": "automate/VSH TEAM/testing '/isin_live_price_fetch.ipynb",
+                  "modified_at": "2026-06-30 02:32:51"
+                },
+                {
+                  "id": "automate-vsh-team-testing-nse_equity_isin_20260615.csv",
+                  "name": "nse_equity_isin_20260615.csv",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/testing '/nse_equity_isin_20260615.csv",
+                  "modified_at": "2026-06-30 02:32:51"
+                },
+                {
+                  "id": "automate-vsh-team-testing-user_profit_nudging.ipynb",
+                  "name": "user_profit_nudging.ipynb",
+                  "kind": "notebook",
+                  "local": "automate/VSH TEAM/testing '/user_profit_nudging.ipynb",
+                  "modified_at": "2026-06-30 02:32:51"
+                }
+              ]
+            },
+            {
+              "name": "VERY MAJOR AUTOMATING",
+              "path": "automate/VSH TEAM/VERY MAJOR AUTOMATING",
+              "type": "folder",
+              "folders": [
+                {
+                  "name": "19 Jun 2026",
+                  "path": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "automate-vsh-team-very-major-automating-19-jun-2026-p2_19jun2026.xlsx",
+                      "name": "P2_19Jun2026.xlsx",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P2_19Jun2026.xlsx",
+                      "modified_at": "2026-06-30 02:32:55"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-19-jun-2026-p3_19jun2026.xlsx",
+                      "name": "P3_19Jun2026.xlsx",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P3_19Jun2026.xlsx",
+                      "modified_at": "2026-06-30 02:32:56"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-19-jun-2026-p4_19jun2026.xlsx",
+                      "name": "P4_19Jun2026.xlsx",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/P4_19Jun2026.xlsx",
+                      "modified_at": "2026-06-30 02:32:56"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-19-jun-2026-whatsapp_campaign_pipeline_v2.ipynb",
+                      "name": "WhatsApp_Campaign_Pipeline_v2.ipynb",
+                      "kind": "notebook",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/19 Jun 2026/WhatsApp_Campaign_Pipeline_v2.ipynb",
+                      "modified_at": "2026-06-30 02:32:56"
+                    }
+                  ]
+                },
+                {
+                  "name": "back up 2 ",
+                  "path": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 ",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "automate-vsh-team-very-major-automating-back-up-2-p2_raw.csv",
+                      "name": "P2_RAW.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P2_RAW.csv",
+                      "modified_at": "2026-06-30 02:33:09"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-back-up-2-p2_temvscoh.csv",
+                      "name": "P2_TemVsCoh.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P2_TemVsCoh.csv",
+                      "modified_at": "2026-06-30 02:33:09"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-back-up-2-p3.csv",
+                      "name": "P3.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P3.csv",
+                      "modified_at": "2026-06-30 02:33:10"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-back-up-2-p4.csv",
+                      "name": "P4.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/back up 2 /P4.csv",
+                      "modified_at": "2026-06-30 02:33:10"
+                    }
+                  ]
+                },
+                {
+                  "name": "BACKUP",
+                  "path": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP",
+                  "type": "folder",
+                  "folders": [
+                    {
+                      "name": "19 Jun 2026",
+                      "path": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "automate-vsh-team-very-major-automating-backup-19-jun-2026-p2_messagelog_19jun2026.xlsx",
+                          "name": "P2_MessageLog_19Jun2026.xlsx",
+                          "kind": "data",
+                          "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P2_MessageLog_19Jun2026.xlsx",
+                          "modified_at": "2026-06-30 02:33:13"
+                        },
+                        {
+                          "id": "automate-vsh-team-very-major-automating-backup-19-jun-2026-p3_campaignsummary_19jun2026.xlsx",
+                          "name": "P3_CampaignSummary_19Jun2026.xlsx",
+                          "kind": "data",
+                          "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P3_CampaignSummary_19Jun2026.xlsx",
+                          "modified_at": "2026-06-30 02:33:13"
+                        },
+                        {
+                          "id": "automate-vsh-team-very-major-automating-backup-19-jun-2026-p4_segmentbreakdown_19jun2026.xlsx",
+                          "name": "P4_SegmentBreakdown_19Jun2026.xlsx",
+                          "kind": "data",
+                          "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/P4_SegmentBreakdown_19Jun2026.xlsx",
+                          "modified_at": "2026-06-30 02:33:13"
+                        },
+                        {
+                          "id": "automate-vsh-team-very-major-automating-backup-19-jun-2026-whatsapp_campaign_pipeline.ipynb",
+                          "name": "WhatsApp_Campaign_Pipeline.ipynb",
+                          "kind": "notebook",
+                          "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/19 Jun 2026/WhatsApp_Campaign_Pipeline.ipynb",
+                          "modified_at": "2026-06-30 02:33:14"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": [
+                    {
+                      "id": "automate-vsh-team-very-major-automating-backup-p2_messagelog.csv",
+                      "name": "P2_MessageLog.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P2_MessageLog.csv",
+                      "modified_at": "2026-06-30 02:33:27"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-backup-p2_tempvscohortpivot.csv",
+                      "name": "P2_TempVsCohortPivot.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P2_TempVsCohortPivot.csv",
+                      "modified_at": "2026-06-30 02:33:27"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-backup-p3_campaignsummary.csv",
+                      "name": "P3_CampaignSummary.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P3_CampaignSummary.csv",
+                      "modified_at": "2026-06-30 02:33:27"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-backup-p4_segmentbreakdown.csv",
+                      "name": "P4_SegmentBreakdown.csv",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/P4_SegmentBreakdown.csv",
+                      "modified_at": "2026-06-30 02:33:27"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-backup-process-1.xlsx",
+                      "name": "Process-1.xlsx",
+                      "kind": "data",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/Process-1.xlsx",
+                      "modified_at": "2026-06-30 02:33:30"
+                    },
+                    {
+                      "id": "automate-vsh-team-very-major-automating-backup-whatsapp_campaign_pipeline.ipynb",
+                      "name": "WhatsApp_Campaign_Pipeline.ipynb",
+                      "kind": "notebook",
+                      "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/BACKUP/WhatsApp_Campaign_Pipeline.ipynb",
+                      "modified_at": "2026-06-30 02:33:31"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "automate-vsh-team-very-major-automating-process-1.xlsx",
+                  "name": "Process-1.xlsx",
+                  "kind": "data",
+                  "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/Process-1.xlsx",
+                  "modified_at": "2026-06-30 02:33:34"
+                },
+                {
+                  "id": "automate-vsh-team-very-major-automating-whatsapp_campaign_pipeline_v2.ipynb",
+                  "name": "WhatsApp_Campaign_Pipeline_v2.ipynb",
+                  "kind": "notebook",
+                  "local": "automate/VSH TEAM/VERY MAJOR AUTOMATING/WhatsApp_Campaign_Pipeline_v2.ipynb",
+                  "modified_at": "2026-06-30 02:33:34"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "automate-vsh-team-campaign_input.xlsx",
+              "name": "campaign_input.xlsx",
+              "kind": "data",
+              "local": "automate/VSH TEAM/campaign_input.xlsx",
+              "modified_at": "2026-06-30 02:33:35"
+            },
+            {
+              "id": "automate-vsh-team-campaign_output_2026_jun_10.csv",
+              "name": "campaign_output_2026_jun_10.csv",
+              "kind": "data",
+              "local": "automate/VSH TEAM/campaign_output_2026_jun_10.csv",
+              "modified_at": "2026-06-30 02:33:42"
+            },
+            {
+              "id": "automate-vsh-team-campaign_output_2026_jun_10.xlsx",
+              "name": "campaign_output_2026_jun_10.xlsx",
+              "kind": "data",
+              "local": "automate/VSH TEAM/campaign_output_2026_jun_10.xlsx",
+              "modified_at": "2026-06-30 02:33:45"
+            },
+            {
+              "id": "automate-vsh-team-order_brok_utm_click_data.ipynb",
+              "name": "ORDER_BROK_UTM_CLICK_DATA.ipynb",
+              "kind": "notebook",
+              "local": "automate/VSH TEAM/ORDER_BROK_UTM_CLICK_DATA.ipynb",
+              "modified_at": "2026-06-30 02:33:45"
+            },
+            {
+              "id": "automate-vsh-team-vishal_t-1_campaign_data.ipynb",
+              "name": "vishal_t-1_campaign_data.ipynb",
+              "kind": "notebook",
+              "local": "automate/VSH TEAM/vishal_t-1_campaign_data.ipynb",
+              "modified_at": "2026-06-30 02:33:45"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "automate-vishal_t-1_campaign_data.ipynb",
+          "name": "vishal_t-1_campaign_data.ipynb",
+          "kind": "notebook",
+          "local": "automate/vishal_t-1_campaign_data.ipynb",
+          "modified_at": "2026-06-30 02:33:45"
+        }
+      ]
+    },
+    {
+      "name": "backup",
+      "path": "backup",
+      "type": "folder",
+      "folders": [],
+      "files": [
+        {
+          "id": "backup-snap-shot.ipynb",
+          "name": "snap shot.ipynb",
+          "kind": "notebook",
+          "local": "backup/snap shot.ipynb",
+          "modified_at": "2026-06-30 02:33:45"
+        }
+      ]
+    },
+    {
+      "name": "CHECK MARO",
+      "path": "CHECK MARO",
+      "type": "folder",
+      "folders": [],
+      "files": [
+        {
+          "id": "check-maro-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "CHECK MARO/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:33:45"
+        }
+      ]
+    },
+    {
+      "name": "chittara",
+      "path": "chittara",
+      "type": "folder",
+      "folders": [],
+      "files": [
+        {
+          "id": "chittara-inout.xlsx",
+          "name": "inout.xlsx",
+          "kind": "data",
+          "local": "chittara/inout.xlsx",
+          "modified_at": "2026-06-30 02:33:46"
+        },
+        {
+          "id": "chittara-pmla1686_chittara.csv",
+          "name": "PMLA1686_chittara.csv",
+          "kind": "data",
+          "local": "chittara/PMLA1686_chittara.csv",
+          "modified_at": "2026-06-30 02:33:46"
+        },
+        {
+          "id": "chittara-ucc_output.csv",
+          "name": "ucc_output.csv",
+          "kind": "data",
+          "local": "chittara/ucc_output.csv",
+          "modified_at": "2026-06-30 02:33:46"
+        },
+        {
+          "id": "chittara-user_ucc.ipynb",
+          "name": "user_ucc.ipynb",
+          "kind": "notebook",
+          "local": "chittara/user_ucc.ipynb",
+          "modified_at": "2026-06-30 02:33:46"
+        }
+      ]
+    },
+    {
+      "name": "deci deci rypt",
+      "path": "deci deci rypt",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "Untitled Folder",
+          "path": "deci deci rypt/Untitled Folder",
+          "type": "folder",
+          "folders": [],
+          "files": [
+            {
+              "id": "deci-deci-rypt-untitled-folder-reffered-part-2.csv",
+              "name": "REFFERED PART 2.csv",
+              "kind": "data",
+              "local": "deci deci rypt/Untitled Folder/REFFERED PART 2.csv",
+              "modified_at": "2026-06-30 02:33:47"
+            },
+            {
+              "id": "deci-deci-rypt-untitled-folder-reffered-part-2_decrypted.csv",
+              "name": "REFFERED PART 2_decrypted.csv",
+              "kind": "data",
+              "local": "deci deci rypt/Untitled Folder/REFFERED PART 2_decrypted.csv",
+              "modified_at": "2026-06-30 02:33:47"
+            },
+            {
+              "id": "deci-deci-rypt-untitled-folder-reffered_part1.csv",
+              "name": "REFFERED_PART1.csv",
+              "kind": "data",
+              "local": "deci deci rypt/Untitled Folder/REFFERED_PART1.csv",
+              "modified_at": "2026-06-30 02:33:47"
+            },
+            {
+              "id": "deci-deci-rypt-untitled-folder-reffered_part1_decrypted.csv",
+              "name": "REFFERED_PART1_decrypted.csv",
+              "kind": "data",
+              "local": "deci deci rypt/Untitled Folder/REFFERED_PART1_decrypted.csv",
+              "modified_at": "2026-06-30 02:33:47"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "deci-deci-rypt-newdecirypto.ipynb",
+          "name": "newDECIRYPTO.ipynb",
+          "kind": "notebook",
+          "local": "deci deci rypt/newDECIRYPTO.ipynb",
+          "modified_at": "2026-06-30 02:33:47"
+        },
+        {
+          "id": "deci-deci-rypt-reffered-part-2.csv",
+          "name": "REFFERED PART 2.csv",
+          "kind": "data",
+          "local": "deci deci rypt/REFFERED PART 2.csv",
+          "modified_at": "2026-06-30 02:33:47"
+        },
+        {
+          "id": "deci-deci-rypt-reffered-part-2_decrypted.csv",
+          "name": "REFFERED PART 2_decrypted.csv",
+          "kind": "data",
+          "local": "deci deci rypt/REFFERED PART 2_decrypted.csv",
+          "modified_at": "2026-06-30 02:33:47"
+        },
+        {
+          "id": "deci-deci-rypt-reffered_part1.csv",
+          "name": "REFFERED_PART1.csv",
+          "kind": "data",
+          "local": "deci deci rypt/REFFERED_PART1.csv",
+          "modified_at": "2026-06-30 02:33:47"
+        },
+        {
+          "id": "deci-deci-rypt-reffered_part1_decrypted.csv",
+          "name": "REFFERED_PART1_decrypted.csv",
+          "kind": "data",
+          "local": "deci deci rypt/REFFERED_PART1_decrypted.csv",
+          "modified_at": "2026-06-30 02:33:47"
+        },
+        {
+          "id": "deci-deci-rypt-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "deci deci rypt/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:33:47"
+        }
+      ]
+    },
+    {
+      "name": "DS PROJECT",
+      "path": "DS PROJECT",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "checks insigts",
+          "path": "DS PROJECT/checks insigts",
+          "type": "folder",
+          "folders": [
+            {
+              "name": "iq_pulse",
+              "path": "DS PROJECT/checks insigts/iq_pulse",
+              "type": "folder",
+              "folders": [
+                {
+                  "name": "data",
+                  "path": "DS PROJECT/checks insigts/iq_pulse/data",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "ds-project-checks-insigts-iq_pulse-data-events.csv",
+                      "name": "events.csv",
+                      "kind": "data",
+                      "local": "DS PROJECT/checks insigts/iq_pulse/data/events.csv",
+                      "modified_at": "2026-06-30 02:33:49"
+                    },
+                    {
+                      "id": "ds-project-checks-insigts-iq_pulse-data-events_live.parquet",
+                      "name": "events_live.parquet",
+                      "kind": "data",
+                      "local": "DS PROJECT/checks insigts/iq_pulse/data/events_live.parquet",
+                      "modified_at": "2026-06-30 02:33:55"
+                    }
+                  ]
+                },
+                {
+                  "name": "iq_pulse",
+                  "path": "DS PROJECT/checks insigts/iq_pulse/iq_pulse",
+                  "type": "folder",
+                  "folders": [
+                    {
+                      "name": "data",
+                      "path": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-data-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/__init__.py",
+                          "modified_at": "2026-06-30 02:33:55"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-data-schema.py",
+                          "name": "schema.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/schema.py",
+                          "modified_at": "2026-06-30 02:33:55"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-data-sources.py",
+                          "name": "sources.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/sources.py",
+                          "modified_at": "2026-06-30 02:33:55"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-data-synth.py",
+                          "name": "synth.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/data/synth.py",
+                          "modified_at": "2026-06-30 02:33:55"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "detectors",
+                      "path": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/__init__.py",
+                          "modified_at": "2026-06-30 02:33:55"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-anomaly.py",
+                          "name": "anomaly.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/anomaly.py",
+                          "modified_at": "2026-06-30 02:33:55"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-base.py",
+                          "name": "base.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/base.py",
+                          "modified_at": "2026-06-30 02:33:55"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-changepoint.py",
+                          "name": "changepoint.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/changepoint.py",
+                          "modified_at": "2026-06-30 02:33:55"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-churn.py",
+                          "name": "churn.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/churn.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-crosssell.py",
+                          "name": "crosssell.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/crosssell.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-driver.py",
+                          "name": "driver.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/driver.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-features.py",
+                          "name": "features.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/features.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-segment_shift.py",
+                          "name": "segment_shift.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/segment_shift.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-trend.py",
+                          "name": "trend.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/trend.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-detectors-util.py",
+                          "name": "util.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/detectors/util.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "insights",
+                      "path": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-insights-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/__init__.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-insights-model.py",
+                          "name": "model.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/model.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-insights-ranker.py",
+                          "name": "ranker.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/ranker.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-insights-render.py",
+                          "name": "render.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/render.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-insights-store.py",
+                          "name": "store.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/insights/store.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "learning",
+                      "path": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-learning-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/__init__.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-learning-baselines.py",
+                          "name": "baselines.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/baselines.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-learning-drift.py",
+                          "name": "drift.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/learning/drift.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "metrics",
+                      "path": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-metrics-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/__init__.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-metrics-builder.py",
+                          "name": "builder.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/builder.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        },
+                        {
+                          "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-metrics-catalog.py",
+                          "name": "catalog.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/metrics/catalog.py",
+                          "modified_at": "2026-06-30 02:33:56"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": [
+                    {
+                      "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-__init__.py",
+                      "name": "__init__.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/__init__.py",
+                      "modified_at": "2026-06-30 02:33:56"
+                    },
+                    {
+                      "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-cli.py",
+                      "name": "cli.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/cli.py",
+                      "modified_at": "2026-06-30 02:33:57"
+                    },
+                    {
+                      "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-config.py",
+                      "name": "config.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/config.py",
+                      "modified_at": "2026-06-30 02:33:57"
+                    },
+                    {
+                      "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-engine.py",
+                      "name": "engine.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/engine.py",
+                      "modified_at": "2026-06-30 02:33:57"
+                    },
+                    {
+                      "id": "ds-project-checks-insigts-iq_pulse-iq_pulse-writeback.py",
+                      "name": "writeback.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/checks insigts/iq_pulse/iq_pulse/writeback.py",
+                      "modified_at": "2026-06-30 02:33:57"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "ds-project-checks-insigts-iq_pulse-config.local.yaml",
+                  "name": "config.local.yaml",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/iq_pulse/config.local.yaml",
+                  "modified_at": "2026-06-30 02:33:57"
+                },
+                {
+                  "id": "ds-project-checks-insigts-iq_pulse-config.yaml",
+                  "name": "config.yaml",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/iq_pulse/config.yaml",
+                  "modified_at": "2026-06-30 02:33:57"
+                },
+                {
+                  "id": "ds-project-checks-insigts-iq_pulse-db.env.example",
+                  "name": "db.env.example",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/iq_pulse/db.env.example",
+                  "modified_at": "2026-06-30 02:33:57"
+                },
+                {
+                  "id": "ds-project-checks-insigts-iq_pulse-iqpulse_state.db",
+                  "name": "iqpulse_state.db",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/iq_pulse/iqpulse_state.db",
+                  "modified_at": "2026-06-30 02:33:57"
+                },
+                {
+                  "id": "ds-project-checks-insigts-iq_pulse-readme.md",
+                  "name": "README.md",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/iq_pulse/README.md",
+                  "modified_at": "2026-06-30 02:33:57"
+                },
+                {
+                  "id": "ds-project-checks-insigts-iq_pulse-requirements.txt",
+                  "name": "requirements.txt",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/iq_pulse/requirements.txt",
+                  "modified_at": "2026-06-30 02:33:57"
+                },
+                {
+                  "id": "ds-project-checks-insigts-iq_pulse-spec.md",
+                  "name": "SPEC.md",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/iq_pulse/SPEC.md",
+                  "modified_at": "2026-06-30 02:33:57"
+                }
+              ]
+            },
+            {
+              "name": "jupyter",
+              "path": "DS PROJECT/checks insigts/jupyter",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "ds-project-checks-insigts-jupyter-iq_pulse_run.ipynb",
+                  "name": "iq_pulse_run.ipynb",
+                  "kind": "notebook",
+                  "local": "DS PROJECT/checks insigts/jupyter/iq_pulse_run.ipynb",
+                  "modified_at": "2026-06-30 02:33:57"
+                },
+                {
+                  "id": "ds-project-checks-insigts-jupyter-readme.md",
+                  "name": "README.md",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/jupyter/README.md",
+                  "modified_at": "2026-06-30 02:33:57"
+                },
+                {
+                  "id": "ds-project-checks-insigts-jupyter-requirements.txt",
+                  "name": "requirements.txt",
+                  "kind": "file",
+                  "local": "DS PROJECT/checks insigts/jupyter/requirements.txt",
+                  "modified_at": "2026-06-30 02:33:57"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "ds-project-checks-insigts-iq_pulse_jupyter_upload.zip",
+              "name": "iq_pulse_jupyter_upload.zip",
+              "kind": "file",
+              "local": "DS PROJECT/checks insigts/iq_pulse_jupyter_upload.zip",
+              "modified_at": "2026-06-30 02:34:01"
+            },
+            {
+              "id": "ds-project-checks-insigts-untitled.ipynb",
+              "name": "Untitled.ipynb",
+              "kind": "notebook",
+              "local": "DS PROJECT/checks insigts/Untitled.ipynb",
+              "modified_at": "2026-06-30 02:34:01"
+            },
+            {
+              "id": "ds-project-checks-insigts-untitled1.ipynb",
+              "name": "Untitled1.ipynb",
+              "kind": "notebook",
+              "local": "DS PROJECT/checks insigts/Untitled1.ipynb",
+              "modified_at": "2026-06-30 02:34:01"
+            },
+            {
+              "id": "ds-project-checks-insigts-upload_instructions.txt",
+              "name": "UPLOAD_INSTRUCTIONS.txt",
+              "kind": "file",
+              "local": "DS PROJECT/checks insigts/UPLOAD_INSTRUCTIONS.txt",
+              "modified_at": "2026-06-30 02:34:01"
+            }
+          ]
+        },
+        {
+          "name": "TTTRRRAAASSSHHHH",
+          "path": "DS PROJECT/TTTRRRAAASSSHHHH",
+          "type": "folder",
+          "folders": [
+            {
+              "name": "iq_pulse",
+              "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse",
+              "type": "folder",
+              "folders": [
+                {
+                  "name": "data",
+                  "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/data",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "ds-project-tttrrraaassshhhh-iq_pulse-data-events.csv",
+                      "name": "events.csv",
+                      "kind": "data",
+                      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/data/events.csv",
+                      "modified_at": "2026-06-30 02:34:03"
+                    }
+                  ]
+                },
+                {
+                  "name": "digests",
+                  "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "ds-project-tttrrraaassshhhh-iq_pulse-digests-iqpulse_insights.csv",
+                      "name": "iqpulse_insights.csv",
+                      "kind": "data",
+                      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/iqpulse_insights.csv",
+                      "modified_at": "2026-06-30 02:34:03"
+                    },
+                    {
+                      "id": "ds-project-tttrrraaassshhhh-iq_pulse-digests-writeback_weekly_2026-05-27.sql",
+                      "name": "writeback_weekly_2026-05-27.sql",
+                      "kind": "file",
+                      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/digests/writeback_weekly_2026-05-27.sql",
+                      "modified_at": "2026-06-30 02:34:03"
+                    }
+                  ]
+                },
+                {
+                  "name": "iq_pulse",
+                  "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse",
+                  "type": "folder",
+                  "folders": [
+                    {
+                      "name": "data",
+                      "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-data-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/__init__.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-data-schema.py",
+                          "name": "schema.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/schema.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-data-sources.py",
+                          "name": "sources.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/sources.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-data-synth.py",
+                          "name": "synth.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/data/synth.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "detectors",
+                      "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/__init__.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-anomaly.py",
+                          "name": "anomaly.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/anomaly.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-base.py",
+                          "name": "base.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/base.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-changepoint.py",
+                          "name": "changepoint.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/changepoint.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-churn.py",
+                          "name": "churn.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/churn.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-crosssell.py",
+                          "name": "crosssell.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/crosssell.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-driver.py",
+                          "name": "driver.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/driver.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-features.py",
+                          "name": "features.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/features.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-segment_shift.py",
+                          "name": "segment_shift.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/segment_shift.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-trend.py",
+                          "name": "trend.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/trend.py",
+                          "modified_at": "2026-06-30 02:34:03"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-detectors-util.py",
+                          "name": "util.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/detectors/util.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "insights",
+                      "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-insights-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/__init__.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-insights-model.py",
+                          "name": "model.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/model.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-insights-ranker.py",
+                          "name": "ranker.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/ranker.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-insights-render.py",
+                          "name": "render.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/render.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-insights-store.py",
+                          "name": "store.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/insights/store.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "learning",
+                      "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-learning-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/__init__.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-learning-baselines.py",
+                          "name": "baselines.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/baselines.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-learning-drift.py",
+                          "name": "drift.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/learning/drift.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "metrics",
+                      "path": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics",
+                      "type": "folder",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-metrics-__init__.py",
+                          "name": "__init__.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/__init__.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-metrics-builder.py",
+                          "name": "builder.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/builder.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        },
+                        {
+                          "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-metrics-catalog.py",
+                          "name": "catalog.py",
+                          "kind": "python",
+                          "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/metrics/catalog.py",
+                          "modified_at": "2026-06-30 02:34:04"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": [
+                    {
+                      "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-__init__.py",
+                      "name": "__init__.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/__init__.py",
+                      "modified_at": "2026-06-30 02:34:04"
+                    },
+                    {
+                      "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-cli.py",
+                      "name": "cli.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/cli.py",
+                      "modified_at": "2026-06-30 02:34:04"
+                    },
+                    {
+                      "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-config.py",
+                      "name": "config.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/config.py",
+                      "modified_at": "2026-06-30 02:34:04"
+                    },
+                    {
+                      "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-engine.py",
+                      "name": "engine.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/engine.py",
+                      "modified_at": "2026-06-30 02:34:04"
+                    },
+                    {
+                      "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse-writeback.py",
+                      "name": "writeback.py",
+                      "kind": "python",
+                      "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse/writeback.py",
+                      "modified_at": "2026-06-30 02:34:04"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "ds-project-tttrrraaassshhhh-iq_pulse-config.yaml",
+                  "name": "config.yaml",
+                  "kind": "file",
+                  "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/config.yaml",
+                  "modified_at": "2026-06-30 02:34:04"
+                },
+                {
+                  "id": "ds-project-tttrrraaassshhhh-iq_pulse-iq_pulse_demo.ipynb",
+                  "name": "iq_pulse_demo.ipynb",
+                  "kind": "notebook",
+                  "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iq_pulse_demo.ipynb",
+                  "modified_at": "2026-06-30 02:34:04"
+                },
+                {
+                  "id": "ds-project-tttrrraaassshhhh-iq_pulse-iqpulse_state.db",
+                  "name": "iqpulse_state.db",
+                  "kind": "file",
+                  "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/iqpulse_state.db",
+                  "modified_at": "2026-06-30 02:34:05"
+                },
+                {
+                  "id": "ds-project-tttrrraaassshhhh-iq_pulse-readme.md",
+                  "name": "README.md",
+                  "kind": "file",
+                  "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/README.md",
+                  "modified_at": "2026-06-30 02:34:05"
+                },
+                {
+                  "id": "ds-project-tttrrraaassshhhh-iq_pulse-requirements.txt",
+                  "name": "requirements.txt",
+                  "kind": "file",
+                  "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/requirements.txt",
+                  "modified_at": "2026-06-30 02:34:05"
+                },
+                {
+                  "id": "ds-project-tttrrraaassshhhh-iq_pulse-spec.md",
+                  "name": "SPEC.md",
+                  "kind": "file",
+                  "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse/SPEC.md",
+                  "modified_at": "2026-06-30 02:34:05"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "ds-project-tttrrraaassshhhh-1.10",
+              "name": "=1.10",
+              "kind": "file",
+              "local": "DS PROJECT/TTTRRRAAASSSHHHH/=1.10",
+              "modified_at": "2026-06-30 02:34:05"
+            },
+            {
+              "id": "ds-project-tttrrraaassshhhh-1.24",
+              "name": "=1.24",
+              "kind": "file",
+              "local": "DS PROJECT/TTTRRRAAASSSHHHH/=1.24",
+              "modified_at": "2026-06-30 02:34:05"
+            },
+            {
+              "id": "ds-project-tttrrraaassshhhh-1.3",
+              "name": "=1.3",
+              "kind": "file",
+              "local": "DS PROJECT/TTTRRRAAASSSHHHH/=1.3",
+              "modified_at": "2026-06-30 02:34:05"
+            },
+            {
+              "id": "ds-project-tttrrraaassshhhh-2.0",
+              "name": "=2.0",
+              "kind": "file",
+              "local": "DS PROJECT/TTTRRRAAASSSHHHH/=2.0",
+              "modified_at": "2026-06-30 02:34:05"
+            },
+            {
+              "id": "ds-project-tttrrraaassshhhh-3.7",
+              "name": "=3.7",
+              "kind": "file",
+              "local": "DS PROJECT/TTTRRRAAASSSHHHH/=3.7",
+              "modified_at": "2026-06-30 02:34:05"
+            },
+            {
+              "id": "ds-project-tttrrraaassshhhh-6.0",
+              "name": "=6.0",
+              "kind": "file",
+              "local": "DS PROJECT/TTTRRRAAASSSHHHH/=6.0",
+              "modified_at": "2026-06-30 02:34:05"
+            },
+            {
+              "id": "ds-project-tttrrraaassshhhh-iq_pulse.zip",
+              "name": "iq_pulse.zip",
+              "kind": "file",
+              "local": "DS PROJECT/TTTRRRAAASSSHHHH/iq_pulse.zip",
+              "modified_at": "2026-06-30 02:34:05"
+            },
+            {
+              "id": "ds-project-tttrrraaassshhhh-untitled.ipynb",
+              "name": "Untitled.ipynb",
+              "kind": "notebook",
+              "local": "DS PROJECT/TTTRRRAAASSSHHHH/Untitled.ipynb",
+              "modified_at": "2026-06-30 02:34:05"
+            }
+          ]
+        }
+      ],
+      "files": []
+    },
+    {
+      "name": "experiment",
+      "path": "experiment",
+      "type": "folder",
+      "folders": [],
+      "files": [
+        {
+          "id": "experiment-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "experiment/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:34:05"
+        }
+      ]
+    },
+    {
+      "name": "HEENA",
+      "path": "HEENA",
+      "type": "folder",
+      "folders": [],
+      "files": [
+        {
+          "id": "heena-combined_users.csv",
+          "name": "combined_users.csv",
+          "kind": "data",
+          "local": "HEENA/combined_users.csv",
+          "modified_at": "2026-06-30 02:34:05"
+        },
+        {
+          "id": "heena-masterclass-report.xlsx",
+          "name": "Masterclass report.xlsx",
+          "kind": "data",
+          "local": "HEENA/Masterclass report.xlsx",
+          "modified_at": "2026-06-30 02:34:06"
+        },
+        {
+          "id": "heena-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "HEENA/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:34:06"
+        }
+      ]
+    },
+    {
+      "name": "ingestion",
+      "path": "ingestion",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "ra 4 jun",
+          "path": "ingestion/ra 4 jun",
+          "type": "folder",
+          "folders": [],
+          "files": [
+            {
+              "id": "ingestion-ra-4-jun-closecall_standard_report_paytm_1162026_105303.csv",
+              "name": "Closecall_standard_report_Paytm_1162026_105303.csv",
+              "kind": "data",
+              "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_1162026_105303.csv",
+              "modified_at": "2026-06-30 02:34:06"
+            },
+            {
+              "id": "ingestion-ra-4-jun-closecall_standard_report_paytm_1262026_104944.csv",
+              "name": "Closecall_standard_report_Paytm_1262026_104944.csv",
+              "kind": "data",
+              "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_1262026_104944.csv",
+              "modified_at": "2026-06-30 02:34:06"
+            },
+            {
+              "id": "ingestion-ra-4-jun-closecall_standard_report_paytm_1362026_112146.csv",
+              "name": "Closecall_standard_report_Paytm_1362026_112146.csv",
+              "kind": "data",
+              "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_1362026_112146.csv",
+              "modified_at": "2026-06-30 02:34:06"
+            },
+            {
+              "id": "ingestion-ra-4-jun-closecall_standard_report_paytm_2262026_111617.csv",
+              "name": "Closecall_standard_report_Paytm_2262026_111617.csv",
+              "kind": "data",
+              "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_2262026_111617.csv",
+              "modified_at": "2026-06-30 02:34:06"
+            },
+            {
+              "id": "ingestion-ra-4-jun-closecall_standard_report_paytm_2562026_114313.csv",
+              "name": "Closecall_standard_report_Paytm_2562026_114313.csv",
+              "kind": "data",
+              "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_2562026_114313.csv",
+              "modified_at": "2026-06-30 02:34:06"
+            },
+            {
+              "id": "ingestion-ra-4-jun-closecall_standard_report_paytm_2662026_111022.csv",
+              "name": "Closecall_standard_report_Paytm_2662026_111022.csv",
+              "kind": "data",
+              "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_2662026_111022.csv",
+              "modified_at": "2026-06-30 02:34:07"
+            },
+            {
+              "id": "ingestion-ra-4-jun-closecall_standard_report_paytm_862026_121849.csv",
+              "name": "Closecall_standard_report_Paytm_862026_121849.csv",
+              "kind": "data",
+              "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_862026_121849.csv",
+              "modified_at": "2026-06-30 02:34:07"
+            },
+            {
+              "id": "ingestion-ra-4-jun-closecall_standard_report_paytm_962026_145229.csv",
+              "name": "Closecall_standard_report_Paytm_962026_145229.csv",
+              "kind": "data",
+              "local": "ingestion/ra 4 jun/Closecall_standard_report_Paytm_962026_145229.csv",
+              "modified_at": "2026-06-30 02:34:07"
+            },
+            {
+              "id": "ingestion-ra-4-jun-neerajraingest.ipynb",
+              "name": "neerajRAingest.ipynb",
+              "kind": "notebook",
+              "local": "ingestion/ra 4 jun/neerajRAingest.ipynb",
+              "modified_at": "2026-06-30 02:34:07"
+            },
+            {
+              "id": "ingestion-ra-4-jun-new1improved.ipynb",
+              "name": "new1improved.ipynb",
+              "kind": "notebook",
+              "local": "ingestion/ra 4 jun/new1improved.ipynb",
+              "modified_at": "2026-06-30 02:34:07"
+            }
+          ]
+        },
+        {
+          "name": "vsh ingestion",
+          "path": "ingestion/vsh ingestion",
+          "type": "folder",
+          "folders": [],
+          "files": [
+            {
+              "id": "ingestion-vsh-ingestion-untitled.ipynb",
+              "name": "Untitled.ipynb",
+              "kind": "notebook",
+              "local": "ingestion/vsh ingestion/Untitled.ipynb",
+              "modified_at": "2026-06-30 02:34:07"
+            }
+          ]
+        }
+      ],
+      "files": []
+    },
+    {
+      "name": "insights",
+      "path": "insights",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "logs",
+          "path": "insights/logs",
+          "type": "folder",
+          "folders": [],
+          "files": [
+            {
+              "id": "insights-logs-trading.log",
+              "name": "trading.log",
+              "kind": "file",
+              "local": "insights/logs/trading.log",
+              "modified_at": "2026-06-30 02:34:07"
+            }
+          ]
+        },
+        {
+          "name": "spript devide",
+          "path": "insights/spript devide",
+          "type": "folder",
+          "folders": [],
+          "files": [
+            {
+              "id": "insights-spript-devide-market_snapshot.ipynb",
+              "name": "market_snapshot.ipynb",
+              "kind": "notebook",
+              "local": "insights/spript devide/market_snapshot.ipynb",
+              "modified_at": "2026-06-30 02:34:07"
+            },
+            {
+              "id": "insights-spript-devide-order_userd_d0_d1_d7_insight.ipynb",
+              "name": "order_userd_d0_d1_d7_insight.ipynb",
+              "kind": "notebook",
+              "local": "insights/spript devide/order_userd_d0_d1_d7_insight.ipynb",
+              "modified_at": "2026-06-30 02:34:07"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "insights-order_brok_niftylive_insight.ipynb",
+          "name": "order_brok_niftylive_insight.ipynb",
+          "kind": "notebook",
+          "local": "insights/order_brok_niftylive_insight.ipynb",
+          "modified_at": "2026-06-30 02:34:07"
+        },
+        {
+          "id": "insights-order_brok_niftylive_insight.py",
+          "name": "order_brok_niftylive_insight.py",
+          "kind": "python",
+          "local": "insights/order_brok_niftylive_insight.py",
+          "modified_at": "2026-06-30 02:34:08"
+        },
+        {
+          "id": "insights-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "insights/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:34:08"
+        },
+        {
+          "id": "insights-user_and_order.ipynb",
+          "name": "user_and_order.ipynb",
+          "kind": "notebook",
+          "local": "insights/user_and_order.ipynb",
+          "modified_at": "2026-06-30 02:34:08"
+        },
+        {
+          "id": "insights-userplusorder_insights.ipynb",
+          "name": "userplusorder_insights.ipynb",
+          "kind": "notebook",
+          "local": "insights/userplusorder_insights.ipynb",
+          "modified_at": "2026-06-30 02:34:08"
+        }
+      ]
+    },
+    {
+      "name": "internal sms",
+      "path": "internal sms",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "airtel",
+          "path": "internal sms/airtel",
+          "type": "folder",
+          "folders": [],
+          "files": [
+            {
+              "id": "internal-sms-airtel-airtel_adjusted.ipynb",
+              "name": "airtel_adjusted.ipynb",
+              "kind": "notebook",
+              "local": "internal sms/airtel/airtel_adjusted.ipynb",
+              "modified_at": "2026-06-30 02:34:08"
+            },
+            {
+              "id": "internal-sms-airtel-airtel_file_validation.ipynb",
+              "name": "airtel_file_validation.ipynb",
+              "kind": "notebook",
+              "local": "internal sms/airtel/airtel_file_validation.ipynb",
+              "modified_at": "2026-06-30 02:34:08"
+            },
+            {
+              "id": "internal-sms-airtel-sms_airtel_file_check_validate_generator.ipynb",
+              "name": "sms_AIRTEL_file_check_validate_generator.ipynb",
+              "kind": "notebook",
+              "local": "internal sms/airtel/sms_AIRTEL_file_check_validate_generator.ipynb",
+              "modified_at": "2026-06-30 02:34:08"
+            }
+          ]
+        },
+        {
+          "name": "checking_testing ",
+          "path": "internal sms/checking_testing ",
+          "type": "folder",
+          "folders": [
+            {
+              "name": "apr26",
+              "path": "internal sms/checking_testing /apr26",
+              "type": "folder",
+              "folders": [
+                {
+                  "name": "adjusted",
+                  "path": "internal sms/checking_testing /apr26/adjusted",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "internal-sms-checking_testing-apr26-adjusted-pmotp-apr26-rml-adjusted.csv",
+                      "name": "pmotp-apr26-rml-adjusted.csv",
+                      "kind": "data",
+                      "local": "internal sms/checking_testing /apr26/adjusted/pmotp-apr26-rml-adjusted.csv",
+                      "modified_at": "2026-06-30 02:34:11"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "internal-sms-checking_testing-apr26-14e4acb4eababb2b3bfad3c29508048aaa.csv",
+                  "name": "14e4acb4eababb2b3bfad3c29508048aaa.csv",
+                  "kind": "data",
+                  "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aaa.csv",
+                  "modified_at": "2026-06-30 02:34:15"
+                },
+                {
+                  "id": "internal-sms-checking_testing-apr26-14e4acb4eababb2b3bfad3c29508048aab.csv",
+                  "name": "14e4acb4eababb2b3bfad3c29508048aab.csv",
+                  "kind": "data",
+                  "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aab.csv",
+                  "modified_at": "2026-06-30 02:34:19"
+                },
+                {
+                  "id": "internal-sms-checking_testing-apr26-14e4acb4eababb2b3bfad3c29508048aac.csv",
+                  "name": "14e4acb4eababb2b3bfad3c29508048aac.csv",
+                  "kind": "data",
+                  "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aac.csv",
+                  "modified_at": "2026-06-30 02:34:24"
+                },
+                {
+                  "id": "internal-sms-checking_testing-apr26-14e4acb4eababb2b3bfad3c29508048aad.csv",
+                  "name": "14e4acb4eababb2b3bfad3c29508048aad.csv",
+                  "kind": "data",
+                  "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aad.csv",
+                  "modified_at": "2026-06-30 02:34:28"
+                },
+                {
+                  "id": "internal-sms-checking_testing-apr26-14e4acb4eababb2b3bfad3c29508048aae.csv",
+                  "name": "14e4acb4eababb2b3bfad3c29508048aae.csv",
+                  "kind": "data",
+                  "local": "internal sms/checking_testing /apr26/14e4acb4eababb2b3bfad3c29508048aae.csv",
+                  "modified_at": "2026-06-30 02:34:29"
+                },
+                {
+                  "id": "internal-sms-checking_testing-apr26-pmotp-apr26-rml.csv",
+                  "name": "pmotp-apr26-rml.csv",
+                  "kind": "data",
+                  "local": "internal sms/checking_testing /apr26/pmotp-apr26-rml.csv",
+                  "modified_at": "2026-06-30 02:34:43"
+                }
+              ]
+            },
+            {
+              "name": "back uo",
+              "path": "internal sms/checking_testing /back uo",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "internal-sms-checking_testing-back-uo-sms_recon_merge-1-.ipynb",
+                  "name": "sms_recon_merge (1).ipynb",
+                  "kind": "notebook",
+                  "local": "internal sms/checking_testing /back uo/sms_recon_merge (1).ipynb",
+                  "modified_at": "2026-06-30 02:34:44"
+                },
+                {
+                  "id": "internal-sms-checking_testing-back-uo-sms_recon_merge.ipynb",
+                  "name": "sms_recon_merge.ipynb",
+                  "kind": "notebook",
+                  "local": "internal sms/checking_testing /back uo/sms_recon_merge.ipynb",
+                  "modified_at": "2026-06-30 02:34:44"
+                }
+              ]
+            },
+            {
+              "name": "Untitled Folder",
+              "path": "internal sms/checking_testing /Untitled Folder",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "internal-sms-checking_testing-untitled-folder-68de7e2e61db5a774844987e5e2dd8e5aa.csv",
+                  "name": "68de7e2e61db5a774844987e5e2dd8e5aa.csv",
+                  "kind": "data",
+                  "local": "internal sms/checking_testing /Untitled Folder/68de7e2e61db5a774844987e5e2dd8e5aa.csv",
+                  "modified_at": "2026-06-30 02:34:48"
+                },
+                {
+                  "id": "internal-sms-checking_testing-untitled-folder-sms_route_file_check_validate_merge_adjust_generator.ipynb",
+                  "name": "sms_route_file_check_validate_merge_adjust_generator.ipynb",
+                  "kind": "notebook",
+                  "local": "internal sms/checking_testing /Untitled Folder/sms_route_file_check_validate_merge_adjust_generator.ipynb",
+                  "modified_at": "2026-06-30 02:34:48"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "internal-sms-checking_testing-sms_recon_merge-1-.ipynb",
+              "name": "sms_recon_merge (1).ipynb",
+              "kind": "notebook",
+              "local": "internal sms/checking_testing /sms_recon_merge (1).ipynb",
+              "modified_at": "2026-06-30 02:34:48"
+            }
+          ]
+        },
+        {
+          "name": "route",
+          "path": "internal sms/route",
+          "type": "folder",
+          "folders": [
+            {
+              "name": "apr26",
+              "path": "internal sms/route/apr26",
+              "type": "folder",
+              "folders": [
+                {
+                  "name": "adjusted",
+                  "path": "internal sms/route/apr26/adjusted",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "internal-sms-route-apr26-adjusted-pm-apr26-rml-adjusted.csv",
+                      "name": "pm-apr26-rml-adjusted.csv",
+                      "kind": "data",
+                      "local": "internal sms/route/apr26/adjusted/pm-apr26-rml-adjusted.csv",
+                      "modified_at": "2026-06-30 02:34:49"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "internal-sms-route-apr26-7aea049a4f7f90187cf34b64c73c352caa.csv",
+                  "name": "7aea049a4f7f90187cf34b64c73c352caa.csv",
+                  "kind": "data",
+                  "local": "internal sms/route/apr26/7aea049a4f7f90187cf34b64c73c352caa.csv",
+                  "modified_at": "2026-06-30 02:34:53"
+                },
+                {
+                  "id": "internal-sms-route-apr26-7aea049a4f7f90187cf34b64c73c352cab.csv",
+                  "name": "7aea049a4f7f90187cf34b64c73c352cab.csv",
+                  "kind": "data",
+                  "local": "internal sms/route/apr26/7aea049a4f7f90187cf34b64c73c352cab.csv",
+                  "modified_at": "2026-06-30 02:34:55"
+                },
+                {
+                  "id": "internal-sms-route-apr26-pm-apr26-rml.csv",
+                  "name": "pm-apr26-rml.csv",
+                  "kind": "data",
+                  "local": "internal sms/route/apr26/pm-apr26-rml.csv",
+                  "modified_at": "2026-06-30 02:35:00"
+                }
+              ]
+            },
+            {
+              "name": "junk",
+              "path": "internal sms/route/junk",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "internal-sms-route-junk-router_pmotp-feb-rml.csv",
+                  "name": "router_pmotp-feb-rml.csv",
+                  "kind": "data",
+                  "local": "internal sms/route/junk/router_pmotp-feb-rml.csv",
+                  "modified_at": "2026-06-30 02:35:17"
+                }
+              ]
+            },
+            {
+              "name": "mar 26",
+              "path": "internal sms/route/mar 26",
+              "type": "folder",
+              "folders": [
+                {
+                  "name": "adjusted",
+                  "path": "internal sms/route/mar 26/adjusted",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "internal-sms-route-mar-26-adjusted-pm-mar-rml-adjusted.csv",
+                      "name": "pm-mar-rml-adjusted.csv",
+                      "kind": "data",
+                      "local": "internal sms/route/mar 26/adjusted/pm-mar-rml-adjusted.csv",
+                      "modified_at": "2026-06-30 02:35:18"
+                    },
+                    {
+                      "id": "internal-sms-route-mar-26-adjusted-pmotp-mar-rml-adjusted.csv",
+                      "name": "pmotp-mar-rml-adjusted.csv",
+                      "kind": "data",
+                      "local": "internal sms/route/mar 26/adjusted/pmotp-mar-rml-adjusted.csv",
+                      "modified_at": "2026-06-30 02:35:22"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "internal-sms-route-mar-26-pm-mar-rml.csv",
+                  "name": "pm-mar-rml.csv",
+                  "kind": "data",
+                  "local": "internal sms/route/mar 26/pm-mar-rml.csv",
+                  "modified_at": "2026-06-30 02:35:27"
+                },
+                {
+                  "id": "internal-sms-route-mar-26-pmotp-mar-rml.csv",
+                  "name": "pmotp-mar-rml.csv",
+                  "kind": "data",
+                  "local": "internal sms/route/mar 26/pmotp-mar-rml.csv",
+                  "modified_at": "2026-06-30 02:35:46"
+                },
+                {
+                  "id": "internal-sms-route-mar-26-untitled.ipynb",
+                  "name": "Untitled.ipynb",
+                  "kind": "notebook",
+                  "local": "internal sms/route/mar 26/Untitled.ipynb",
+                  "modified_at": "2026-06-30 02:35:46"
+                }
+              ]
+            },
+            {
+              "name": "may26",
+              "path": "internal sms/route/may26",
+              "type": "folder",
+              "folders": [
+                {
+                  "name": "adjusted",
+                  "path": "internal sms/route/may26/adjusted",
+                  "type": "folder",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "internal-sms-route-may26-adjusted-pm-may26-rml-adjusted.csv",
+                      "name": "pm-may26-rml-adjusted.csv",
+                      "kind": "data",
+                      "local": "internal sms/route/may26/adjusted/pm-may26-rml-adjusted.csv",
+                      "modified_at": "2026-06-30 02:35:48"
+                    },
+                    {
+                      "id": "internal-sms-route-may26-adjusted-pmotp-may26-rml-adjusted.csv",
+                      "name": "pmotp-may26-rml-adjusted.csv",
+                      "kind": "data",
+                      "local": "internal sms/route/may26/adjusted/pmotp-may26-rml-adjusted.csv",
+                      "modified_at": "2026-06-30 02:35:56"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "internal-sms-route-may26-pm-may26-rml.csv",
+                  "name": "pm-may26-rml.csv",
+                  "kind": "data",
+                  "local": "internal sms/route/may26/pm-may26-rml.csv",
+                  "modified_at": "2026-06-30 02:36:11"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "internal-sms-route-old_formate_for_frb_and-_before.ipynb",
+              "name": "old_formate_for_frb_and _before.ipynb",
+              "kind": "notebook",
+              "local": "internal sms/route/old_formate_for_frb_and _before.ipynb",
+              "modified_at": "2026-06-30 02:36:11"
+            },
+            {
+              "id": "internal-sms-route-pmotp-feb-rml.csv",
+              "name": "pmotp-feb-rml.csv",
+              "kind": "data",
+              "local": "internal sms/route/pmotp-feb-rml.csv",
+              "modified_at": "2026-06-30 02:36:26"
+            },
+            {
+              "id": "internal-sms-route-router_pmotp-feb-rml.csv",
+              "name": "router_pmotp-feb-rml.csv",
+              "kind": "data",
+              "local": "internal sms/route/router_pmotp-feb-rml.csv",
+              "modified_at": "2026-06-30 02:36:43"
+            },
+            {
+              "id": "internal-sms-route-sms_route_file_check_validate_merge_adjust_generator.ipynb",
+              "name": "sms_route_file_check_validate_merge_adjust_generator.ipynb",
+              "kind": "notebook",
+              "local": "internal sms/route/sms_route_file_check_validate_merge_adjust_generator.ipynb",
+              "modified_at": "2026-06-30 02:36:43"
+            },
+            {
+              "id": "internal-sms-route-untitled.ipynb",
+              "name": "Untitled.ipynb",
+              "kind": "notebook",
+              "local": "internal sms/route/Untitled.ipynb",
+              "modified_at": "2026-06-30 02:36:43"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "internal-sms-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "internal sms/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:36:43"
+        }
+      ]
+    },
+    {
+      "name": "query runner",
+      "path": "query runner",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "user_id",
+          "path": "query runner/user_id",
+          "type": "folder",
+          "folders": [
+            {
+              "name": "output",
+              "path": "query runner/user_id/output",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "query-runner-user_id-output-user_behaviour_report.csv",
+                  "name": "user_behaviour_report.csv",
+                  "kind": "data",
+                  "local": "query runner/user_id/output/user_behaviour_report.csv",
+                  "modified_at": "2026-06-30 02:36:44"
+                },
+                {
+                  "id": "query-runner-user_id-output-user_behaviour_report.xlsx",
+                  "name": "user_behaviour_report.xlsx",
+                  "kind": "data",
+                  "local": "query runner/user_id/output/user_behaviour_report.xlsx",
+                  "modified_at": "2026-06-30 02:36:44"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "query-runner-user_id-sme-ipo-base.xlsx",
+              "name": "SME IPO Base.xlsx",
+              "kind": "data",
+              "local": "query runner/user_id/SME IPO Base.xlsx",
+              "modified_at": "2026-06-30 02:36:44"
+            },
+            {
+              "id": "query-runner-user_id-user-id.ipynb",
+              "name": "user-id.ipynb",
+              "kind": "notebook",
+              "local": "query runner/user_id/user-id.ipynb",
+              "modified_at": "2026-06-30 02:36:44"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "query-runner-check.csv",
+          "name": "check.csv",
+          "kind": "data",
+          "local": "query runner/check.csv",
+          "modified_at": "2026-06-30 02:37:06"
+        },
+        {
+          "id": "query-runner-not_traded_eq_26052026_.csv",
+          "name": "Not_traded_eq_26052026_.csv",
+          "kind": "data",
+          "local": "query runner/Not_traded_eq_26052026_.csv",
+          "modified_at": "2026-06-30 02:37:07"
+        },
+        {
+          "id": "query-runner-not_traded_fno_26052026_.csv",
+          "name": "Not_traded_fno_26052026_.csv",
+          "kind": "data",
+          "local": "query runner/Not_traded_fno_26052026_.csv",
+          "modified_at": "2026-06-30 02:37:07"
+        },
+        {
+          "id": "query-runner-query_download.ipynb",
+          "name": "query_download.ipynb",
+          "kind": "notebook",
+          "local": "query runner/query_download.ipynb",
+          "modified_at": "2026-06-30 02:37:07"
+        },
+        {
+          "id": "query-runner-query_runner.py",
+          "name": "query_runner.py",
+          "kind": "python",
+          "local": "query runner/query_runner.py",
+          "modified_at": "2026-06-30 02:37:08"
+        },
+        {
+          "id": "query-runner-sagar_mtf_base_visited365.csv",
+          "name": "sagar_mtf_base_visited365.csv",
+          "kind": "data",
+          "local": "query runner/sagar_mtf_base_visited365.csv",
+          "modified_at": "2026-06-30 02:37:15"
+        },
+        {
+          "id": "query-runner-tnc_logs_dec2025.csv",
+          "name": "tnc_logs_dec2025.csv",
+          "kind": "data",
+          "local": "query runner/tnc_logs_dec2025.csv",
+          "modified_at": "2026-06-30 02:37:15"
+        },
+        {
+          "id": "query-runner-tnc_logs_feb2026.csv",
+          "name": "tnc_logs_feb2026.csv",
+          "kind": "data",
+          "local": "query runner/tnc_logs_feb2026.csv",
+          "modified_at": "2026-06-30 02:37:19"
+        },
+        {
+          "id": "query-runner-tnc_logs_jan2026.csv",
+          "name": "tnc_logs_jan2026.csv",
+          "kind": "data",
+          "local": "query runner/tnc_logs_jan2026.csv",
+          "modified_at": "2026-06-30 02:37:21"
+        },
+        {
+          "id": "query-runner-tnc_logs_mar2026.csv",
+          "name": "tnc_logs_mar2026.csv",
+          "kind": "data",
+          "local": "query runner/tnc_logs_mar2026.csv",
+          "modified_at": "2026-06-30 02:37:22"
+        },
+        {
+          "id": "query-runner-tnc_logs_nov2025.csv",
+          "name": "tnc_logs_nov2025.csv",
+          "kind": "data",
+          "local": "query runner/tnc_logs_nov2025.csv",
+          "modified_at": "2026-06-30 02:37:22"
+        },
+        {
+          "id": "query-runner-user-id_wise.ipynb",
+          "name": "user-id_wise.ipynb",
+          "kind": "notebook",
+          "local": "query runner/user-id_wise.ipynb",
+          "modified_at": "2026-06-30 02:37:22"
+        },
+        {
+          "id": "query-runner-vishal_cohort.csv",
+          "name": "vishaL_COHORT.csv",
+          "kind": "data",
+          "local": "query runner/vishaL_COHORT.csv",
+          "modified_at": "2026-06-30 02:37:22"
+        }
+      ]
+    },
+    {
+      "name": "tsdb queires",
+      "path": "tsdb queires",
+      "type": "folder",
+      "folders": [],
+      "files": [
+        {
+          "id": "tsdb-queires-onboarding.csv",
+          "name": "onboarding.csv",
+          "kind": "data",
+          "local": "tsdb queires/onboarding.csv",
+          "modified_at": "2026-06-30 02:37:22"
+        },
+        {
+          "id": "tsdb-queires-onboarding_23jun_1802.csv",
+          "name": "onboarding_23Jun_1802.csv",
+          "kind": "data",
+          "local": "tsdb queires/onboarding_23Jun_1802.csv",
+          "modified_at": "2026-06-30 02:37:22"
+        },
+        {
+          "id": "tsdb-queires-pdp.ipynb",
+          "name": "PDP.ipynb",
+          "kind": "notebook",
+          "local": "tsdb queires/PDP.ipynb",
+          "modified_at": "2026-06-30 02:37:23"
+        },
+        {
+          "id": "tsdb-queires-pdp_altbase_insert.ipynb",
+          "name": "pdp_altbase_insert.ipynb",
+          "kind": "notebook",
+          "local": "tsdb queires/pdp_altbase_insert.ipynb",
+          "modified_at": "2026-06-30 02:37:23"
+        },
+        {
+          "id": "tsdb-queires-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "tsdb queires/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:37:23"
+        },
+        {
+          "id": "tsdb-queires-untitled1.ipynb",
+          "name": "Untitled1.ipynb",
+          "kind": "notebook",
+          "local": "tsdb queires/Untitled1.ipynb",
+          "modified_at": "2026-06-30 02:37:23"
+        }
+      ]
+    },
+    {
+      "name": "Untitled Folder",
+      "path": "Untitled Folder",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "vishal",
+          "path": "Untitled Folder/vishal",
+          "type": "folder",
+          "folders": [
+            {
+              "name": "back up",
+              "path": "Untitled Folder/vishal/back up",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "untitled-folder-vishal-back-up-vishal_22_jun_part1.csv",
+                  "name": "vishal_22_jun_PART1.csv",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/back up/vishal_22_jun_PART1.csv",
+                  "modified_at": "2026-06-30 02:37:24"
+                },
+                {
+                  "id": "untitled-folder-vishal-back-up-vishal_22_jun_part2.csv",
+                  "name": "vishal_22_jun_PART2.csv",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/back up/vishal_22_jun_PART2.csv",
+                  "modified_at": "2026-06-30 02:37:28"
+                },
+                {
+                  "id": "untitled-folder-vishal-back-up-vishal_22_jun_part3.csv",
+                  "name": "vishal_22_jun_PART3.csv",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/back up/vishal_22_jun_PART3.csv",
+                  "modified_at": "2026-06-30 02:37:32"
+                }
+              ]
+            },
+            {
+              "name": "csv",
+              "path": "Untitled Folder/vishal/csv",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "untitled-folder-vishal-csv-vishal_22_jun_part1.csv",
+                  "name": "vishal_22_jun_PART1.csv",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/csv/vishal_22_jun_PART1.csv",
+                  "modified_at": "2026-06-30 02:37:33"
+                },
+                {
+                  "id": "untitled-folder-vishal-csv-vishal_22_jun_part2.csv",
+                  "name": "vishal_22_jun_PART2.csv",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/csv/vishal_22_jun_PART2.csv",
+                  "modified_at": "2026-06-30 02:37:35"
+                },
+                {
+                  "id": "untitled-folder-vishal-csv-vishal_22_jun_part3.csv",
+                  "name": "vishal_22_jun_PART3.csv",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/csv/vishal_22_jun_PART3.csv",
+                  "modified_at": "2026-06-30 02:37:39"
+                }
+              ]
+            },
+            {
+              "name": "excel",
+              "path": "Untitled Folder/vishal/excel",
+              "type": "folder",
+              "folders": [],
+              "files": [
+                {
+                  "id": "untitled-folder-vishal-excel-vishal_22_jun_part1.xlsx",
+                  "name": "vishal_22_jun_PART1.xlsx",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/excel/vishal_22_jun_PART1.xlsx",
+                  "modified_at": "2026-06-30 02:37:40"
+                },
+                {
+                  "id": "untitled-folder-vishal-excel-vishal_22_jun_part2.xlsx",
+                  "name": "vishal_22_jun_PART2.xlsx",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/excel/vishal_22_jun_PART2.xlsx",
+                  "modified_at": "2026-06-30 02:37:41"
+                },
+                {
+                  "id": "untitled-folder-vishal-excel-vishal_22_jun_part3.xlsx",
+                  "name": "vishal_22_jun_PART3.xlsx",
+                  "kind": "data",
+                  "local": "Untitled Folder/vishal/excel/vishal_22_jun_PART3.xlsx",
+                  "modified_at": "2026-06-30 02:37:45"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "untitled-folder-vishal-boid_ucc.ipynb",
+              "name": "BOID_UCC.ipynb",
+              "kind": "notebook",
+              "local": "Untitled Folder/vishal/BOID_UCC.ipynb",
+              "modified_at": "2026-06-30 02:37:45"
+            },
+            {
+              "id": "untitled-folder-vishal-boiduccreqagainstuseridmay2026.xlsx",
+              "name": "BOIDUCCREQagainstUSERIDMAY2026.xlsx",
+              "kind": "data",
+              "local": "Untitled Folder/vishal/BOIDUCCREQagainstUSERIDMAY2026.xlsx",
+              "modified_at": "2026-06-30 02:37:46"
+            },
+            {
+              "id": "untitled-folder-vishal-boiduccreqagainstuseridmay2026_all_user_ids.csv",
+              "name": "BOIDUCCREQagainstUSERIDMAY2026_all_user_ids.csv",
+              "kind": "data",
+              "local": "Untitled Folder/vishal/BOIDUCCREQagainstUSERIDMAY2026_all_user_ids.csv",
+              "modified_at": "2026-06-30 02:37:48"
+            },
+            {
+              "id": "untitled-folder-vishal-dec_pii_output-5-.csv",
+              "name": "dec_pii_output (5).csv",
+              "kind": "data",
+              "local": "Untitled Folder/vishal/dec_pii_output (5).csv",
+              "modified_at": "2026-06-30 02:37:55"
+            },
+            {
+              "id": "untitled-folder-vishal-enc_decr_file-division.ipynb",
+              "name": "enc_decr_file division.ipynb",
+              "kind": "notebook",
+              "local": "Untitled Folder/vishal/enc_decr_file division.ipynb",
+              "modified_at": "2026-06-30 02:37:55"
+            },
+            {
+              "id": "untitled-folder-vishal-untitled.ipynb",
+              "name": "Untitled.ipynb",
+              "kind": "notebook",
+              "local": "Untitled Folder/vishal/Untitled.ipynb",
+              "modified_at": "2026-06-30 02:37:55"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "untitled-folder-active_client_1.csv",
+          "name": "Active_client_1.csv",
+          "kind": "data",
+          "local": "Untitled Folder/Active_client_1.csv",
+          "modified_at": "2026-06-30 02:38:00"
+        },
+        {
+          "id": "untitled-folder-active_client_2.csv",
+          "name": "Active_client_2.csv",
+          "kind": "data",
+          "local": "Untitled Folder/Active_client_2.csv",
+          "modified_at": "2026-06-30 02:38:05"
+        },
+        {
+          "id": "untitled-folder-active_client_3.csv",
+          "name": "Active_client_3.csv",
+          "kind": "data",
+          "local": "Untitled Folder/Active_client_3.csv",
+          "modified_at": "2026-06-30 02:38:11"
+        },
+        {
+          "id": "untitled-folder-active_client_4.csv",
+          "name": "Active_client_4.csv",
+          "kind": "data",
+          "local": "Untitled Folder/Active_client_4.csv",
+          "modified_at": "2026-06-30 02:38:18"
+        },
+        {
+          "id": "untitled-folder-active_client_5.csv",
+          "name": "Active_client_5.csv",
+          "kind": "data",
+          "local": "Untitled Folder/Active_client_5.csv",
+          "modified_at": "2026-06-30 02:38:23"
+        },
+        {
+          "id": "untitled-folder-active_client_6.csv",
+          "name": "Active_client_6.csv",
+          "kind": "data",
+          "local": "Untitled Folder/Active_client_6.csv",
+          "modified_at": "2026-06-30 02:38:30"
+        },
+        {
+          "id": "untitled-folder-active_client_7.csv",
+          "name": "Active_client_7.csv",
+          "kind": "data",
+          "local": "Untitled Folder/Active_client_7.csv",
+          "modified_at": "2026-06-30 02:38:33"
+        },
+        {
+          "id": "untitled-folder-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "Untitled Folder/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:38:33"
+        },
+        {
+          "id": "untitled-folder-untitled1.ipynb",
+          "name": "Untitled1.ipynb",
+          "kind": "notebook",
+          "local": "Untitled Folder/Untitled1.ipynb",
+          "modified_at": "2026-06-30 02:38:33"
+        },
+        {
+          "id": "untitled-folder-untitled2.ipynb",
+          "name": "Untitled2.ipynb",
+          "kind": "notebook",
+          "local": "Untitled Folder/Untitled2.ipynb",
+          "modified_at": "2026-06-30 02:38:33"
+        }
+      ]
+    },
+    {
+      "name": "YYYYYYAAYYYYY",
+      "path": "YYYYYYAAYYYYY",
+      "type": "folder",
+      "folders": [
+        {
+          "name": "27_May",
+          "path": "YYYYYYAAYYYYY/27_May",
+          "type": "folder",
+          "folders": [],
+          "files": [
+            {
+              "id": "yyyyyyaayyyyy-27_may-redshift_order_brok_data_27_may.csv",
+              "name": "redshift_order_brok_data_27_May.csv",
+              "kind": "data",
+              "local": "YYYYYYAAYYYYY/27_May/redshift_order_brok_data_27_May.csv",
+              "modified_at": "2026-06-30 02:38:34"
+            },
+            {
+              "id": "yyyyyyaayyyyy-27_may-user_wise_orders_0_1_27_may.csv",
+              "name": "user_wise_orders_0_1_27_May.csv",
+              "kind": "data",
+              "local": "YYYYYYAAYYYYY/27_May/user_wise_orders_0_1_27_May.csv",
+              "modified_at": "2026-06-30 02:38:34"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "yyyyyyaayyyyy-order_brok_utm_click_data-copy1.ipynb",
+          "name": "ORDER_BROK_UTM_CLICK_DATA-Copy1.ipynb",
+          "kind": "notebook",
+          "local": "YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA-Copy1.ipynb",
+          "modified_at": "2026-06-30 02:38:34"
+        },
+        {
+          "id": "yyyyyyaayyyyy-order_brok_utm_click_data.ipynb",
+          "name": "ORDER_BROK_UTM_CLICK_DATA.ipynb",
+          "kind": "notebook",
+          "local": "YYYYYYAAYYYYY/ORDER_BROK_UTM_CLICK_DATA.ipynb",
+          "modified_at": "2026-06-30 02:38:34"
+        },
+        {
+          "id": "yyyyyyaayyyyy-untitled.ipynb",
+          "name": "Untitled.ipynb",
+          "kind": "notebook",
+          "local": "YYYYYYAAYYYYY/Untitled.ipynb",
+          "modified_at": "2026-06-30 02:38:34"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "id": "grapcookie-testing-.ipynb",
+      "name": "grapcookie testing .ipynb",
+      "kind": "notebook",
+      "local": "grapcookie testing .ipynb",
+      "modified_at": "2026-06-30 02:38:34"
+    },
+    {
+      "id": "i.txt",
+      "name": "i.txt",
+      "kind": "file",
+      "local": "i.txt",
+      "modified_at": "2026-06-30 02:38:34"
+    },
+    {
+      "id": "router_pm-feb-rml_adjusted_bct.csv",
+      "name": "router_pm-feb-rml_adjusted_bct.csv",
+      "kind": "data",
+      "local": "router_pm-feb-rml_adjusted_bct.csv",
+      "modified_at": "2026-06-30 02:38:41"
+    },
+    {
+      "id": "router_pmotp-feb-rml.csv",
+      "name": "router_pmotp-feb-rml.csv",
+      "kind": "data",
+      "local": "router_pmotp-feb-rml.csv",
+      "modified_at": "2026-06-30 02:38:57"
+    },
+    {
+      "id": "router_pmotp-feb-rml_adjusted.csv",
+      "name": "router_pmotp-feb-rml_adjusted.csv",
+      "kind": "data",
+      "local": "router_pmotp-feb-rml_adjusted.csv",
+      "modified_at": "2026-06-30 02:39:09"
+    },
+    {
+      "id": "router_pmotp-feb-rml_adjusted_bct.csv",
+      "name": "router_pmotp-feb-rml_adjusted_bct.csv",
+      "kind": "data",
+      "local": "router_pmotp-feb-rml_adjusted_bct.csv",
+      "modified_at": "2026-06-30 02:39:12"
+    },
+    {
+      "id": "superset_cookies.pkl",
+      "name": "superset_cookies.pkl",
+      "kind": "file",
+      "local": "superset_cookies.pkl",
+      "modified_at": "2026-06-30 02:39:12"
+    },
+    {
+      "id": "untitled.ipynb",
+      "name": "Untitled.ipynb",
+      "kind": "notebook",
+      "local": "Untitled.ipynb",
+      "modified_at": "2026-06-30 02:39:12"
+    },
+    {
+      "id": "untitled1.ipynb",
+      "name": "Untitled1.ipynb",
+      "kind": "notebook",
+      "local": "Untitled1.ipynb",
+      "modified_at": "2026-06-30 02:39:13"
+    }
+  ]
+}

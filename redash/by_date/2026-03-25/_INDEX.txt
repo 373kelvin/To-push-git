@@ -1,0 +1,27 @@
+# Queries updated on 2026-03-25
+# Count: 8
+
+ 21628  Email Log - user ids (correction)
+        queries/2026-03-25__21628__email-log---user-ids-correction.sql
+
+ 21614  prt_future_trading_days_rnk : VW for past future trading day
+        queries/2026-03-25__21614__prt-future-trading-days-rnk-vw-for-past-future-trading-day.sql
+
+ 21613  complete trading calender prt_calendar
+        queries/2026-03-25__21613__complete-trading-calender-prt-calendar.sql
+
+ 21608  analytics_team.prt_calendar start point ( but logic err)
+        queries/2026-03-25__21608__analytics-teamprt-calendar-start-point-but-logic-err.sql
+
+ 21620  New Query
+        queries/2026-03-25__21620__new-query.sql
+
+ 21611  New Query
+        queries/2026-03-25__21611__new-query.sql
+
+ 21609  New Query
+        queries/2026-03-25__21609__new-query.sql
+
+ 21575  user id, order level brokerage data for ir_ready>= 1 sep 2025
+        queries/2026-03-25__21575__user-id-order-level-brokerage-data-for-ir-ready-1-sep-2025.sql
+

@@ -1,0 +1,21 @@
+# Queries updated on 2026-06-18
+# Count: 6
+
+ 23240  NEW BROKERAGE V2 Dt. 19 jun
+        queries/2026-06-18__23240__new-brokerage-v2-dt-19-jun.sql
+
+ 23242  Brokerage daily OLD v2
+        queries/2026-06-18__23242__brokerage-daily-old-v2.sql
+
+ 23241  Brokerage Daily NEW V2
+        queries/2026-06-18__23241__brokerage-daily-new-v2.sql
+
+ 23214  MTF ANALYSIS order turnover wise B/S
+        queries/2026-06-18__23214__mtf-analysis-order-turnover-wise-bs.sql
+
+ 23213  New Query
+        queries/2026-06-18__23213__new-query.sql
+
+ 23182  mtf sagar in progress
+        queries/2026-06-18__23182__mtf-sagar-in-progress.sql
+

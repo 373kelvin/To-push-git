@@ -1,0 +1,27 @@
+# Queries updated on 2026-02-10
+# Count: 8
+
+ 21026  PMLPRO Fno realised PNL
+        queries/2026-02-10__21026__pmlpro-fno-realised-pnl.sql
+
+ 21025  grossnet pnl quiries
+        queries/2026-02-10__21025__grossnet-pnl-quiries.sql
+
+ 21016  New Query
+        queries/2026-02-10__21016__new-query.sql
+
+ 21002  FnO Checkbox Clicked but not activated
+        queries/2026-02-10__21002__fno-checkbox-clicked-but-not-activated.sql
+
+ 21013  AA landed not activated
+        queries/2026-02-10__21013__aa-landed-not-activated.sql
+
+ 21009  FNO active NOT traded
+        queries/2026-02-10__21009__fno-active-not-traded.sql
+
+ 21014  New Query
+        queries/2026-02-10__21014__new-query.sql
+
+ 21008  EQ AUM> 5000 not active Fno
+        queries/2026-02-10__21008__eq-aum-5000-not-active-fno.sql
+

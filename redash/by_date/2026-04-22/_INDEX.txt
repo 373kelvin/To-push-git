@@ -1,0 +1,21 @@
+# Queries updated on 2026-04-22
+# Count: 6
+
+ 22116  New Query
+        queries/2026-04-22__22116__new-query.sql
+
+ 22115  New Query
+        queries/2026-04-22__22115__new-query.sql
+
+ 22108  MOM app uninstall
+        queries/2026-04-22__22108__mom-app-uninstall.sql
+
+ 22106  users on app , aum>500
+        queries/2026-04-22__22106__users-on-app-aum500.sql
+
+ 22105  user coming on app
+        queries/2026-04-22__22105__user-coming-on-app.sql
+
+ 22104  User on APP active base
+        queries/2026-04-22__22104__user-on-app-active-base.sql
+

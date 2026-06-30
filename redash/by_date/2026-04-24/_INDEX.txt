@@ -1,0 +1,18 @@
+# Queries updated on 2026-04-24
+# Count: 5
+
+ 22151  ebuv4 query , with pnl logic correct & gender dob added
+        queries/2026-04-24__22151__ebuv4-query-with-pnl-logic-correct-gender-dob-added.sql
+
+ 22149  New Query
+        queries/2026-04-24__22149__new-query.sql
+
+ 22146  mismatches bw ebu4 newv3 & evertraded behaviour 4
+        queries/2026-04-24__22146__mismatches-bw-ebu4-newv3-evertraded-behaviour-4.sql
+
+ 22145  mismatche count  bw ebu4 newv3 & evertraded behaviour 4
+        queries/2026-04-24__22145__mismatche-count-bw-ebu4-newv3-evertraded-behaviour-4.sql
+
+ 22143  User wise onboarding Part 1 - Inprogerss prat
+        queries/2026-04-24__22143__user-wise-onboarding-part-1---inprogerss-prat.sql
+

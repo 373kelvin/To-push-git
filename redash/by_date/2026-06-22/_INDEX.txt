@@ -1,0 +1,24 @@
+# Queries updated on 2026-06-22
+# Count: 7
+
+ 23335  v2 monthly sum brok old
+        queries/2026-06-22__23335__v2-monthly-sum-brok-old.sql
+
+ 23334  new_brok_daily_v2_logic_prt
+        queries/2026-06-22__23334__new-brok-daily-v2-logic-prt.sql
+
+ 23333  pml_product_orders_brokerage_table_daily. Dt . 23 Jun  ( OG )
+        queries/2026-06-22__23333__pml-product-orders-brokerage-table-daily-dt-23-jun-og.sql
+
+ 23321  VISHAL TRIVEDI ASK PMLA 1655
+        queries/2026-06-22__23321__vishal-trivedi-ask-pmla-1655.sql
+
+ 23320  SWAP LK 1 -- with LK2 logic
+        queries/2026-06-22__23320__swap-lk-1----with-lk2-logic.sql
+
+ 23319  SWAP LK2 -- Lk1 logic
+        queries/2026-06-22__23319__swap-lk2----lk1-logic.sql
+
+ 23316  IPO Data by User level
+        queries/2026-06-22__23316__ipo-data-by-user-level.sql
+

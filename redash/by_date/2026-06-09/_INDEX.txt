@@ -1,0 +1,18 @@
+# Queries updated on 2026-06-09
+# Count: 5
+
+ 22954  swap ob_data_prep ( avoid empty table )
+        queries/2026-06-09__22954__swap-ob-data-prep-avoid-empty-table.sql
+
+ 22953  ob_data_prep_temp_with_workflow_lk1 (dt. 10 jun )
+        queries/2026-06-09__22953__ob-data-prep-temp-with-workflow-lk1-dt-10-jun.sql
+
+ 22936  MTF HOLDING status buy/sell
+        queries/2026-06-09__22936__mtf-holding-status-buysell.sql
+
+ 22949  mtf winback : activation count added
+        queries/2026-06-09__22949__mtf-winback-activation-count-added.sql
+
+ 22950  Auto :Trader Metrics- MD Template Nov'24 data
+        queries/2026-06-09__22950__auto-trader-metrics--md-template-nov24-data.sql
+

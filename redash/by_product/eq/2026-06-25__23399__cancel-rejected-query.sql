@@ -1,0 +1,1 @@
+../../queries/2026-06-25__23399__cancel-rejected-query.sql

@@ -1,0 +1,18 @@
+# Queries updated on 2026-04-29
+# Count: 5
+
+ 22209  New Query
+        queries/2026-04-29__22209__new-query.sql
+
+ 22208  IR ready never traded , visited main app in last 15 D ; M7 to M24
+        queries/2026-04-29__22208__ir-ready-never-traded-visited-main-app-in-last-15-d-m7-to-m24.sql
+
+ 22206  all time funnel onbaording steps
+        queries/2026-04-29__22206__all-time-funnel-onbaording-steps.sql
+
+ 22117  METRICS
+        queries/2026-04-29__22117__metrics.sql
+
+ 22200  Funds Avail Non MTU
+        queries/2026-04-29__22200__funds-avail-non-mtu.sql
+

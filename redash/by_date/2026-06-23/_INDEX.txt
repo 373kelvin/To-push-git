@@ -1,0 +1,27 @@
+# Queries updated on 2026-06-23
+# Count: 8
+
+ 22798  PDP alt base complete journey
+        queries/2026-06-23__22798__pdp-alt-base-complete-journey.sql
+
+ 23359  PDB BASE vs LK base
+        queries/2026-06-23__23359__pdb-base-vs-lk-base.sql
+
+ 23358  New Query
+        queries/2026-06-23__23358__new-query.sql
+
+ 23356  monday to monday comparison
+        queries/2026-06-23__23356__monday-to-monday-comparison.sql
+
+ 23350  Upcoming Stock SIPs - with >1 SIP (mandate) prt
+        queries/2026-06-23__23350__upcoming-stock-sips---with-1-sip-mandate-prt.sql
+
+ 23349  Upcoming Stock SIPs - with 1 SIP prt
+        queries/2026-06-23__23349__upcoming-stock-sips---with-1-sip-prt.sql
+
+ 23346  tnc_logs_oct2025.csv
+        queries/2026-06-23__23346__tnc-logs-oct2025csv.sql
+
+ 23341  New Query
+        queries/2026-06-23__23341__new-query.sql
+

@@ -1,0 +1,48 @@
+# Queries updated on 2026-04-06
+# Count: 15
+
+ 21800  24 march
+        queries/2026-04-06__21800__24-march.sql
+
+ 21799  2nd April
+        queries/2026-04-06__21799__2nd-april.sql
+
+ 21798  redshift 24 mar dbo.TRADE1_C
+        queries/2026-04-06__21798__redshift-24-mar-dbotrade1-c.sql
+
+ 21797  redshift 24 mar dbo.TRADE1_C_vIEW
+        queries/2026-04-06__21797__redshift-24-mar-dbotrade1-c-view.sql
+
+ 21796  redshift 2nd April dbo.TRADE1_C
+        queries/2026-04-06__21796__redshift-2nd-april-dbotrade1-c.sql
+
+ 21795  redshift 2nd April dbo.TRADE1_C_vIEW
+        queries/2026-04-06__21795__redshift-2nd-april-dbotrade1-c-view.sql
+
+ 21794  24 mar dbo.TRADE1_C
+        queries/2026-04-06__21794__24-mar-dbotrade1-c.sql
+
+ 21793  2nd April dbo.TRADE1_C
+        queries/2026-04-06__21793__2nd-april-dbotrade1-c.sql
+
+ 21792  24 mar dbo.TRADE1_C_vIEW
+        queries/2026-04-06__21792__24-mar-dbotrade1-c-view.sql
+
+ 21791  2nd April dbo.TRADE1_C_vIEW
+        queries/2026-04-06__21791__2nd-april-dbotrade1-c-view.sql
+
+ 21790  24 mar 2026capso dbo.TRADE1_C_vIEW
+        queries/2026-04-06__21790__24-mar-2026capso-dbotrade1-c-view.sql
+
+ 21789  capso dbo.TRADE1_C_vIEW
+        queries/2026-04-06__21789__capso-dbotrade1-c-view.sql
+
+ 21783  instruction product flag
+        queries/2026-04-06__21783__instruction-product-flag.sql
+
+ 21780  New Query
+        queries/2026-04-06__21780__new-query.sql
+
+ 21778  New Query
+        queries/2026-04-06__21778__new-query.sql
+

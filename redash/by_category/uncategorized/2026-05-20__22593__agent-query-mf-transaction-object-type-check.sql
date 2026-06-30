@@ -1,0 +1,1 @@
+../../queries/2026-05-20__22593__agent-query-mf-transaction-object-type-check.sql

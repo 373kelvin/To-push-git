@@ -1,0 +1,1 @@
+../../queries/2026-06-24__23374__copy-of-23210-first-traded-users-retention-with-turnover.sql

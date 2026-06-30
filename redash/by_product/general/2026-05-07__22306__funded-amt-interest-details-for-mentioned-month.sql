@@ -1,0 +1,1 @@
+../../queries/2026-05-07__22306__funded-amt-interest-details-for-mentioned-month.sql

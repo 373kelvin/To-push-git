@@ -1,0 +1,6 @@
+# Queries updated on 2026-04-07
+# Count: 1
+
+ 21781  stock sip autopay ( 4 table join )
+        queries/2026-04-07__21781__stock-sip-autopay-4-table-join.sql
+

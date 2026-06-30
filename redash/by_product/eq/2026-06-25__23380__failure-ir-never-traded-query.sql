@@ -1,0 +1,1 @@
+../../queries/2026-06-25__23380__failure-ir-never-traded-query.sql

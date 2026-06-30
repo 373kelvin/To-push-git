@@ -1,0 +1,18 @@
+# Queries updated on 2026-03-27
+# Count: 5
+
+ 21655  2.1v aop with abpo , aopu , arpu ( future abpo etc coming ))
+        queries/2026-03-27__21655__21v-aop-with-abpo-aopu-arpu-future-abpo-etc-coming.sql
+
+ 21670  complete final AOP
+        queries/2026-03-27__21670__complete-final-aop.sql
+
+ 21666  new aop data 2026 check
+        queries/2026-03-27__21666__new-aop-data-2026-check.sql
+
+ 21647  2.0 aop with abpo , aopu , arpu ( nvot )
+        queries/2026-03-27__21647__20-aop-with-abpo-aopu-arpu-nvot.sql
+
+ 21645  2.1V aop with abpo , aopu , arpu with other metric
+        queries/2026-03-27__21645__21v-aop-with-abpo-aopu-arpu-with-other-metric.sql
+

@@ -1,0 +1,6 @@
+# Queries updated on 2026-06-21
+# Count: 1
+
+ 23314  analytics_team.pml_product_orders_brokerage_table_daily Dt.22 jun ( MAIN LOGIC )
+        queries/2026-06-21__23314__analytics-teampml-product-orders-brokerage-table-daily-dt22-jun-main-l.sql
+

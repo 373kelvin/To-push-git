@@ -1,0 +1,15 @@
+# Queries updated on 2026-02-14
+# Count: 4
+
+ 21080  user Retention analysis
+        queries/2026-02-14__21080__user-retention-analysis.sql
+
+ 21079  Closed Funnel
+        queries/2026-02-14__21079__closed-funnel.sql
+
+ 21078  New Query
+        queries/2026-02-14__21078__new-query.sql
+
+ 21077  OPEN FUNNEL
+        queries/2026-02-14__21077__open-funnel.sql
+

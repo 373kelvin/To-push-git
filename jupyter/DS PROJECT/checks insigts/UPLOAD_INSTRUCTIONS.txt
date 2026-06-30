@@ -1,0 +1,29 @@
+IQ Pulse — Jupyter upload package
+===================================
+
+1. Unzip this file on your Jupyter server (keeps jupyter/ + iq_pulse/ folders).
+
+2. Install dependencies (Python 3.12):
+   cd jupyter
+   pip install -r requirements.txt
+
+3. Open jupyter/iq_pulse_run.ipynb
+
+4. In cell "Setup" — set REDSHIFT_URI (your notebook password, URL-encode # and *):
+   os.environ["REDSHIFT_URI"] = "redshift+redshift_connector://jupyter_user_ro:...@analytics-prod-bi.../analytics_bi"
+
+5. In cell "Settings":
+   DATA_MODE = "cache"     # fast first run (uses iq_pulse/data/events_live.parquet)
+   DATA_MODE = "redshift"  # fresh pull from warehouse
+
+6. Run all cells.
+
+Included:
+  jupyter/iq_pulse_run.ipynb  — main notebook
+  iq_pulse/                     — engine code + config
+  iq_pulse/data/events_live.parquet — 30 days real data cache (~2.9M rows)
+
+NOT included (by design):
+  .venv, credentials, old demo notebook, local digests
+
+Questions: see jupyter/README.md and iq_pulse/README.md

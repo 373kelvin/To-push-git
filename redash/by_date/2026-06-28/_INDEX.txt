@@ -1,0 +1,6 @@
+# Queries updated on 2026-06-28
+# Count: 1
+
+ 23422  last stage of user (prt )
+        queries/2026-06-28__23422__last-stage-of-user-prt.sql
+

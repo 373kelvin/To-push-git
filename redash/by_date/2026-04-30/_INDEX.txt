@@ -1,0 +1,9 @@
+# Queries updated on 2026-04-30
+# Count: 2
+
+ 22215  Funds Avail Non MTU, Last trade date added
+        queries/2026-04-30__22215__funds-avail-non-mtu-last-trade-date-added.sql
+
+ 21710  aop backup table refresh evd with ftd
+        queries/2026-04-30__21710__aop-backup-table-refresh-evd-with-ftd.sql
+

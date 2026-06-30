@@ -1,0 +1,78 @@
+# Queries updated on 2026-05-15
+# Count: 25
+
+ 22506  LK Workflow View Dt. 15 may 26(recent one)
+        queries/2026-05-15__22506__lk-workflow-view-dt-15-may-26recent-one.sql
+
+ 22516  SIP Pulse Matrix  (manual dt ) new , retain , activate
+        queries/2026-05-15__22516__sip-pulse-matrix-manual-dt-new-retain-activate.sql
+
+ 22513  EBU (ETF_aum , fund , MTU ) flag , Stock invest bucket (PRT )
+        queries/2026-05-15__22513__ebu-etf-aum-fund-mtu-flag-stock-invest-bucket-prt.sql
+
+ 22426  DTU, DAU, MTU, MAU - Activation month split - PREV 2 month
+        queries/2026-05-15__22426__dtu-dau-mtu-mau---activation-month-split---prev-2-month.sql
+
+ 22511  New Query
+        queries/2026-05-15__22511__new-query.sql
+
+ 22247  view LK workflow with fno proof & ETF sip new user added  (PRT)
+        queries/2026-05-15__22247__view-lk-workflow-with-fno-proof-etf-sip-new-user-added-prt.sql
+
+ 22504  New Query
+        queries/2026-05-15__22504__new-query.sql
+
+ 22503  New Query
+        queries/2026-05-15__22503__new-query.sql
+
+ 22502  New Query
+        queries/2026-05-15__22502__new-query.sql
+
+ 22501  New Query
+        queries/2026-05-15__22501__new-query.sql
+
+ 22500  New Query
+        queries/2026-05-15__22500__new-query.sql
+
+ 22499  New Query
+        queries/2026-05-15__22499__new-query.sql
+
+ 22498  New Query
+        queries/2026-05-15__22498__new-query.sql
+
+ 22497  New Query
+        queries/2026-05-15__22497__new-query.sql
+
+ 22496  New Query
+        queries/2026-05-15__22496__new-query.sql
+
+ 22495  New Query
+        queries/2026-05-15__22495__new-query.sql
+
+ 22494  New Query
+        queries/2026-05-15__22494__new-query.sql
+
+ 22493  New Query
+        queries/2026-05-15__22493__new-query.sql
+
+ 22492  New Query
+        queries/2026-05-15__22492__new-query.sql
+
+ 22491  New Query
+        queries/2026-05-15__22491__new-query.sql
+
+ 22490  New Query
+        queries/2026-05-15__22490__new-query.sql
+
+ 22489  New Query
+        queries/2026-05-15__22489__new-query.sql
+
+ 22488  New Query
+        queries/2026-05-15__22488__new-query.sql
+
+ 22487  New Query
+        queries/2026-05-15__22487__new-query.sql
+
+ 22486  New Query
+        queries/2026-05-15__22486__new-query.sql
+

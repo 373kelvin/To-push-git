@@ -1,0 +1,21 @@
+# Queries updated on 2026-06-26
+# Count: 6
+
+ 23413  AWS PRT critical job monitor chekc
+        queries/2026-06-26__23413__aws-prt-critical-job-monitor-chekc.sql
+
+ 23412  AWS LK1 back up 27 Jun
+        queries/2026-06-26__23412__aws-lk1-back-up-27-jun.sql
+
+ 23410  LK1 view work flow ( dt.27 jun ) created by PRT
+        queries/2026-06-26__23410__lk1-view-work-flow-dt27-jun-created-by-prt.sql
+
+ 23411  vw_ob_funnel_data_workflow_pratham_2509_testing
+        queries/2026-06-26__23411__vw-ob-funnel-data-workflow-pratham-2509-testing.sql
+
+ 23409  PRT User level orders and brokerage ( EQ , FNO , MTF )
+        queries/2026-06-26__23409__prt-user-level-orders-and-brokerage-eq-fno-mtf.sql
+
+ 23402  VSH cohort ebu query
+        queries/2026-06-26__23402__vsh-cohort-ebu-query.sql
+

@@ -1,0 +1,1 @@
+../../queries/2026-06-15__23121__ir-read-to-ft-pre-post-closed-funnel.sql

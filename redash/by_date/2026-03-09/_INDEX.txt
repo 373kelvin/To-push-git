@@ -1,0 +1,6 @@
+# Queries updated on 2026-03-09
+# Count: 1
+
+ 21350  USER TAG WITH STATE - RESEARCH TNC
+        queries/2026-03-09__21350__user-tag-with-state---research-tnc.sql
+

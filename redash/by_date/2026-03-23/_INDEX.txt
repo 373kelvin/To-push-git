@@ -1,0 +1,18 @@
+# Queries updated on 2026-03-23
+# Count: 5
+
+ 21568  Actual IR  exclusion 30 days Order, Brokerage and Turnover
+        queries/2026-03-23__21568__actual-ir-exclusion-30-days-order-brokerage-and-turnover.sql
+
+ 21559  Actual IR Order, Brokerage and Turnover
+        queries/2026-03-23__21559__actual-ir-order-brokerage-and-turnover.sql
+
+ 21556  New Query
+        queries/2026-03-23__21556__new-query.sql
+
+ 21552  New Query
+        queries/2026-03-23__21552__new-query.sql
+
+ 21551  New Query
+        queries/2026-03-23__21551__new-query.sql
+
